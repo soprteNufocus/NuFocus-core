@@ -1,0 +1,10 @@
+<centertab scriptid="custcentertab_ns_letras_x_pagar">
+  <allcustomers>F</allcustomers>
+  <allemployees>F</allemployees>
+  <allpartners>F</allpartners>
+  <allroles>F</allroles>
+  <allvendors>F</allvendors>
+  <audslctrole></audslctrole>
+  <center>ALL</center>
+  <label>Letras x Pagar</label>
+</centertab>

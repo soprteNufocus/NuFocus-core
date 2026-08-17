@@ -1,0 +1,25 @@
+<centercategory scriptid="custcentercategory_175_5091977_715">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_letras_x_pagar]</centertab>
+  <label>Reportes</label>
+  <links>
+    <link>
+      <linklabel>Lista Letras por Pagar</linklabel>
+      <linkobject>[scriptid=customtransaction_ns_letraxp]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>List Comprobante de Retencions</linklabel>
+      <linkobject>[scriptid=customtransaction_ns_comp_ret]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Letras por Pagar Pendientes/Pagadas</linklabel>
+      <linkobject>[scriptid=customsearch_ns_lxp_pendientes_pagadas]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

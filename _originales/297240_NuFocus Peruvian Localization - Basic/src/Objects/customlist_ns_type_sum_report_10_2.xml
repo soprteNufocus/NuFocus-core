@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_type_sum_report_10_2">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>Tipo de sumatoria</name>
+  <customvalues>
+    <customvalue scriptid="val_7709091_6462530_sb1_805">
+      <abbreviation>C</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Crédito - Debito</value>
+    </customvalue>
+    <customvalue scriptid="val_7709092_6462530_sb1_498">
+      <abbreviation>D</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Debito - Crédito </value>
+    </customvalue>
+  </customvalues>
+</customlist>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><SalidaTransaccionResponse xmlns="http://comfiar.com.ar/webservice/"><SalidaTransaccionResult><?xml version="1.0" encoding="iso-8859-1"?>
+<comprobantes>
+	<Comprobante>
+		<informacionOrganismo>
+			<ComprobanteProcesado><?xml version="1.0" encoding="iso-8859-1"?>
+<Invoice xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2">
+	<ext:UBLExtensions>
+		<ext:UBLExtension>
+			<ext:ExtensionContent>
+				<ds:Signature Id="IDSignSP">
+					<SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#">
+						<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+						<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+						<Reference URI="">
+							<Transforms>
+								<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+							</Transforms>
+							<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+							<DigestValue>DlOdF79gAIUY8TvOCEs70xk0C/I=</DigestValue>
+						</Reference>
+					</SignedInfo>
+					<SignatureValue xmlns="http://www.w3.org/2000/09/xmldsig#">mWADWVGlhgRsHhPE5Ei7+YsJ96TjoPkqwwJRc35CR72LKqsXi+CezSbfzpRm/YMAo4zUAWIoXeYspy372zRUz/5xWi4e975WXXfhrViW8TVyOLI6QeLkr7B6o8gmmBzhcapM6wTonZmIaJUixIscJpalnfKkxAAZJYaVOB9Z1iIKgN1n9X0V0xVTDqTXwyC+frOqB1rr+JHIJpf/OqZQmzzBdI2eBniYFp2ejGeLfMfR/zpnZznNK1pY5OzxE+FaJmV+RAhVpc41lUFlqkhvW6WpL6JQW25KrohdtIamtDDlO29MNv6TiPUicmf6ML1CbcThh/3dtt9fY56GHXWKlA==</SignatureValue>
+					<KeyInfo xmlns="http://www.w3.org/2000/09/xmldsig#">
+						<X509Data>
+							<X509SubjectName>C=PE, O=APG CONSULTING PERU S.A.C., OID.2.5.4.97=20603399031, OU=Issued by SENDA TI SOLUTIONS [PE1], OU=GERENCIA, T=GERENTE GENERAL, S=LIMA - LIMA, L=CHORRILLOS, SERIALNUMBER=DNI:08226009, SN=DE GENNARO SOUSA, G=GIAN GIORGIO MARIA, CN=GIAN GIORGIO MARIA DE GENNARO SOUSA, E=gian@comfiar.com.pe</X509SubjectName>
+							<X509Certificate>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</X509Certificate>
+						</X509Data>
+					</KeyInfo>
+				</ds:Signature>
+			</ext:ExtensionContent>
+		</ext:UBLExtension>
+	</ext:UBLExtensions>
+	<cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+	<cbc:CustomizationID>2.0</cbc:CustomizationID>
+	<cbc:ID>F001-00000046</cbc:ID>
+	<cbc:IssueDate>2024-01-28</cbc:IssueDate>
+	<cbc:DueDate>2024-02-27</cbc:DueDate>
+	<cbc:InvoiceTypeCode listID="0101">01</cbc:InvoiceTypeCode>
+	<cbc:Note languageLocaleID="1000">TRESCIENTOS CINCUENTA Y CUATRO CON 00/100 USD</cbc:Note>
+	<cbc:DocumentCurrencyCode>USD</cbc:DocumentCurrencyCode>
+	<cac:AdditionalDocumentReference>
+		<cbc:ID>F001-00000045</cbc:ID>
+		<cbc:DocumentTypeCode>02</cbc:DocumentTypeCode>
+		<cbc:DocumentStatusCode>01</cbc:DocumentStatusCode>
+		<cac:IssuerParty>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6">20605164588</cbc:ID>
+			</cac:PartyIdentification>
+		</cac:IssuerParty>
+	</cac:AdditionalDocumentReference>
+	<cac:Signature>
+		<cbc:ID>IDSignSP</cbc:ID>
+		<cac:SignatoryParty>
+			<cac:PartyIdentification>
+				<cbc:ID>20605164588</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>NUFOCUS S.A.C.</cbc:Name>
+			</cac:PartyName>
+		</cac:SignatoryParty>
+		<cac:DigitalSignatureAttachment>
+			<cac:ExternalReference>
+				<cbc:URI>#SignatureSP</cbc:URI>
+			</cac:ExternalReference>
+		</cac:DigitalSignatureAttachment>
+	</cac:Signature>
+	<cac:AccountingSupplierParty>
+		<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6">20605164588</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>NuFocus S.A.C.</cbc:Name>
+			</cac:PartyName>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>NuFocus S.A.C.</cbc:RegistrationName>
+				<cac:RegistrationAddress>
+					<cbc:ID>150140</cbc:ID>
+					<cbc:AddressTypeCode>0000</cbc:AddressTypeCode>
+					<cbc:CityName>Lima</cbc:CityName>
+					<cbc:CountrySubentity>Lima</cbc:CountrySubentity>
+					<cbc:District>San Borja</cbc:District>
+					<cac:AddressLine>
+						<cbc:Line>Av. Primavera #517 Oficina 502</cbc:Line>
+					</cac:AddressLine>
+					<cac:Country>
+						<cbc:IdentificationCode>PE</cbc:IdentificationCode>
+					</cac:Country>
+				</cac:RegistrationAddress>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+	</cac:AccountingSupplierParty>
+	<cac:AccountingCustomerParty>
+		<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6">20556202967</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PhysicalLocation>
+				<cbc:Description>MZA.F LOTE.2 URB.SEMIRUSTICA LA ENSENADA</cbc:Description>
+			</cac:PhysicalLocation>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>ALTECH PERU S.A.C</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+	</cac:AccountingCustomerParty>
+	<cac:PaymentTerms>
+		<cbc:ID>FormaPago</cbc:ID>
+		<cbc:PaymentMeansID>Contado</cbc:PaymentMeansID>
+	</cac:PaymentTerms>
+	<cac:PrepaidPayment>
+		<cbc:ID schemeID="Anticipo">01</cbc:ID>
+		<cbc:PaidAmount currencyID="USD">150.00</cbc:PaidAmount>
+		<cbc:PaidDate>2024-01-24</cbc:PaidDate>
+		<cbc:InstructionID schemeID="6">20605164588</cbc:InstructionID>
+	</cac:PrepaidPayment>
+	<cac:AllowanceCharge>
+		<cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+		<cbc:AllowanceChargeReasonCode>04</cbc:AllowanceChargeReasonCode>
+		<cbc:MultiplierFactorNumeric>0.50</cbc:MultiplierFactorNumeric>
+		<cbc:Amount currencyID="USD">150.00</cbc:Amount>
+		<cbc:BaseAmount currencyID="USD">300.00</cbc:BaseAmount>
+	</cac:AllowanceCharge>
+	<cac:TaxTotal>
+		<cbc:TaxAmount currencyID="USD">54</cbc:TaxAmount>
+		<cac:TaxSubtotal>
+			<cbc:TaxableAmount currencyID="USD">300</cbc:TaxableAmount>
+			<cbc:TaxAmount currencyID="USD">54</cbc:TaxAmount>
+			<cac:TaxCategory>
+				<cac:TaxScheme>
+					<cbc:ID>1000</cbc:ID>
+					<cbc:Name>IGV</cbc:Name>
+					<cbc:TaxTypeCode>VAT</cbc:TaxTypeCode>
+				</cac:TaxScheme>
+			</cac:TaxCategory>
+		</cac:TaxSubtotal>
+	</cac:TaxTotal>
+	<cac:LegalMonetaryTotal>
+		<cbc:LineExtensionAmount currencyID="USD">300.00</cbc:LineExtensionAmount>
+		<cbc:TaxInclusiveAmount currencyID="USD">354.00</cbc:TaxInclusiveAmount>
+		<cbc:PrepaidAmount currencyID="USD">150.00</cbc:PrepaidAmount>
+		<cbc:PayableAmount currencyID="USD">204.00</cbc:PayableAmount>
+	</cac:LegalMonetaryTotal>
+	<cac:InvoiceLine>
+		<cbc:ID>1</cbc:ID>
+		<cbc:InvoicedQuantity unitCode="NIU">1</cbc:InvoicedQuantity>
+		<cbc:LineExtensionAmount currencyID="USD">300.00</cbc:LineExtensionAmount>
+		<cac:PricingReference>
+			<cac:AlternativeConditionPrice>
+				<cbc:PriceAmount currencyID="USD">354.00</cbc:PriceAmount>
+				<cbc:PriceTypeCode>01</cbc:PriceTypeCode>
+			</cac:AlternativeConditionPrice>
+		</cac:PricingReference>
+		<cac:TaxTotal>
+			<cbc:TaxAmount currencyID="USD">54.00</cbc:TaxAmount>
+			<cac:TaxSubtotal>
+				<cbc:TaxableAmount currencyID="USD">300.00</cbc:TaxableAmount>
+				<cbc:TaxAmount currencyID="USD">54.00</cbc:TaxAmount>
+				<cac:TaxCategory>
+					<cbc:Percent>18.00</cbc:Percent>
+					<cbc:TaxExemptionReasonCode>10</cbc:TaxExemptionReasonCode>
+					<cac:TaxScheme>
+						<cbc:ID>1000</cbc:ID>
+						<cbc:Name>IGV</cbc:Name>
+						<cbc:TaxTypeCode>VAT</cbc:TaxTypeCode>
+					</cac:TaxScheme>
+				</cac:TaxCategory>
+			</cac:TaxSubtotal>
+		</cac:TaxTotal>
+		<cac:Item>
+			<cbc:Description>Prueba descripcion</cbc:Description>
+			<cac:SellersItemIdentification>
+				<cbc:ID>FILTAIR01</cbc:ID>
+			</cac:SellersItemIdentification>
+		</cac:Item>
+		<cac:Price>
+			<cbc:PriceAmount currencyID="USD">300</cbc:PriceAmount>
+		</cac:Price>
+	</cac:InvoiceLine>
+</Invoice></ComprobanteProcesado>
+		</informacionOrganismo>
+		<informacionComfiar>
+			<Estado>RECHAZADO</Estado>
+			<mensajes>
+				<mensaje>
+					<identificador>3277</identificador>
+					<mensaje>La sumatoria del total valor de venta - operaciones gravadas de l�nea no corresponden al total</mensaje>
+				</mensaje>
+			</mensajes>
+		</informacionComfiar>
+		<RespuestaSUNAT><?xml version="1.0" encoding="iso-8859-1"?>
+<ApplicationResponse xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2">
+	<cbc:UBLVersionID>2.0</cbc:UBLVersionID>
+	<cbc:ID>638420774211899</cbc:ID>
+	<cbc:IssueDate>2024-01-28</cbc:IssueDate>
+	<cbc:IssueTime>22:23:41.1899015-05:00</cbc:IssueTime>
+	<cbc:ResponseDate>2024-01-28</cbc:ResponseDate>
+	<cbc:ResponseTime>22:23:41.1899015-05:00</cbc:ResponseTime>
+	<cac:DocumentResponse>
+		<cac:Response>
+			<cbc:ReferenceID>F001-00000046</cbc:ReferenceID>
+			<cbc:ResponseCode>3277</cbc:ResponseCode>
+			<cbc:Description>La sumatoria del total valor de venta - operaciones gravadas de l�nea no corresponden al total</cbc:Description>
+		</cac:Response>
+		<cac:DocumentReference>
+			<cbc:ID>F001-00000046</cbc:ID>
+		</cac:DocumentReference>
+	</cac:DocumentResponse>
+</ApplicationResponse></RespuestaSUNAT>
+	</Comprobante>
+	<Transaccion>
+		<ID>176</ID>
+		<Estado>Comprobantes Err�neos</Estado>
+		<Fecha>28/01/2024</Fecha>
+		<PuntoDeVenta>1</PuntoDeVenta>
+		<TipoComprobante>1</TipoComprobante>
+		<Usuario>WS-TEST-NUFOCUS</Usuario>
+		<Formato>Comprobantes XML - UBL 2.1 - ISO (Publica)</Formato>
+		<Version>7.5.60.24767</Version>
+		<ComprobantesPendientes>NO</ComprobantesPendientes>
+		<ProcesadoPorOrganismo>SI</ProcesadoPorOrganismo>
+	</Transaccion>
+</comprobantes></SalidaTransaccionResult></SalidaTransaccionResponse></soap:Body></soap:Envelope>

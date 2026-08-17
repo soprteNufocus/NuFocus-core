@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ple_eeff_naturaleza">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS PLE EEFF Naturaleza</name>
+  <customvalues>
+    <customvalue scriptid="val_799966_5091977_852">
+      <abbreviation>M</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Movimiento</value>
+    </customvalue>
+    <customvalue scriptid="val_799967_5091977_800">
+      <abbreviation>S</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Saldo</value>
+    </customvalue>
+  </customvalues>
+</customlist>

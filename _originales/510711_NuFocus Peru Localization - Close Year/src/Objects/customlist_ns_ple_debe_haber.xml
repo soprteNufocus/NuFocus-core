@@ -1,0 +1,24 @@
+<customlist scriptid="customlist_ns_ple_debe_haber">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS PLE EEFF D/H</name>
+  <customvalues>
+    <customvalue scriptid="val_799971_5091977_392">
+      <abbreviation>D</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Debe</value>
+    </customvalue>
+    <customvalue scriptid="val_799972_5091977_439">
+      <abbreviation>H</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Haber</value>
+    </customvalue>
+    <customvalue scriptid="val_799973_5091977_202">
+      <abbreviation>D</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Debe -  Haber</value>
+    </customvalue>
+  </customvalues>
+</customlist>

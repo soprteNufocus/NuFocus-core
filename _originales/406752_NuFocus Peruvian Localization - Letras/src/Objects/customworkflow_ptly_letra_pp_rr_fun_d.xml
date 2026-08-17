@@ -1,0 +1,64 @@
+<workflow scriptid="customworkflow_ptly_letra_pp_rr_fun_d">
+  <description></description>
+  <initcontexts></initcontexts>
+  <initeventtypes></initeventtypes>
+  <initlocalizationcontext></initlocalizationcontext>
+  <initoncreate>T</initoncreate>
+  <initonvieworupdate>T</initonvieworupdate>
+  <initsavedsearchcondition></initsavedsearchcondition>
+  <inittriggertype></inittriggertype>
+  <isinactive>F</isinactive>
+  <islogenabled>T</islogenabled>
+  <keephistory>ALWAYS</keephistory>
+  <name>PTLY - Letra PP Ren / Ref Func D</name>
+  <recordtypes>[scriptid=customrecord_ptly_letra_pp_ren_ref_d]</recordtypes>
+  <releasestatus>RELEASED</releasestatus>
+  <runasadmin>T</runasadmin>
+  <initcondition>
+    <formula></formula>
+    <type>VISUAL_BUILDER</type>
+  </initcondition>
+  <workflowstates>
+    <workflowstate scriptid="workflowstate57">
+      <description></description>
+      <donotexitworkflow>F</donotexitworkflow>
+      <name>Init State</name>
+      <positionx>243</positionx>
+      <positiony>133</positiony>
+      <workflowactions triggertype="BEFORELOAD">
+        <returnusererroraction scriptid="workflowaction189">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes>USEREVENT|USERINTERFACE</contexttypes>
+          <errortext>No se puede editar registro de Letra PP - Renovación / Refinanciación D porque tiene transacciones relacionadas</errortext>
+          <eventtypes>EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <initcondition>
+            <formula><![CDATA[isEmpty("Transacción Generada") = 'F']]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Transacción Generada</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_ren_ref_d.custrecord_ptly_letra_pp_ren_ref_d_trang]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </returnusererroraction>
+      </workflowactions>
+      <workflowactions triggertype="BEFORESUBMIT">
+        <returnusererroraction scriptid="workflowaction190">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes>USEREVENT|USERINTERFACE</contexttypes>
+          <errortext>No se puede eliminar registro de Letra PP - Renovación / Refinanciación D</errortext>
+          <eventtypes>XEDIT|EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <initcondition>
+            <formula></formula>
+            <type>VISUAL_BUILDER</type>
+          </initcondition>
+        </returnusererroraction>
+      </workflowactions>
+    </workflowstate>
+  </workflowstates>
+</workflow>

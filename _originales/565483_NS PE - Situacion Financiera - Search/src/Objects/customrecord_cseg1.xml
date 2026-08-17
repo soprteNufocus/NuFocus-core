@@ -1,0 +1,165 @@
+<customrecordtype scriptid="customrecord_cseg1">
+  <allowattachments>F</allowattachments>
+  <allowinlinedeleting>F</allowinlinedeleting>
+  <allowinlinedetaching>F</allowinlinedetaching>
+  <allowinlineediting>F</allowinlineediting>
+  <allowquickadd>F</allowquickadd>
+  <allowquicksearch>F</allowquicksearch>
+  <customsegment>[type=customsegment, scriptid=cseg1]</customsegment>
+  <enabledle>F</enabledle>
+  <enablekeywords>F</enablekeywords>
+  <enablemailmerge>F</enablemailmerge>
+  <enableoptimisticlocking>F</enableoptimisticlocking>
+  <enablesystemnotes>T</enablesystemnotes>
+  <icon></icon>
+  <iconbuiltin>T</iconbuiltin>
+  <iconindex></iconindex>
+  <includeinsearchmenu>F</includeinsearchmenu>
+  <showcreationdate>F</showcreationdate>
+  <showcreationdateonlist>F</showcreationdateonlist>
+  <showlastmodified>F</showlastmodified>
+  <showlastmodifiedonlist>F</showlastmodifiedonlist>
+  <shownotes>T</shownotes>
+  <showowner>F</showowner>
+  <showownerallowchange>F</showownerallowchange>
+  <showowneronlist>F</showowneronlist>
+  <instances>
+    <instance scriptid="val_149686_5091977_365">
+      <isinactive>F</isinactive>
+      <name>UC - Sostenibilidad</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149687_5091977_557">
+      <isinactive>F</isinactive>
+      <name>UC - Responsabilidad social</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149688_5091977_587">
+      <isinactive>F</isinactive>
+      <name>UC - Inversion social</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149689_5091977_482">
+      <isinactive>F</isinactive>
+      <name>UC - Filantropia</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149690_5091977_751">
+      <isinactive>F</isinactive>
+      <name>RS - Comunicacion interna</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149691_5091977_569">
+      <isinactive>F</isinactive>
+      <name>RS - Alianzas</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149692_5091977_343">
+      <isinactive>F</isinactive>
+      <name>RS - Cooperacion internacional</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149693_5091977_183">
+      <isinactive>F</isinactive>
+      <name>RS - Cooperacion nacional</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149694_5091977_133">
+      <isinactive>F</isinactive>
+      <name>RS - Cooperacion comunitaria</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149695_5091977_154">
+      <isinactive>F</isinactive>
+      <name>RS - Otras cooperaciones</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149696_5091977_298">
+      <isinactive>F</isinactive>
+      <name>IS - Comunicaciones externas</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149697_5091977_909">
+      <isinactive>F</isinactive>
+      <name>IS - Alianzas</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149698_5091977_798">
+      <isinactive>F</isinactive>
+      <name>IS - Cooperación internacional</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149699_5091977_159">
+      <isinactive>F</isinactive>
+      <name>IS - Cooperacion nacional</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149700_5091977_298">
+      <isinactive>F</isinactive>
+      <name>IS - Cooperacion comunitaria</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149701_5091977_540">
+      <isinactive>F</isinactive>
+      <name>IS - Otras cooperaciones</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149702_5091977_705">
+      <isinactive>F</isinactive>
+      <name>IS - Comunicacion interna</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149703_5091977_423">
+      <isinactive>F</isinactive>
+      <name>RS - Comunicacion externa</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149704_5091977_761">
+      <isinactive>F</isinactive>
+      <name>FL - Comunicacion interna</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149705_5091977_902">
+      <isinactive>F</isinactive>
+      <name>FL - Comunicacion externa</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149706_5091977_219">
+      <isinactive>F</isinactive>
+      <name>FL - Alianzas</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149707_5091977_957">
+      <isinactive>F</isinactive>
+      <name>FL - Cooperacion internacional</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149708_5091977_832">
+      <isinactive>F</isinactive>
+      <name>FL - Cooperacion nacional</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149709_5091977_361">
+      <isinactive>F</isinactive>
+      <name>FL - Cooperacion comunitaria</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149710_5091977_910">
+      <isinactive>F</isinactive>
+      <name>FL - Otras cooperaciones</name>
+      <parent></parent>
+    </instance>
+    <instance scriptid="val_149711_5091977_147">
+      <isinactive>F</isinactive>
+      <name>UC - NA unidad corporativa</name>
+      <parent></parent>
+    </instance>
+  </instances>
+  <links>
+    <link>
+      <linkcategory>BASICSETUPCOMPANY</linkcategory>
+      <linklabel></linklabel>
+      <linktasktype>LIST</linktasktype>
+    </link>
+  </links>
+</customrecordtype>

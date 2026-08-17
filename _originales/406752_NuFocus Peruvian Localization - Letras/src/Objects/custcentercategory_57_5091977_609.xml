@@ -1,0 +1,25 @@
+<centercategory scriptid="custcentercategory_57_5091977_609">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Generar planilla banco</label>
+  <links>
+    <link>
+      <linklabel>Completar Código Banco</linklabel>
+      <linkobject>[scriptid=customsearch_ptly_letra_deudores_report]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Generar planilla de banco</linklabel>
+      <linkobject>[scriptid=customscript_ptly_gen_planilla_banco_sl.customdeploy1]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Letras Enviadas al Banco</linklabel>
+      <linkobject>[scriptid=customsearchtransactiondefaultview_3_2_2]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

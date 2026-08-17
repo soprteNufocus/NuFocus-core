@@ -1,0 +1,34 @@
+<customlist scriptid="customlist_nf_estado_ppto_list">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NF - Estado de Presupuesto</name>
+  <customvalues>
+    <customvalue scriptid="val_229642_5091977_356">
+      <abbreviation>C</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Comprometido</value>
+    </customvalue>
+    <customvalue scriptid="val_229643_5091977_523">
+      <abbreviation>D</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Disponible</value>
+    </customvalue>
+    <customvalue scriptid="val_229644_5091977_146">
+      <abbreviation>R</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Pendiente presupuesto</value>
+    </customvalue>
+    <customvalue scriptid="val_229645_5091977_512">
+      <abbreviation>E</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Rechazado</value>
+    </customvalue>
+    <customvalue scriptid="val_229646_5091977_489">
+      <abbreviation>P</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Ejecutado</value>
+    </customvalue>
+  </customvalues>
+</customlist>

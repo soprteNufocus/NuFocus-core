@@ -1,0 +1,68 @@
+<#setting locale = "en_US">
+<#assign cont = 1>
+<#assign recep_name = "">
+<#if customer.isperson == 'T' || customer.isperson == 'true' >
+<#assign recep_name = customer.firstname + ' ' + customer.lastname>
+<#elseif customer.isperson == 'F' ||customer.isperson == 'false' >
+<#assign recep_name = customer.companyname>
+</#if>
+<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+   <documento>
+    <versionUBL>2.1</versionUBL>
+    <contingency>false</contingency>
+    <version>1.0</version>
+    <tipoDocumentoRemitente>6</tipoDocumentoRemitente>
+    <numeroDocumentoRemitente>${transaction.subsidiary.taxidnum}</numeroDocumentoRemitente>
+    <serieNumeroGuia>-NUMERO_DOC-</serieNumeroGuia>
+    <tipoDocumentoGuia>-TIPO_DOC-</tipoDocumentoGuia>
+    <fechaEmisionGuia>-FECHA_EMIS-</fechaEmisionGuia>
+    <observaciones>${subString(transaction.memo, 250)} Peso Total: ${transaction.custbody_ns_peso_total} KGM Total Bultos: ${transaction.custbody_ns_total_paq}</observaciones>
+    <razonSocialRemitente>${transaction.subsidiary.legalname}</razonSocialRemitente>
+    <!--<numeroDocumentoRelacionado>001-00000001</numeroDocumentoRelacionado>
+    <codigoDocumentoRelacionado>06</codigoDocumentoRelacionado>-->
+    <numeroDocumentoDestinatario>${customer.vatregnumber}</numeroDocumentoDestinatario>
+    <tipoDocumentoDestinatario>${customer.custentity_ns_doc_type_iden.custrecord_ns__type_doc_id}</tipoDocumentoDestinatario>
+    <razonSocialDestinatario>${recep_name}</razonSocialDestinatario>
+    <motivoTraslado>${transaction.custbody_ns_pe_oper_type.custrecord_ns_cod_operation_type}</motivoTraslado>
+    <descripcionMotivoTraslado>${transaction.custbody_ns_pe_oper_type}</descripcionMotivoTraslado>
+    <indTransbordoProgramado>true</indTransbordoProgramado>
+    <pesoBrutoTotalBienes> ${transaction.custbody_ns_peso_total} </pesoBrutoTotalBienes>
+    <unidadMedidaPesoBruto>KGM</unidadMedidaPesoBruto>
+    <modalidadTraslado>02</modalidadTraslado>
+    <fechaInicioTraslado>-FECHA_EMIS-</fechaInicioTraslado>
+    <numeroDocumentoConductor>${transaction.custbody_ns_pe_ruc_vendor}</numeroDocumentoConductor>
+    <tipoDocumentoConductor>06</tipoDocumentoConductor>
+    <numeroPlacaVehiculo>${transaction.custbody_ns_pe_car_plate}</numeroPlacaVehiculo>
+    <numeroBultos>${transaction.custbody_ns_total_paq}</numeroBultos>
+    <ubigeoPtoLLegada>-REC_CODIGO_UBIGEO-</ubigeoPtoLLegada>
+    <direccionPtoLLegada>-REC_DIRECCION-</direccionPtoLLegada>
+    <ubigeoPtoPartida>-SOURCE_CODIGO_UBIGEO-</ubigeoPtoPartida>
+    <direccionPtoPartida>-SOURCE_DIRECCION-</direccionPtoPartida>
+    <#list transaction.item as item>
+    <GuiaItem>
+        <numeroOrdenItem>${cont}</numeroOrdenItem>
+        <cantidad>${item.quantity?c}</cantidad>
+        <unidadMedida>${item.custcol_ns_pe_um}</unidadMedida>
+        <descripcion>${subString(item.description, 250)}</descripcion> 
+        <codigo>${subString(item.item, 16)}</codigo>  
+    </GuiaItem>
+    <#assign cont = cont + 1>
+    </#list>
+    <correoEmisor>-</correoEmisor>
+    <correoAdquiriente>-</correoAdquiriente>
+    <inHabilitado>1</inHabilitado>
+    <coTipoEmision>RE</coTipoEmision>
+   </documento>
+</XML>
+
+<#function subString cad max>
+    <#assign  newcad = '' >
+    ${cad?length}
+    <#if max \gt cad?length>
+        <#assign newcad = cad >
+    <#else>
+        <#assign newcad = cad?substring(0, max) >
+    </#if>
+    <#return newcad>
+</#function>

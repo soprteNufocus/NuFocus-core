@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_ns_informe_gastos">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_audit_pe]</centertab>
+  <label>Informe de Gastos</label>
+  <links>
+    <link>
+      <linklabel>Analisis Informe de Gastos</linklabel>
+      <linkobject>[scriptid=customreport_378_5091977_428]</linkobject>
+      <linktasktype>[NOT_YET_SUPPORTED]</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

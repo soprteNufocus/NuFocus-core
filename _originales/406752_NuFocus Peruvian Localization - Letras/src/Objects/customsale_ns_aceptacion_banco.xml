@@ -1,0 +1,27 @@
+<customtransactiontype scriptid="customsale_ns_aceptacion_banco">
+  <aidescription></aidescription>
+  <cancloseorder>F</cancloseorder>
+  <iscredit>T</iscredit>
+  <isposting>F</isposting>
+  <isvoidable>T</isvoidable>
+  <name>Aceptación del Banco</name>
+  <showstatus>T</showstatus>
+  <transactionstyle>SALES</transactionstyle>
+  <accounting>
+    <filterbyaccounttypeall>T</filterbyaccounttypeall>
+    <specifyaccountontransaction>T</specifyaccountontransaction>
+  </accounting>
+  <statuses>
+    <status scriptid="status_10072_5091977_174">
+      <description>Aceptada por el Banco</description>
+      <id>A</id>
+      <isposting>T</isposting>
+    </status>
+  </statuses>
+  <permissions>
+    <permission>
+      <permittedlevel>FULL</permittedlevel>
+      <permittedrole>ADMINISTRATOR</permittedrole>
+    </permission>
+  </permissions>
+</customtransactiontype>

@@ -1,0 +1,56 @@
+<workflowactionscript scriptid="customscript_ptly_letra_pp_nd_bill_redir">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>PTLY - Letras ND Bill Redirect (WF)</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <returnrecordtype></returnrecordtype>
+  <returntype></returntype>
+  <scriptfile>[/SuiteScripts/PTLY - Letras ND Bill Redirect (WF).js]</scriptfile>
+  <scriptcustomfields>
+    <scriptcustomfield scriptid="custscript_ptly_letras_nd_bill_redir_1">
+      <accesslevel>2</accesslevel>
+      <aidescription></aidescription>
+      <applyformatting>F</applyformatting>
+      <checkspelling>F</checkspelling>
+      <defaultchecked>F</defaultchecked>
+      <defaultselection></defaultselection>
+      <defaultvalue></defaultvalue>
+      <description></description>
+      <displayheight></displayheight>
+      <displaytype>NORMAL</displaytype>
+      <displaywidth>40</displaywidth>
+      <dynamicdefault></dynamicdefault>
+      <fieldtype>TEXT</fieldtype>
+      <help></help>
+      <isformula>F</isformula>
+      <ismandatory>F</ismandatory>
+      <label>URL</label>
+      <linktext></linktext>
+      <maxlength></maxlength>
+      <maxvalue></maxvalue>
+      <minvalue></minvalue>
+      <onparentdelete></onparentdelete>
+      <searchlevel>2</searchlevel>
+      <selectrecordtype></selectrecordtype>
+      <setting></setting>
+      <storevalue>T</storevalue>
+    </scriptcustomfield>
+  </scriptcustomfields>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_ptly_letras_nd_bill_redir">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole>CUSTOMER_CENTER|EMPLOYEE_CENTER|NETSUITE_SUPPORT_CENTER|NETSUITE_SUPPORT_CENTER__BASIC|[scriptid=customrole1018]|ONLINE_FORM_USER|PARTNER_CENTER|[scriptid=customrole1013]|SHOPPER|VENDOR_CENTER</audslctrole>
+      <custscript_ptly_letras_nd_bill_redir_1>vendbill.nl?entity=custscript_ptly_letras_nd_bill_redir_1&amp;whence=</custscript_ptly_letras_nd_bill_redir_1>
+      <isdeployed>T</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <recordtype>[scriptid=customtransaction_ns_letraxp]</recordtype>
+      <runasrole></runasrole>
+      <status>RELEASED</status>
+    </scriptdeployment>
+  </scriptdeployments>
+</workflowactionscript>

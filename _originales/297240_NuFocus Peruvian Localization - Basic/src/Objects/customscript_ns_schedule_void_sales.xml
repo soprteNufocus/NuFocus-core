@@ -1,0 +1,25 @@
+<scheduledscript scriptid="customscript_ns_schedule_void_sales">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NS Schedule Void Sales</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <scriptfile>[/SuiteScripts/NS_Schedule_Void_Sales.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_ns_schedule_void_sales">
+      <isdeployed>T</isdeployed>
+      <loglevel>ERROR</loglevel>
+      <status>SCHEDULED</status>
+      <title>NS Schedule Void Sales</title>
+      <recurrence>
+        <daily>
+          <everyxdays>1</everyxdays>
+          <repeat></repeat>
+          <startdate>2019-12-20</startdate>
+          <starttime>03:00:00Z</starttime>
+        </daily>
+      </recurrence>
+    </scriptdeployment>
+  </scriptdeployments>
+</scheduledscript>

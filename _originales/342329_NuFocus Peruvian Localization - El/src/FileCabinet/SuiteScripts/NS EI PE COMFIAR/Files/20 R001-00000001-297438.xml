@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Retention xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns="urn:sunat:names:specification:ubl:peru:schema:xsd:Retention-1">
+	<cbc:UBLVersionID>2.0</cbc:UBLVersionID>
+	<cbc:CustomizationID>1.0</cbc:CustomizationID>
+	<cbc:ID>R001-00000001</cbc:ID>
+	<cbc:IssueDate>2023-10-09</cbc:IssueDate>
+	<cac:AgentParty>
+		<cac:PartyIdentification>
+			<cbc:ID schemeID="6">20605164588</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<cbc:Name>NuFocus S.A.C.</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<cbc:ID>150140</cbc:ID>
+			<cbc:StreetName>Av. Primavera 517 Oficina 502</cbc:StreetName>
+			<cbc:CityName>Lima</cbc:CityName>
+			<cbc:CountrySubentity>Lima</cbc:CountrySubentity>
+			<cbc:District>San Borja</cbc:District>
+			<cac:Country>
+				<cbc:IdentificationCode>PE</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<cac:PartyLegalEntity>
+			<cbc:RegistrationName>NuFocus S.A.C.</cbc:RegistrationName>
+		</cac:PartyLegalEntity>
+	</cac:AgentParty>
+	<cac:ReceiverParty>
+		<cac:PartyIdentification>
+			<cbc:ID schemeID="6">20555893052</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<cbc:Name>MOVIL GROUP S.A.C.</cbc:Name>
+		</cac:PartyName>
+		<cac:PostalAddress>
+			<cbc:ID>150115</cbc:ID>
+			<cbc:StreetName>vendo direccion</cbc:StreetName>
+			<cbc:CityName>lima</cbc:CityName>
+			<cbc:CountrySubentity>lima</cbc:CountrySubentity>
+			<cbc:District>comas</cbc:District>
+			<cac:Country>
+				<cbc:IdentificationCode>PE</cbc:IdentificationCode>
+			</cac:Country>
+		</cac:PostalAddress>
+		<cac:PartyLegalEntity>
+			<cbc:RegistrationName>MOVIL GROUP S.A.C.</cbc:RegistrationName>
+		</cac:PartyLegalEntity>
+	</cac:ReceiverParty>
+	<sac:SUNATRetentionSystemCode>01</sac:SUNATRetentionSystemCode>
+	<sac:SUNATRetentionPercent>3</sac:SUNATRetentionPercent>
+	<cbc:Note>
+	</cbc:Note>
+	<cbc:TotalInvoiceAmount currencyID="PEN">467.03</cbc:TotalInvoiceAmount>
+	<sac:SUNATTotalPaid currencyID="PEN">15100.58</sac:SUNATTotalPaid>
+	<sac:SUNATRetentionDocumentReference>
+		<cbc:ID schemeID="01">F0041-2172998</cbc:ID>
+		<cbc:IssueDate>2023-10-09</cbc:IssueDate>
+		<cbc:TotalInvoiceAmount currencyID="USD">26483.48</cbc:TotalInvoiceAmount>
+		<cac:Payment>
+			<cbc:ID>1</cbc:ID>
+			<cbc:PaidAmount currencyID="USD">6710.81</cbc:PaidAmount>
+			<cbc:PaidDate>2023-10-09</cbc:PaidDate>
+		</cac:Payment>
+		<sac:SUNATRetentionInformation>
+			<sac:SUNATRetentionAmount currencyID="PEN">782.26</sac:SUNATRetentionAmount>
+			<sac:SUNATRetentionDate>2023-10-09</sac:SUNATRetentionDate>
+			<sac:SUNATNetTotalPaid currencyID="PEN">24510.79</sac:SUNATNetTotalPaid>
+			<cac:ExchangeRate>
+				<cbc:SourceCurrencyCode>USD</cbc:SourceCurrencyCode>
+				<cbc:TargetCurrencyCode>PEN</cbc:TargetCurrencyCode>
+				<cbc:CalculationRate>3.769</cbc:CalculationRate>
+				<cbc:Date>2023-10-09</cbc:Date>
+			</cac:ExchangeRate>
+		</sac:SUNATRetentionInformation>
+	</sac:SUNATRetentionDocumentReference>
+	<sac:SUNATRetentionDocumentReference>
+		<cbc:ID schemeID="01">F0041-2172998</cbc:ID>
+		<cbc:IssueDate>2023-10-09</cbc:IssueDate>
+		<cbc:TotalInvoiceAmount currencyID="USD">26483.48</cbc:TotalInvoiceAmount>
+		<cac:Payment>
+			<cbc:ID>1</cbc:ID>
+			<cbc:PaidAmount currencyID="USD">6710.81</cbc:PaidAmount>
+			<cbc:PaidDate>2023-10-09</cbc:PaidDate>
+		</cac:Payment>
+		<sac:SUNATRetentionInformation>
+			<sac:SUNATRetentionAmount currencyID="PEN">782.26</sac:SUNATRetentionAmount>
+			<sac:SUNATRetentionDate>2023-10-09</sac:SUNATRetentionDate>
+			<sac:SUNATNetTotalPaid currencyID="PEN">24510.79</sac:SUNATNetTotalPaid>
+			<cac:ExchangeRate>
+				<cbc:SourceCurrencyCode>USD</cbc:SourceCurrencyCode>
+				<cbc:TargetCurrencyCode>PEN</cbc:TargetCurrencyCode>
+				<cbc:CalculationRate>3.769</cbc:CalculationRate>
+				<cbc:Date>2023-10-09</cbc:Date>
+			</cac:ExchangeRate>
+		</sac:SUNATRetentionInformation>
+	</sac:SUNATRetentionDocumentReference>
+</Retention>

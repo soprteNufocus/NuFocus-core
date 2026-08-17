@@ -1,0 +1,25 @@
+<centercategory scriptid="custcentercategory_189_5091977_sb1_785">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_pe_cierre_anual]</centertab>
+  <label>Reportes</label>
+  <links>
+    <link>
+      <linklabel>Auditoria de Asientos de Cancelacion</linklabel>
+      <linkobject>[scriptid=customsearch_nf_aud_cc_cancelacion]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Auditoria de Asientos de Cierre</linklabel>
+      <linkobject>[scriptid=customsearch_nf_aud_cc_cierre]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Auditoria de Asientos de Apertura</linklabel>
+      <linkobject>[scriptid=customsearch_nf_aud_cc_apertura]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

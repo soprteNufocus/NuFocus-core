@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xliff xmlns:ns="netsuite" xmlns:ns3="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+    <file original="netsuite-database" source-language="es-ES" datatype="database" target-language="en-US">
+        <body>
+            <group ns:collection="custcollection_raet_strings">
+                <trans-unit id="RAET_INTEGRATION_ERROR_SUBSIDIARYCONFIG">
+                    <source>No existe configuración de Raet para la subsidiaria.</source>
+                    <target>The subsidiary has no RAET configuration.</target>
+                </trans-unit>
+                <trans-unit id="RAET_INTEGRATION_ERROR_ERRORCONFIG">
+                    <source>Existe un error o no están completas las parametrizaciones de la subsidiaria para la integración con Raet.</source>
+                    <target>There is an error or the settings of the subsidiary are not complete for the integration with Raet.</target>
+                </trans-unit>
+                <trans-unit id="RAET_INTEGRATION_ERROR_LOGINRAET">
+                    <source>Existe un error al acceder al servicio de logueo de RAET. Error {1}.</source>
+                    <target>There is an error accessing the RAET login service. Error {1}.</target>
+                </trans-unit>
+                <trans-unit id="RAET_INTEGRATION_ERROR_TENANTRAET">
+                    <source>Existe un error al acceder al servicio identificador de tenant RAET.</source>
+                    <target>There is an error accessing the RAET tenant identifier service. Error {1}.</target>
+                </trans-unit>
+                <trans-unit id="RAET_INTEGRATION_ERROR_JOURNAL">
+                    <source>Existe un error al acceder al servicio Journal de RAET. Error {1}.</source>
+                    <target>There is an error accessing the RAET Journal service. Error {1}.</target>
+                </trans-unit>
+                <trans-unit id="RAET_INTEGRATION_ERROR_JOURNALLINE">
+                    <source>Existe un error al acceder al servicio Journal_line de RAET. Error {1}.</source>
+                    <target>There is an error accessing the RAET Journal_line service. Error {1}.</target>
+                </trans-unit>
+                <trans-unit id="RAET_INTEGRATION_ERROR_TENANTERROR">
+                    <source>Identificador de tenant parametrizado no coincide con los obtenidos del servicio de RAET.</source>
+                    <target>Parameterized tenant identifier does not match those obtained from the RAET service.</target>
+                </trans-unit>
+            </group>
+        </body>
+    </file>
+</xliff>

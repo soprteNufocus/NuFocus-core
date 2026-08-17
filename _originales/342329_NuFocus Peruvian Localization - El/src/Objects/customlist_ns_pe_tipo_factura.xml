@@ -1,0 +1,59 @@
+<customlist scriptid="customlist_ns_pe_tipo_factura">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS PE Tipo de Factura</name>
+  <customvalues>
+    <customvalue scriptid="val_131844_5091977_580">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0101 - Venta lnterna</value>
+    </customvalue>
+    <customvalue scriptid="val_131845_5091977_906">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0102 - Exportación</value>
+    </customvalue>
+    <customvalue scriptid="val_131846_5091977_800">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0103 - No Domiciliados</value>
+    </customvalue>
+    <customvalue scriptid="val_131847_5091977_763">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0104 - Venta Interna (Anticipos)</value>
+    </customvalue>
+    <customvalue scriptid="val_131848_5091977_887">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0105 - Venta Itinerante</value>
+    </customvalue>
+    <customvalue scriptid="val_131849_5091977_538">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0106 - Factura Guía</value>
+    </customvalue>
+    <customvalue scriptid="val_131850_5091977_619">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0107 - Venta Arroz Pilado</value>
+    </customvalue>
+    <customvalue scriptid="val_131851_5091977_716">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0108 - Factura (Comprobante de Percepcion)</value>
+    </customvalue>
+    <customvalue scriptid="val_131852_5091977_606">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0110 - Factura (Guia remitente)</value>
+    </customvalue>
+    <customvalue scriptid="val_131853_5091977_491">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>0111 - Factura (Guia transportista)</value>
+    </customvalue>
+  </customvalues>
+</customlist>

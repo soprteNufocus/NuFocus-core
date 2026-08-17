@@ -1,0 +1,5 @@
+<subtab scriptid="custtab_ns_subtab_item">
+  <parent>[scriptid=custtab_tab_item]</parent>
+  <tabtype>ITEM</tabtype>
+  <title>NS Peru</title>
+</subtab>

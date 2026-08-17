@@ -1,0 +1,39 @@
+<customlist scriptid="customlist_ns_lis_tipo_wht">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS List Tipo WHT</name>
+  <customvalues>
+    <customvalue scriptid="val_292732_5091977_396">
+      <abbreviation>D</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Detraccion</value>
+    </customvalue>
+    <customvalue scriptid="val_292733_5091977_929">
+      <abbreviation>R</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Retencion No Domiciliado</value>
+    </customvalue>
+    <customvalue scriptid="val_292734_5091977_410">
+      <abbreviation>R</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Retencion 4ta Categoria</value>
+    </customvalue>
+    <customvalue scriptid="val_292736_5091977_821">
+      <abbreviation>-</abbreviation>
+      <isinactive>F</isinactive>
+      <value>---------</value>
+    </customvalue>
+    <customvalue scriptid="val_805874_5091977_239">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Retencion No Domiciliado Dividendos</value>
+    </customvalue>
+    <customvalue scriptid="val_805875_5091977_358">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Retencion No Domiciliado Dividendos</value>
+    </customvalue>
+  </customvalues>
+</customlist>

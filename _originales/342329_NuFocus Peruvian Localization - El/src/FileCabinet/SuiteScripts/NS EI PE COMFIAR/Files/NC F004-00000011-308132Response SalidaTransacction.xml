@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><SalidaTransaccionResponse xmlns="http://comfiar.com.ar/webservice/"><SalidaTransaccionResult><?xml version="1.0" encoding="iso-8859-1"?>
+<comprobantes>
+	<Comprobante>
+		<informacionOrganismo>
+			<ComprobanteProcesado><?xml version="1.0" encoding="iso-8859-1"?>
+<CreditNote xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:CreditNote-2">
+	<ext:UBLExtensions>
+		<ext:UBLExtension>
+			<ext:ExtensionContent>
+				<ds:Signature Id="IDSignSP">
+					<SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#">
+						<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+						<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+						<Reference URI="">
+							<Transforms>
+								<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+							</Transforms>
+							<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+							<DigestValue>jN5uXMPcgnl7Nqq+dxc4sa5hZFk=</DigestValue>
+						</Reference>
+					</SignedInfo>
+					<SignatureValue xmlns="http://www.w3.org/2000/09/xmldsig#">jm6EGR9qDKu8ijf/mv+HIpfo8aGOMEvSu/SSP7mnRvUfkqyqHgl7/ncFfD+kyNnrtOpWYAWO2robDGOqh2s7LgEAfyO+R37c4uk9Os/c9uTDlu4m2KNzM+Fn7ike8fXvLJ8h7EaR+Ehq8fVsOLOBR24kjP6qheKGH5Z7ZG+XrG5VOjGykiIAMeQsgyHTa2PgQ5nXLrPDvDTZXypXnAjtfELwoXHdoOoYahvQedI3gkANWy3BcvwsM+zCEHRv/H53iT4tSxPOnAelMhB4vkyQxr6P4NUdd0KzXAUV3Tc508Rx467yru3kF0WMfo4MHPH5b1oahHdQy8qRJxhAm+m2qQ==</SignatureValue>
+					<KeyInfo xmlns="http://www.w3.org/2000/09/xmldsig#">
+						<X509Data>
+							<X509SubjectName>C=PE, O=APG CONSULTING PERU S.A.C., OID.2.5.4.97=20603399031, OU=Issued by SENDA TI SOLUTIONS [PE1], OU=GERENCIA, T=GERENTE GENERAL, S=LIMA - LIMA, L=CHORRILLOS, SERIALNUMBER=DNI:08226009, SN=DE GENNARO SOUSA, G=GIAN GIORGIO MARIA, CN=GIAN GIORGIO MARIA DE GENNARO SOUSA, E=gian@comfiar.com.pe</X509SubjectName>
+							<X509Certificate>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</X509Certificate>
+						</X509Data>
+					</KeyInfo>
+				</ds:Signature>
+			</ext:ExtensionContent>
+		</ext:UBLExtension>
+	</ext:UBLExtensions>
+	<cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+	<cbc:CustomizationID>2.0</cbc:CustomizationID>
+	<cbc:ID>F004-00000011</cbc:ID>
+	<cbc:IssueDate>2024-02-05</cbc:IssueDate>
+	<cbc:Note languageLocaleID="1000">CINCO MIL   CON 00/100 PEN</cbc:Note>
+	<cbc:DocumentCurrencyCode>PEN</cbc:DocumentCurrencyCode>
+	<cac:DiscrepancyResponse>
+		<cbc:ReferenceID>F004-00000030</cbc:ReferenceID>
+		<cbc:ResponseCode>10</cbc:ResponseCode>
+		<cbc:Description>Otros Conceptos </cbc:Description>
+	</cac:DiscrepancyResponse>
+	<cac:BillingReference>
+		<cac:InvoiceDocumentReference>
+			<cbc:ID>F004-00000030</cbc:ID>
+			<cbc:DocumentTypeCode>01</cbc:DocumentTypeCode>
+		</cac:InvoiceDocumentReference>
+	</cac:BillingReference>
+	<cac:Signature>
+		<cbc:ID>IDSignSP</cbc:ID>
+		<cac:SignatoryParty>
+			<cac:PartyIdentification>
+				<cbc:ID>20605164588</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>NUFOCUS S.A.C.</cbc:Name>
+			</cac:PartyName>
+		</cac:SignatoryParty>
+		<cac:DigitalSignatureAttachment>
+			<cac:ExternalReference>
+				<cbc:URI>#SignatureSP</cbc:URI>
+			</cac:ExternalReference>
+		</cac:DigitalSignatureAttachment>
+	</cac:Signature>
+	<cac:AccountingSupplierParty>
+		<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6">20605164588</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>NuFocus S.A.C.</cbc:Name>
+			</cac:PartyName>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>NuFocus S.A.C.</cbc:RegistrationName>
+				<cac:RegistrationAddress>
+					<cbc:ID>150140</cbc:ID>
+					<cbc:AddressTypeCode>0000</cbc:AddressTypeCode>
+					<cbc:CityName>Lima</cbc:CityName>
+					<cbc:CountrySubentity>Lima</cbc:CountrySubentity>
+					<cbc:District>San Borja</cbc:District>
+					<cac:AddressLine>
+						<cbc:Line>Av. Primavera #517 Oficina 502</cbc:Line>
+					</cac:AddressLine>
+					<cac:Country>
+						<cbc:IdentificationCode>PE</cbc:IdentificationCode>
+					</cac:Country>
+				</cac:RegistrationAddress>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+	</cac:AccountingSupplierParty>
+	<cac:AccountingCustomerParty>
+		<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6">20335020872</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PhysicalLocation>
+				<cbc:Description>Lima</cbc:Description>
+			</cac:PhysicalLocation>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>HEWLETT - PACKARD PERU S.R.L.</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+	</cac:AccountingCustomerParty>
+	<cac:TaxTotal>
+		<cbc:TaxAmount currencyID="PEN">0</cbc:TaxAmount>
+		<cac:TaxSubtotal>
+			<cbc:TaxableAmount currencyID="PEN">5000</cbc:TaxableAmount>
+			<cbc:TaxAmount currencyID="PEN">0</cbc:TaxAmount>
+			<cac:TaxCategory>
+				<cac:TaxScheme>
+					<cbc:ID>9997</cbc:ID>
+					<cbc:Name>EXO</cbc:Name>
+					<cbc:TaxTypeCode>VAT</cbc:TaxTypeCode>
+				</cac:TaxScheme>
+			</cac:TaxCategory>
+		</cac:TaxSubtotal>
+	</cac:TaxTotal>
+	<cac:LegalMonetaryTotal>
+		<cbc:LineExtensionAmount currencyID="PEN">5000.00</cbc:LineExtensionAmount>
+		<cbc:TaxInclusiveAmount currencyID="PEN">5000.00</cbc:TaxInclusiveAmount>
+		<cbc:PayableAmount currencyID="PEN">5000.00</cbc:PayableAmount>
+	</cac:LegalMonetaryTotal>
+	<cac:CreditNoteLine>
+		<cbc:ID>1</cbc:ID>
+		<cbc:CreditedQuantity unitCode="NIU">100</cbc:CreditedQuantity>
+		<cbc:LineExtensionAmount currencyID="PEN">5000.00</cbc:LineExtensionAmount>
+		<cac:PricingReference>
+			<cac:AlternativeConditionPrice>
+				<cbc:PriceAmount currencyID="PEN">50.00</cbc:PriceAmount>
+				<cbc:PriceTypeCode>01</cbc:PriceTypeCode>
+			</cac:AlternativeConditionPrice>
+		</cac:PricingReference>
+		<cac:TaxTotal>
+			<cbc:TaxAmount currencyID="PEN">0.00</cbc:TaxAmount>
+			<cac:TaxSubtotal>
+				<cbc:TaxableAmount currencyID="PEN">5000.00</cbc:TaxableAmount>
+				<cbc:TaxAmount currencyID="PEN">0.00</cbc:TaxAmount>
+				<cac:TaxCategory>
+					<cbc:Percent>0.00</cbc:Percent>
+					<cbc:TaxExemptionReasonCode>20</cbc:TaxExemptionReasonCode>
+					<cac:TaxScheme>
+						<cbc:ID>9997</cbc:ID>
+						<cbc:Name>EXO</cbc:Name>
+						<cbc:TaxTypeCode>VAT</cbc:TaxTypeCode>
+					</cac:TaxScheme>
+				</cac:TaxCategory>
+			</cac:TaxSubtotal>
+		</cac:TaxTotal>
+		<cac:Item>
+			<cbc:Description>FARO TRASERO DERECHO</cbc:Description>
+			<cac:SellersItemIdentification>
+				<cbc:ID>Faro trasero derecho</cbc:ID>
+			</cac:SellersItemIdentification>
+		</cac:Item>
+		<cac:Price>
+			<cbc:PriceAmount currencyID="PEN">50</cbc:PriceAmount>
+		</cac:Price>
+	</cac:CreditNoteLine>
+</CreditNote></ComprobanteProcesado>
+		</informacionOrganismo>
+		<informacionComfiar>
+			<Estado>AUTORIZADO</Estado>
+			<mensajes>
+				<mensaje>
+					<identificador></identificador>
+					<mensaje>Nubefact DEMO</mensaje>
+				</mensaje>
+			</mensajes>
+		</informacionComfiar>
+		<RespuestaSUNAT><?xml version="1.0" encoding="UTF-8"?>
+<ar:ApplicationResponse xmlns:ar="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+	<ext:UBLExtensions>
+		<ext:UBLExtension>
+			<ext:ExtensionContent>
+				<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="SignNUBEFACT">
+					<SignedInfo>
+						<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+						<SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" />
+						<Reference URI="">
+							<Transforms>
+								<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+							</Transforms>
+							<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+							<DigestValue>7mGAY8uxq3hKA9EBYG3izeujhcoRbMNF0p/PPs+Egi0=</DigestValue>
+						</Reference>
+					</SignedInfo>
+					<SignatureValue>B7as6NNoOTt9G3t5kUvHmV5l6u2bxRznDlHcYVQTBCm4XbhrgTTMCy6UbAlhANG+gEDPBo/COjT7QHLm0dpm4Hqq7VAbGO/ixx17ohSGXPOcuzLoAmQJNcpL4xMzjNwP3xWezPgvC8ykH1NF+9aijbUm4VGuIAtA+UAWhMqknUlCv8QGdpc1BEP7yvRJwxd4CEYlrz4SYCDa/cS1PsGWtqTPQvBV1PoWwti9wtEviYI0BZJrZnCKyyZIKBpZXjLBtpk8UlRoReDtET4S741QTZpzENCB6wVELI/uFHmJtw7IQiGC9xs3VO4eEUzGSA98ALx2J9xBi6ItYxqcnVXOBw==</SignatureValue>
+					<KeyInfo>
+						<X509Data>
+							<X509Certificate>MIIDVjCCAj6gAwIBAgIEX1Fj1DANBgkqhkiG9w0BAQsFADBtMQswCQYDVQQGEwJQRTENMAsGA1UECAwETElNQTETMBEGA1UEBwwKTUlSQUZMT1JFUzERMA8GA1UECgwITlVCRUZBQ1QxCzAJBgNVBAsMAlRJMRowGAYDVQQDDBFOT01CUkVTIEFQRUxMSURPUzAeFw0yMDA5MDMyMTQ0NTJaFw0yNTA5MDMyMTQ0NTJaMG0xCzAJBgNVBAYTAlBFMQ0wCwYDVQQIDARMSU1BMRMwEQYDVQQHDApNSVJBRkxPUkVTMREwDwYDVQQKDAhOVUJFRkFDVDELMAkGA1UECwwCVEkxGjAYBgNVBAMMEU5PTUJSRVMgQVBFTExJRE9TMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlXp8JnUgzHp3V6Sz704qsfB6NFKlE4swhoG2BHDfEcNjmhKkuGts2S2UZJtKJ3hjdijxEqbkWGK9jIpPNKujcdNlPWy0G6UZz/6IL4M51CBAzQmITgWThayGRZ6xNW5v3VclIteOTeapqRs5Rh9pFkK1e9mfk8ve3YHdyJJLalNKHxq6T3RSkCt//LZAPHBAZf1gSg46kzeOSIurxCJ9Ht1aKg/1RqbQQ9wA0f7l7chDY3I9uyrZrM1jagFJ3aSAIxnE2In8JNC65Q+aSCTeWYyTU6WCFfI91wsBxiCaaup50TNRRvyVSXGf0O6YDTSGp4O9yfExy5qBCSB4JY/hQwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQBKJOduSO0lbHGMtV4ewoWz3khJkTVdSNCEzR8Ci6Gf6FMUffM1YjIqE2R6TtqmtmzjXCvrcfzmlvSb3B3Q2xbztjKpQpBPEMHSifG7lyafG6jt/2knz6WO2jYfWQZDi7pj4Nvz1kUhoeTKT8qS1CM6ddkWrbO5MhMPGPmMoCN5TRQuBZALiVfX0Y4GJwufg5guiPC4Qj8hoYQwccossW93LAF27ZfPZoHeVDX/8fXvZcU6wEXuUlGeXwnKYg/6pP4IUfnbf5TgBH1J25s8+2B296ktDsGsmLLoI+qgkouBH5jC6UXp4FFvdnjaT0gV2oDcaZ43pPVnjjFmj4q1WZvY</X509Certificate>
+						</X509Data>
+					</KeyInfo>
+				</Signature>
+			</ext:ExtensionContent>
+		</ext:UBLExtension>
+	</ext:UBLExtensions>
+	<cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+	<cbc:CustomizationID>1.0</cbc:CustomizationID>
+	<cbc:ID>0251374b-a02f-44a5-8517-353d1dc3636a</cbc:ID>
+	<cbc:IssueDate>2024-02-05</cbc:IssueDate>
+	<cbc:IssueTime>12:33:03.00107</cbc:IssueTime>
+	<cbc:ResponseDate>2024-02-05</cbc:ResponseDate>
+	<cbc:ResponseTime>12:33:03.00410</cbc:ResponseTime>
+	<cbc:Note>Nubefact DEMO</cbc:Note>
+	<cbc:Note>ESTE DOCUMENTO NO TIENE VALIDEZ LEGAL</cbc:Note>
+	<cac:Signature>
+		<cbc:ID>SignNUBEFACT</cbc:ID>
+		<cbc:Note>WWW.NUBEFACT.COM</cbc:Note>
+		<cac:SignatoryParty>
+			<cac:PartyIdentification>
+				<cbc:ID>20600695771</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>NUBEFACT</cbc:Name>
+			</cac:PartyName>
+		</cac:SignatoryParty>
+		<cac:DigitalSignatureAttachment>
+			<cac:ExternalReference>
+				<cbc:URI>#SignNUBEFACT</cbc:URI>
+			</cac:ExternalReference>
+		</cac:DigitalSignatureAttachment>
+	</cac:Signature>
+	<cac:SenderParty>
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID schemeAgencyName="PE:SUNAT" schemeID="6" schemeURI="urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo6">20605164588</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+	</cac:SenderParty>
+	<cac:ReceiverParty>
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID schemeAgencyName="PE:SUNAT" schemeID="6" schemeURI="urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo6">20600695771</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+	</cac:ReceiverParty>
+	<cac:DocumentResponse>
+		<cac:Response>
+			<cbc:ReferenceID>F004-00000011</cbc:ReferenceID>
+			<cbc:ResponseCode listAgencyName="PE:SUNAT">0</cbc:ResponseCode>
+			<cbc:Description>La Nota de Crédito Electrónica F004-00000011 ha sido ACEPTADA</cbc:Description>
+			<cac:Status>
+				<cbc:StatusReasonCode listURI="urn:pe:gob:sunat:cpe:see:gem:codigos:codigoretorno">0000</cbc:StatusReasonCode>
+				<cbc:StatusReason>Nubefact DEMO</cbc:StatusReason>
+			</cac:Status>
+			<cac:Status>
+				<cbc:StatusReasonCode listURI="urn:pe:gob:sunat:cpe:see:gem:codigos:codigoretorno">0001</cbc:StatusReasonCode>
+				<cbc:StatusReason>ESTE DOCUMENTO NO TIENE VALIDEZ LEGAL</cbc:StatusReason>
+			</cac:Status>
+		</cac:Response>
+		<cac:DocumentReference>
+			<cbc:ID>F004-00000011</cbc:ID>
+			<cbc:IssueDate>2024-02-05</cbc:IssueDate>
+			<cbc:DocumentTypeCode>07</cbc:DocumentTypeCode>
+			<cac:Attachment>
+				<cac:ExternalReference>
+					<cbc:DocumentHash>jN5uXMPcgnl7Nqq+dxc4sa5hZFk=</cbc:DocumentHash>
+				</cac:ExternalReference>
+			</cac:Attachment>
+		</cac:DocumentReference>
+		<cac:IssuerParty>
+			<cac:PartyLegalEntity>
+				<cbc:CompanyID schemeID="6">20605164588</cbc:CompanyID>
+			</cac:PartyLegalEntity>
+		</cac:IssuerParty>
+		<cac:RecipientParty>
+			<cac:PartyLegalEntity>
+				<cbc:CompanyID schemeID="6">20335020872</cbc:CompanyID>
+			</cac:PartyLegalEntity>
+		</cac:RecipientParty>
+	</cac:DocumentResponse>
+</ar:ApplicationResponse></RespuestaSUNAT>
+	</Comprobante>
+	<Transaccion>
+		<ID>279</ID>
+		<Estado>Transacci�n Exitosa</Estado>
+		<Fecha>05/02/2024</Fecha>
+		<PuntoDeVenta>4</PuntoDeVenta>
+		<TipoComprobante>7</TipoComprobante>
+		<Usuario>WS-TEST-NUFOCUS</Usuario>
+		<Formato>Comprobantes XML - UBL 2.1 - ISO (Publica)</Formato>
+		<Version>7.5.60.24767</Version>
+		<ComprobantesPendientes>NO</ComprobantesPendientes>
+		<ProcesadoPorOrganismo>SI</ProcesadoPorOrganismo>
+	</Transaccion>
+</comprobantes></SalidaTransaccionResult></SalidaTransaccionResponse></soap:Body></soap:Envelope>

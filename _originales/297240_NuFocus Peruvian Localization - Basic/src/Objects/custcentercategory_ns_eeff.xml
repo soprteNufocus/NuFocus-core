@@ -1,0 +1,25 @@
+<centercategory scriptid="custcentercategory_ns_eeff">
+  <center>BASIC</center>
+  <centertab>BASICCENTERREPORTS</centertab>
+  <label>NuFocus - EEFF</label>
+  <links>
+    <link>
+      <linklabel>Estado de Resultados x Función </linklabel>
+      <linkobject>[scriptid=customreport_402_5091977_537]</linkobject>
+      <linktasktype>[NOT_YET_SUPPORTED]</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Estado de Resultados x Naturaleza </linklabel>
+      <linkobject>[scriptid=customreport_401_5091977_501]</linkobject>
+      <linktasktype>[NOT_YET_SUPPORTED]</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Estado de Situación Financiera (B/G)</linklabel>
+      <linkobject>[scriptid=customreport_406_5091977_823]</linkobject>
+      <linktasktype>[NOT_YET_SUPPORTED]</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

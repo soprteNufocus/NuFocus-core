@@ -1,0 +1,298 @@
+<workflow scriptid="customworkflow_ptly_letra_pp_canje">
+  <description></description>
+  <initcontexts></initcontexts>
+  <initeventtypes></initeventtypes>
+  <initlocalizationcontext></initlocalizationcontext>
+  <initoncreate>T</initoncreate>
+  <initonvieworupdate>T</initonvieworupdate>
+  <initsavedsearchcondition></initsavedsearchcondition>
+  <inittriggertype></inittriggertype>
+  <isinactive>F</isinactive>
+  <islogenabled>T</islogenabled>
+  <keephistory>ALWAYS</keephistory>
+  <name>PTLY - Letra PP Canje de Letra</name>
+  <recordtypes>[scriptid=customrecord_ptly_letra_pp_canje]</recordtypes>
+  <releasestatus>RELEASED</releasestatus>
+  <runasadmin>T</runasadmin>
+  <initcondition>
+    <formula></formula>
+    <type>VISUAL_BUILDER</type>
+  </initcondition>
+  <workflowstates>
+    <workflowstate scriptid="workflowstate43">
+      <description></description>
+      <donotexitworkflow>F</donotexitworkflow>
+      <name>Init State</name>
+      <positionx>243</positionx>
+      <positiony>133</positiony>
+      <workflowactions triggertype="BEFORELOAD">
+        <setdisplaytypeaction scriptid="workflowaction145">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes></contexttypes>
+          <displaytype>DISABLED</displaytype>
+          <eventtypes>CREATE|EDIT</eventtypes>
+          <field>[scriptid=customrecord_ptly_letra_pp_canje.custrecord_ptly_letra_pp_canje_estado]</field>
+          <isinactive>F</isinactive>
+          <issublistfield>F</issublistfield>
+          <initcondition>
+            <formula><![CDATA[isEmpty("Estado") = 'T']]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Estado</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_canje.custrecord_ptly_letra_pp_canje_estado]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </setdisplaytypeaction>
+        <addbuttonaction scriptid="workflowaction149">
+          <checkconditionbeforeexecution>T</checkconditionbeforeexecution>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes></contexttypes>
+          <eventtypes>VIEW</eventtypes>
+          <isinactive>F</isinactive>
+          <label>Generar Letra(s)</label>
+          <saverecordfirst>F</saverecordfirst>
+          <initcondition>
+            <formula><![CDATA[isEmpty("Estado") = 'T']]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Estado</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_canje.custrecord_ptly_letra_pp_canje_estado]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </addbuttonaction>
+        <lockrecordaction scriptid="workflowaction150">
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes>USERINTERFACE</contexttypes>
+          <eventtypes>EDIT|VIEW</eventtypes>
+          <isinactive>F</isinactive>
+          <initcondition>
+            <formula><![CDATA["Estado" IN ("Letra - Estado Proceso1","Letra - Estado Proceso2")]]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Estado</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_canje.custrecord_ptly_letra_pp_canje_estado]</value>
+              </parameter>
+              <parameter>
+                <name>Letra - Estado Proceso1</name>
+                <selectrecordtype>[scriptid=customrecord_ptly_estado_proc]</selectrecordtype>
+                <value>[scriptid=customrecord_ptly_estado_proc.val_193756_5091977_171]</value>
+              </parameter>
+              <parameter>
+                <name>Letra - Estado Proceso2</name>
+                <selectrecordtype>[scriptid=customrecord_ptly_estado_proc]</selectrecordtype>
+                <value>[scriptid=customrecord_ptly_estado_proc.val_193754_5091977_984]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </lockrecordaction>
+        <customaction scriptid="workflowaction152">
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes></contexttypes>
+          <eventtypes>VIEW</eventtypes>
+          <isinactive>F</isinactive>
+          <resultfield></resultfield>
+          <scheduledelay></scheduledelay>
+          <schedulemode>DELAY</schedulemode>
+          <schedulerecurrence></schedulerecurrence>
+          <scheduletimeofday></scheduletimeofday>
+          <scheduletimeunit></scheduletimeunit>
+          <scripttype>[scriptid=customscript_ptly_letras_pp_canje_inv_wf]</scripttype>
+          <initcondition>
+            <formula><![CDATA["Estado" IN ("Letra - Estado Proceso1")]]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Estado</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_canje.custrecord_ptly_letra_pp_canje_estado]</value>
+              </parameter>
+              <parameter>
+                <name>Letra - Estado Proceso1</name>
+                <selectrecordtype>[scriptid=customrecord_ptly_estado_proc]</selectrecordtype>
+                <value>[scriptid=customrecord_ptly_estado_proc.val_193754_5091977_984]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+          <parametersettings>
+            <parametersetting>
+              <targetparameter>[scriptid=customscript_ptly_letras_pp_canje_inv_wf.custscript_ptly_letras_pp_canje_inv_wf_1]</targetparameter>
+              <valuechecked></valuechecked>
+              <valuedate></valuedate>
+              <valuefield></valuefield>
+              <valueformula></valueformula>
+              <valuejoinfield></valuejoinfield>
+              <valueselect></valueselect>
+              <valuetext>customscript_ptly_letras_pp_canje_mr</valuetext>
+            </parametersetting>
+            <parametersetting>
+              <targetparameter>[scriptid=customscript_ptly_letras_pp_canje_inv_wf.custscript_ptly_letras_pp_canje_inv_wf_2]</targetparameter>
+              <valuechecked></valuechecked>
+              <valuedate></valuedate>
+              <valuefield></valuefield>
+              <valueformula></valueformula>
+              <valuejoinfield></valuejoinfield>
+              <valueselect></valueselect>
+              <valuetext>customdeploy1</valuetext>
+            </parametersetting>
+          </parametersettings>
+        </customaction>
+      </workflowactions>
+      <workflowactions triggertype="AFTERSUBMIT">
+        <customaction scriptid="workflowaction153">
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes></contexttypes>
+          <eventtypes>CREATE|EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <resultfield></resultfield>
+          <scheduledelay></scheduledelay>
+          <schedulemode>DELAY</schedulemode>
+          <schedulerecurrence></schedulerecurrence>
+          <scheduletimeofday></scheduletimeofday>
+          <scheduletimeunit></scheduletimeunit>
+          <scripttype>[scriptid=customscript_ptly_letras_pp_canje_inv_wf]</scripttype>
+          <initcondition>
+            <formula><![CDATA["Estado" IN ("Letra - Estado Proceso1")]]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Estado</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_canje.custrecord_ptly_letra_pp_canje_estado]</value>
+              </parameter>
+              <parameter>
+                <name>Letra - Estado Proceso1</name>
+                <selectrecordtype>[scriptid=customrecord_ptly_estado_proc]</selectrecordtype>
+                <value>[scriptid=customrecord_ptly_estado_proc.val_193754_5091977_984]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+          <parametersettings>
+            <parametersetting>
+              <targetparameter>[scriptid=customscript_ptly_letras_pp_canje_inv_wf.custscript_ptly_letras_pp_canje_inv_wf_1]</targetparameter>
+              <valuechecked></valuechecked>
+              <valuedate></valuedate>
+              <valuefield></valuefield>
+              <valueformula></valueformula>
+              <valuejoinfield></valuejoinfield>
+              <valueselect></valueselect>
+              <valuetext>customscript_ptly_letras_pp_canje_mr</valuetext>
+            </parametersetting>
+            <parametersetting>
+              <targetparameter>[scriptid=customscript_ptly_letras_pp_canje_inv_wf.custscript_ptly_letras_pp_canje_inv_wf_2]</targetparameter>
+              <valuechecked></valuechecked>
+              <valuedate></valuedate>
+              <valuefield></valuefield>
+              <valueformula></valueformula>
+              <valuejoinfield></valuejoinfield>
+              <valueselect></valueselect>
+              <valuetext>customdeploy1</valuetext>
+            </parametersetting>
+          </parametersettings>
+        </customaction>
+        <customaction scriptid="workflowaction161">
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes></contexttypes>
+          <eventtypes>CREATE|EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <resultfield></resultfield>
+          <scheduledelay></scheduledelay>
+          <schedulemode>DELAY</schedulemode>
+          <schedulerecurrence></schedulerecurrence>
+          <scheduletimeofday></scheduletimeofday>
+          <scheduletimeunit></scheduletimeunit>
+          <scripttype>[scriptid=customscript_ptly_letra_pp_canje_line_wf]</scripttype>
+          <initcondition>
+            <formula><![CDATA[isEmpty("Estado") = 'T']]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Estado</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_canje.custrecord_ptly_letra_pp_canje_estado]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </customaction>
+      </workflowactions>
+      <workflowtransitions>
+        <workflowtransition scriptid="workflowtransition242">
+          <buttonaction>[scriptid=customworkflow_ptly_letra_pp_canje.workflowstate43.workflowaction149]</buttonaction>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes></contexttypes>
+          <eventtypes></eventtypes>
+          <scheduledelay></scheduledelay>
+          <scheduletimeunit></scheduletimeunit>
+          <tostate>[scriptid=customworkflow_ptly_letra_pp_canje.workflowstate45]</tostate>
+          <triggertype></triggertype>
+          <waitforworkflow></waitforworkflow>
+          <waitforworkflowstate></waitforworkflowstate>
+          <initcondition>
+            <formula></formula>
+            <type>VISUAL_BUILDER</type>
+          </initcondition>
+        </workflowtransition>
+      </workflowtransitions>
+    </workflowstate>
+    <workflowstate scriptid="workflowstate45">
+      <description></description>
+      <donotexitworkflow>F</donotexitworkflow>
+      <name>Second State</name>
+      <positionx>243</positionx>
+      <positiony>233</positiony>
+      <workflowactions triggertype="ONENTRY">
+        <setfieldvalueaction scriptid="workflowaction148">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes></contexttypes>
+          <eventtypes></eventtypes>
+          <field>[scriptid=customrecord_ptly_letra_pp_canje.custrecord_ptly_letra_pp_canje_estado]</field>
+          <isinactive>F</isinactive>
+          <scheduledelay></scheduledelay>
+          <schedulemode>DELAY</schedulemode>
+          <schedulerecurrence></schedulerecurrence>
+          <scheduletimeofday></scheduletimeofday>
+          <scheduletimeunit></scheduletimeunit>
+          <valuechecked>F</valuechecked>
+          <valuedate></valuedate>
+          <valuefield></valuefield>
+          <valueformula></valueformula>
+          <valuejoinfield></valuejoinfield>
+          <valueselect>[scriptid=customrecord_ptly_estado_proc.val_193754_5091977_984]</valueselect>
+          <valuetext></valuetext>
+          <valuetype>STATIC</valuetype>
+          <initcondition>
+            <formula></formula>
+            <type>VISUAL_BUILDER</type>
+          </initcondition>
+        </setfieldvalueaction>
+      </workflowactions>
+      <workflowtransitions>
+        <workflowtransition scriptid="workflowtransition243">
+          <buttonaction></buttonaction>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes></contexttypes>
+          <eventtypes></eventtypes>
+          <scheduledelay></scheduledelay>
+          <scheduletimeunit></scheduletimeunit>
+          <tostate>[scriptid=customworkflow_ptly_letra_pp_canje.workflowstate43]</tostate>
+          <triggertype></triggertype>
+          <waitforworkflow></waitforworkflow>
+          <waitforworkflowstate></waitforworkflowstate>
+          <initcondition>
+            <formula><![CDATA[isEmpty("Estado") = 'F']]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Estado</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_canje.custrecord_ptly_letra_pp_canje_estado]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </workflowtransition>
+      </workflowtransitions>
+    </workflowstate>
+  </workflowstates>
+</workflow>

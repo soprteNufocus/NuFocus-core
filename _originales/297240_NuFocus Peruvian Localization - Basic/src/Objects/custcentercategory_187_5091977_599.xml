@@ -1,0 +1,25 @@
+<centercategory scriptid="custcentercategory_187_5091977_599">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_audit_pe]</centertab>
+  <label>Compras</label>
+  <links>
+    <link>
+      <linklabel>Detraccion en Cuentas por Pagar (LegacyTax)</linklabel>
+      <linkobject>[scriptid=customsearch_ns_pe_aud_detrac_pagar_lt]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>RxH 4ta en Cuentas por Pagar (LegacyTax)</linklabel>
+      <linkobject>[scriptid=customsearch_ns_pe_aud_4ta_cat_rxh]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>No Domiciliados en Cuentas por Pagar (LegacyTax)</linklabel>
+      <linkobject>[scriptid=customsearch_ns_pe_aud_nodoc_lt]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

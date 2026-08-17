@@ -1,0 +1,184 @@
+<pdf>
+  <head>
+    <link name="NotoSans" type="font" subtype="truetype" src="${nsfont.NotoSans_Regular}" src-bold="${nsfont.NotoSans_Bold}" src-italic="${nsfont.NotoSans_Italic}" src-bolditalic="${nsfont.NotoSans_BoldItalic}" bytes="2" />
+    <#if .locale == "zh_CN">
+      <link name="NotoSansCJKsc" type="font" subtype="opentype" src="${nsfont.NotoSansCJKsc_Regular}" src-bold="${nsfont.NotoSansCJKsc_Bold}" bytes="2" />
+    <#elseif .locale == "zh_TW">
+      <link name="NotoSansCJKtc" type="font" subtype="opentype" src="${nsfont.NotoSansCJKtc_Regular}" src-bold="${nsfont.NotoSansCJKtc_Bold}" bytes="2" />
+    <#elseif .locale == "ja_JP">
+      <link name="NotoSansCJKjp" type="font" subtype="opentype" src="${nsfont.NotoSansCJKjp_Regular}" src-bold="${nsfont.NotoSansCJKjp_Bold}" bytes="2" />
+    <#elseif .locale == "ko_KR">
+      <link name="NotoSansCJKkr" type="font" subtype="opentype" src="${nsfont.NotoSansCJKkr_Regular}" src-bold="${nsfont.NotoSansCJKkr_Bold}" bytes="2" />
+    <#elseif .locale == "th_TH">
+      <link name="NotoSansThai" type="font" subtype="opentype" src="${nsfont.NotoSansThai_Regular}" src-bold="${nsfont.NotoSansThai_Bold}" bytes="2" />
+    </#if>
+      <macrolist>
+          <macro id="nlheader">
+              <table width="100%">
+                  <!--<tr>
+                    <td><span font-size="14px">${record.subsidiary.custrecord_nf_nombrerepresentantelegal}</span></td>
+                  </tr>-->
+                  <tr>
+                    <td><span font-size="12px"><#if record.subsidiary.addressee?length != 0>${record.subsidiary.addressee}<br /></#if><#if record.subsidiary.addr1?length != 0>${record.subsidiary.addr1}<br /></#if><#if record.subsidiary.addr2?length != 0>${record.subsidiary.addr2}<br /></#if><#if record.subsidiary.addr3?length != 0>${record.subsidiary.addr3}<br /></#if><#if record.subsidiary.shipstate?length != 0>${record.subsidiary.shipstate}</#if><#if record.subsidiary.city?length != 0> ${record.subsidiary.city}<br />Peru</#if></span></td>
+                  </tr>
+                  <tr>
+                    <td><span font-size="12px">RUC: ${record.subsidiary.federalidnumber}</span></td>
+                  </tr>
+            </table>
+          </macro>
+          <macro id="nlfooter">
+          </macro>
+      </macrolist>
+      <style type="text/css">* {
+      <#if .locale == "zh_CN">
+        font-family: NotoSans, NotoSansCJKsc, sans-serif;
+      <#elseif .locale == "zh_TW">
+        font-family: NotoSans, NotoSansCJKtc, sans-serif;
+      <#elseif .locale == "ja_JP">
+        font-family: NotoSans, NotoSansCJKjp, sans-serif;
+      <#elseif .locale == "ko_KR">
+        font-family: NotoSans, NotoSansCJKkr, sans-serif;
+      <#elseif .locale == "th_TH">
+        font-family: NotoSans, NotoSansThai, sans-serif;
+      <#else>
+        font-family: NotoSans, sans-serif;
+      </#if>
+      }
+        .columnas-title {
+          padding: 0px 10px 0px 10px;
+          font-size: 8px;
+          font-weight: bold;
+          margin:0px;
+        }
+        .columnas {
+          padding: 0px 10px 0px 10px;
+          font-size: 8px;
+          margin:0px;
+        }
+        .tablas{
+          border-radius: 5px;
+        }
+        
+  </style>
+  </head>
+  <body header="nlheader" header-height="100px" footer="nlfooter" footer-height="20pt" size="A5-LANDSCAPE">
+    <#list record.dataLetras as letras>
+      <table margin-top="50px" width="100%">
+      <tr>
+        <td rowspan="6" width="15%" height="100" border="0.5px" vertical-align="middle">
+        <p text-align="left" width="100%" class="columnas">
+          Cl&aacute;usulas Especiales:
+        </p>
+          <ol text-align="left" width="100%" class="columnas" marker-type="decimal">
+            <li><p margin="0">
+              En caso de mora, esta Letra de Cambio generar&aacute; las tasas de inter&eacute;s compensatorio y
+              moratorio mas alta que la Ley permita a su &uacute;ltimo tenedor. 
+              </p></li>
+              <li><p margin="0">
+                El plazo de su vencimiento podr&aacute; ser prorrogado por el Tenedor
+                </p></li>
+              <li><p margin="0">
+                Esta Letra de Cambio no requiere ser protestada por falta de pago.
+                </p></li>
+              <li><p margin="0">
+                Su importe deber&aacute; ser pagado s&oacute;lo en la misma moneda que expresa este titulo valor.
+                </p></li>
+          </ol>
+          <p text-align="center" width="100%" class="columnas" margin="20px 0px 10px 0px">
+          _______________________________
+        </p>
+          <p text-align="center" width="100%" class="columnas">
+          Autorizante
+        </p>
+          <p text-align="left" width="100%" class="columnas" margin="10px 0px 0px 0px">
+          Nombre/Representante: ${letras.custentity_nf_nsnombrerepresentantelegal}
+        </p>
+          <p text-align="left" width="100%" class="columnas" margin="10px 0px 0px 0px">
+          DOC/RUC: ${letras.custentity_nf_nsdocumentorepresentantele}
+        </p>
+        </td>
+        <td colspan="2" width="85%">
+          <table width="100%" cellborder="0.5px" table-layout="fixed">
+            <tr>
+              <td width="20%"><span><p text-align="left" class="columnas-title">N&uacute;mero</p></span></td>
+              <td width="20%"><span><p text-align="left" class="columnas-title">Ref. Girador</p></span></td>
+              <td width="9%"><span><p text-align="left" class="columnas-title">Fecha Giro</p></span></td>
+              <td width="8%"><span><p text-align="left" class="columnas-title">Lugar Giro</p></span></td>
+              <td width="9%"><span><p text-align="left" class="columnas-title">Fecha Vencimiento</p></span></td>
+              <td width="14%"><span><p text-align="left" class="columnas-title">Moneda e Importe</p></span></td>
+            </tr>
+            <tr>
+              <td width="20%"><span><p text-align="left" class="columnas">${letras.tranid}</p></span></td>
+              <td width="20%"><span><p text-align="left" class="columnas"><#list letras.custrecord_ptly_letra_facturas?split(",") as x>${x?replace("CustInvc-","")}<br/></#list></p></span></td>
+              <td width="9%"><span><p text-align="left" class="columnas">${letras.trandate}</p></span></td>
+              <td width="8%"><span><p text-align="left" class="columnas"><#if record.subsidiary.shipstate?length != 0>${record.subsidiary.shipstate}</#if></p></span></td>
+              <td width="9%"><span><p text-align="left" class="columnas">${letras.duedate}</p></span></td>
+              <td width="14%"><span><p text-align="left" class="columnas">${letras.currencysymbol} ${letras.origtotal}</p></span></td>
+            </tr>
+          </table>
+        </td>
+    </tr>
+        
+    <tr>
+    <td colspan="2" width="85%"><span><p text-align="left" class="columnas-title">Por esta LETRA DE CAMBIO se servir&aacute;(n) pagar incodicionalmente a la orden de: ${companyInformation.companyName} </p></span></td>
+    </tr>
+      <tr>
+        <td colspan="2" width="85%" border="0.5px"><span><p text-align="left" class="columnas">${letras.custbody_ptly_importe_en_letras} ${letras.currencyname?upper_case}</p></span></td>
+      </tr>
+        
+    <tr>
+    <td colspan="2" width="85%"><span><p text-align="left" class="columnas-title">En el siguiente lugar de pago, o con cargo en la cuenta corriente del Banco: </p></span></td>
+    </tr>
+        
+    <tr>
+    <td width="60%" border="0.5px">
+        <span><p text-align="left" class="columnas"><b>Aceptante:</b> ${letras.companyname}</p></span>
+        <span><p text-align="left" class="columnas"><b>Domicilio:</b> ${letras.billaddr1}<#if letras.billstate?length != 0>, ${letras.billstate}</#if>, Peru</p></span>
+        <!--<span><p text-align="left" class="columnas"><b>Localidad:</b></p></span>-->
+        <span><p text-align="left" class="columnas"><b>DOC/RUC:</b> ${letras.entityvatregnumber}</p></span>
+        <span><p text-align="left" class="columnas"><b>Tel&eacute;fono:</b> ${letras.entityphone}</p></span>
+      </td>
+    <td width="25%">
+        <table width="100%" cellborder="0.5px">
+            <tr>
+              <td colspan="3"><span><p text-align="left" class="columnas">Importe a debitar en la siguiente cuenta de banco que se indica</p></span></td>
+            </tr>
+            <tr>
+              <td><span><p text-align="left" class="columnas-title">Banco</p></span></td>
+              <td><span><p text-align="left" class="columnas-title">Oficina</p></span></td>
+              <td><span><p text-align="left" class="columnas-title">N&uacute;mero de Cuenta</p></span></td>
+            </tr>
+            <tr height="20px">
+              <td><span><p text-align="left" class="columnas"> </p></span></td>
+              <td><span><p text-align="left" class="columnas"> </p></span></td>
+              <td><span><p text-align="left" class="columnas"> </p></span></td>
+            </tr>
+        </table>  
+      </td>
+    </tr>
+        
+    <tr height="100">
+    <td width="60%" border="0.5px">
+        <span><p text-align="left" class="columnas"><b>Aval Permanente:</b> <#if letras.custentity_ns_aval_ref?length != 0>${letras.custentity_ns_aval_rs}</#if></p></span>
+        <span><p text-align="left" class="columnas"><b>Domicilio:</b> <#if letras.custentity_ns_aval_ref?length != 0>${letras.custentity_ns_aval_direc}</#if></p></span>
+        <!--<span><p text-align="left" class="columnas"><b>Localidad:</b></p></span>-->
+        <span><p text-align="left" class="columnas"><b>DOC/RUC:</b> <#if letras.custentity_ns_aval_ref?length != 0>${letras.custentity_ns_aval_num_doc}</#if></p></span>
+        <span><p text-align="left" class="columnas"><b>Tel&eacute;fono:</b> <#if letras.custentity_ns_aval_ref?length != 0>${letras.custentity_ns_aval_tef}</#if></p></span>
+        <span><p text-align="left" class="columnas"><b>Firma:</b></p></span>
+      </td>
+    <td width="25%" border="0.5px" vertical-align="bottom">
+        <p display="block" width="100%" margin-bottom="5px" text-align="center" class="columnas"><b>________________________________</b></p>
+        <p display="block" width="100%" text-align="center" class="columnas"><b>Firma</b></p>
+  
+        <span><p text-align="left" class="columnas"><b>Nombre del representante:</b> ${record.subsidiary.custrecord_nf_nombrerepresentantelegal}</p></span>
+        <span><p text-align="left" class="columnas"><b>D.N.I.:</b> ${record.subsidiary.custrecord_nf_documentorepresentantelega}</p></span>
+       </td>
+    </tr>
+        
+  </table>
+  <#if letras?has_next>
+    <pbr/>
+    </#if>
+</#list>
+  </body>
+  </pdf>

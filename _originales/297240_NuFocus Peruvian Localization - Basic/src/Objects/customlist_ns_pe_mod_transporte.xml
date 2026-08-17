@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_pe_mod_transporte">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS Modalidad de Transporte</name>
+  <customvalues>
+    <customvalue scriptid="val_389476_5091977_553">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>01 Transporte público</value>
+    </customvalue>
+    <customvalue scriptid="val_389477_5091977_876">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>02 Transporte privado</value>
+    </customvalue>
+  </customvalues>
+</customlist>

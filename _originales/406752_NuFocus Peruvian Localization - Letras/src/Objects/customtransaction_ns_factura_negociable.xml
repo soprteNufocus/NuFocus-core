@@ -1,0 +1,32 @@
+<customtransactiontype scriptid="customtransaction_ns_factura_negociable">
+  <aidescription></aidescription>
+  <cancloseorder>F</cancloseorder>
+  <isposting>T</isposting>
+  <isvoidable>T</isvoidable>
+  <name>Factura Negociable/Devuelta</name>
+  <showstatus>T</showstatus>
+  <transactionstyle>JOURNAL</transactionstyle>
+  <segments>
+    <classposition>NONE</classposition>
+    <departmentposition>NONE</departmentposition>
+    <locationposition>NONE</locationposition>
+  </segments>
+  <statuses>
+    <status scriptid="status_10102_5091977_134">
+      <description>Negociable</description>
+      <id>A</id>
+      <isposting>T</isposting>
+    </status>
+    <status scriptid="status_10103_5091977_938">
+      <description>Devuelta</description>
+      <id>B</id>
+      <isposting>T</isposting>
+    </status>
+  </statuses>
+  <permissions>
+    <permission>
+      <permittedlevel>FULL</permittedlevel>
+      <permittedrole>ADMINISTRATOR</permittedrole>
+    </permission>
+  </permissions>
+</customtransactiontype>

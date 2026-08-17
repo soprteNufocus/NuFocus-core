@@ -1,0 +1,13 @@
+<customglplugin scriptid="customscript_ns_consig_pi">
+  <description></description>
+  <isinactive>F</isinactive>
+  <loglevel>DEBUG</loglevel>
+  <name>NS Consig Pl</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <runasrole></runasrole>
+  <scriptfile>[/SuiteScripts/NS Consig/NS_Consig_PI.js]</scriptfile>
+  <status>RELEASED</status>
+</customglplugin>

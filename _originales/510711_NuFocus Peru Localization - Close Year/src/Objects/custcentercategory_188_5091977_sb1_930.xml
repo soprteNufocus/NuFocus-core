@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_188_5091977_sb1_930">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_pe_cierre_anual]</centertab>
+  <label>Asientos de Apertura</label>
+  <links>
+    <link>
+      <linklabel>Ejecutar Asientos de Apertura</linklabel>
+      <linkobject>[scriptid=customrecord_ns_pe_asi_apertura]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

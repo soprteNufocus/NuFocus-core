@@ -1,0 +1,58 @@
+<workflow scriptid="customworkflow_ptly_letra_pp_fac_rel">
+  <description></description>
+  <initcontexts></initcontexts>
+  <initeventtypes></initeventtypes>
+  <initlocalizationcontext></initlocalizationcontext>
+  <initoncreate>T</initoncreate>
+  <initonvieworupdate>T</initonvieworupdate>
+  <initsavedsearchcondition></initsavedsearchcondition>
+  <inittriggertype></inittriggertype>
+  <isinactive>F</isinactive>
+  <islogenabled>T</islogenabled>
+  <keephistory>ALWAYS</keephistory>
+  <name>PTLY - Letra PP Facturas Relacionadas</name>
+  <recordtypes>[scriptid=customrecord_ptly_letra_pp_bill_relac]</recordtypes>
+  <releasestatus>NOTINITIATING</releasestatus>
+  <runasadmin>T</runasadmin>
+  <initcondition>
+    <formula></formula>
+    <type>VISUAL_BUILDER</type>
+  </initcondition>
+  <workflowstates>
+    <workflowstate scriptid="workflowstate51">
+      <description></description>
+      <donotexitworkflow>F</donotexitworkflow>
+      <name>Init State</name>
+      <positionx>243</positionx>
+      <positiony>133</positiony>
+      <workflowactions triggertype="BEFORESUBMIT">
+        <returnusererroraction scriptid="workflowaction160">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes></contexttypes>
+          <errortext>No se puede eliminar/editar registro</errortext>
+          <eventtypes>EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <initcondition>
+            <formula><![CDATA[isEmpty("Letra por pagar / Comprobante Retención") = 'F' OR isEmpty("Factura") = 'F' OR isEmpty("Pago de Factura") = 'F']]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Letra por pagar / Comprobante Retención</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_bill_relac.custrecord_ptly_letra_pp_bill_relac_l_pp]</value>
+              </parameter>
+              <parameter>
+                <name>Factura</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_bill_relac.custrecord_ptly_letra_pp_bill_relac_bill]</value>
+              </parameter>
+              <parameter>
+                <name>Pago de Factura</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_bill_relac.custrecord_ptly_letra_pp_bill_relac_vpay]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </returnusererroraction>
+      </workflowactions>
+    </workflowstate>
+  </workflowstates>
+</workflow>

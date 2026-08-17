@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_config_tc">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS Config Tipo de Cambio</name>
+  <customvalues>
+    <customvalue scriptid="val_289571_5091977_958">
+      <abbreviation>C</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Compra</value>
+    </customvalue>
+    <customvalue scriptid="val_289572_5091977_626">
+      <abbreviation>V</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Venta</value>
+    </customvalue>
+  </customvalues>
+</customlist>

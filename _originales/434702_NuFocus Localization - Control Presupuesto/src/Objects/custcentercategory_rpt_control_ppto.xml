@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_rpt_control_ppto">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab17]</centertab>
+  <label>Reporte Control Presupuestal</label>
+  <links>
+    <link>
+      <linklabel>Reporte Control Presupuestal</linklabel>
+      <linkobject>[scriptid=customscript_nf_suitelet_rpt_controlppto.customdeploy_nf_suitelet_rpt_controlppto]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

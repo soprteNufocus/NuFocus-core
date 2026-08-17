@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_55_5091977_793">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Generación de letra</label>
+  <links>
+    <link>
+      <linklabel>Crear letra de cambio deudores</linklabel>
+      <linkobject>[scriptid=customrecord_ptly_letra]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

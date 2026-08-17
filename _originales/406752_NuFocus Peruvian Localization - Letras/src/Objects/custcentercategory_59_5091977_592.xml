@@ -1,0 +1,25 @@
+<centercategory scriptid="custcentercategory_59_5091977_592">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Enviar Letras a Cobranza</label>
+  <links>
+    <link>
+      <linklabel>Letras a Cobranza</linklabel>
+      <linkobject>[scriptid=customscript_ptly_acep_banco_sl.customdeploy1]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Comisiones e intereses Letras</linklabel>
+      <linkobject>[scriptid=customsalenufocus_deducciones_let]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel></linklabel>
+      <linkobject>[scriptid=customsearchnufocus_generar_planilla_2]</linkobject>
+      <linktasktype>SRCH_FORM</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

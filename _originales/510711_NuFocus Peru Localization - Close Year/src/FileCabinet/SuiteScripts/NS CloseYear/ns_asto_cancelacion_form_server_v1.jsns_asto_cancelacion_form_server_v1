@@ -1,0 +1,58 @@
+/**
+ * @NApiVersion 2.x
+ * @NScriptType Suitelet
+ * @NModuleScope SameAccount
+ */
+define(['N/record'], function (record) {
+  function createRecord(requestBody) {
+    try {
+      var name = requestBody.name;
+
+      // Crear y guardar el nuevo registro en el record type "customrecord_ns_pe_config_as_canc"
+      var detalleRecord = record.create({
+        type: 'customrecord_ns_pe_config_as_canc' 
+      });
+
+      // Establecer el valor del campo "name"
+      detalleRecord.setValue({ fieldId: 'name', value: name });
+
+      // Guardar el nuevo registro
+      var detalleRecordId = detalleRecord.save();
+
+      // Enviar la respuesta al cliente
+      return {
+        success: true,
+        recordId: detalleRecordId
+      };
+    } catch (error) {
+      // Enviar el mensaje de error al cliente
+      return {
+        success: false,
+        error: error.message
+      };
+    }
+  }
+
+  function onRequest(context) {
+    if (context.request.method === 'POST') {
+      var requestBody = context.request.parameters;
+
+      // Realizar la acción correspondiente según la solicitud del cliente
+      if (requestBody.action === 'createRecord') {
+        var response = createRecord(requestBody);
+        context.response.write(JSON.stringify(response));
+      } else {
+        // Acción no válida
+        context.response.write('Acción no válida');
+      }
+    } else {
+      // Método de solicitud no válido
+      context.response.write('Método de solicitud no válido');
+    }
+  }
+
+  return {
+    onRequest: onRequest
+  };
+});
+      

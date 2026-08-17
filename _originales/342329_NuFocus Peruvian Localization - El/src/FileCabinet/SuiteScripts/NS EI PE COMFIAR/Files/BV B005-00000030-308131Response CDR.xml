@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ar:ApplicationResponse xmlns:ar="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+	<ext:UBLExtensions>
+		<ext:UBLExtension>
+			<ext:ExtensionContent>
+				<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="SignNUBEFACT">
+					<SignedInfo>
+						<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+						<SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" />
+						<Reference URI="">
+							<Transforms>
+								<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+							</Transforms>
+							<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+							<DigestValue>V/TA558gQlEGsuCmtcO3JiGV+FKT8Hu/yRwNJc5mw/A=</DigestValue>
+						</Reference>
+					</SignedInfo>
+					<SignatureValue>gYZs8H8mz82ipRMbud5+6z1Lhx1xn2w9EL03Cj7rcAmXvVTuk6dKpVXWpBmjxVQR8n3sTRU0rto82CI5QeFQk5O8pko4lxE5H3MfkvQmqrp9M0Ad3kf6FFvs+MPyEZcc5I3lZvAb6PCMoxnAcx6anKiETq4ap6uVD5Wij0p0tJoSV1Dh/K7XrTY8HvQuMCMmORgcqqXEK9SCx5NmnMErDh8sWCpIzKo2Sw5usY1wL3aQIDSPwG2r/1lErncLnYlJ+s0KZTG/h/TzikE6bPtCxoHusNtGx4vZF6S418MbSlAFVd3R27Sj14APwLPADu4KCZ8Sh487mRKH9Ag/EGqYTQ==</SignatureValue>
+					<KeyInfo>
+						<X509Data>
+							<X509Certificate>MIIDVjCCAj6gAwIBAgIEX1Fj1DANBgkqhkiG9w0BAQsFADBtMQswCQYDVQQGEwJQRTENMAsGA1UECAwETElNQTETMBEGA1UEBwwKTUlSQUZMT1JFUzERMA8GA1UECgwITlVCRUZBQ1QxCzAJBgNVBAsMAlRJMRowGAYDVQQDDBFOT01CUkVTIEFQRUxMSURPUzAeFw0yMDA5MDMyMTQ0NTJaFw0yNTA5MDMyMTQ0NTJaMG0xCzAJBgNVBAYTAlBFMQ0wCwYDVQQIDARMSU1BMRMwEQYDVQQHDApNSVJBRkxPUkVTMREwDwYDVQQKDAhOVUJFRkFDVDELMAkGA1UECwwCVEkxGjAYBgNVBAMMEU5PTUJSRVMgQVBFTExJRE9TMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlXp8JnUgzHp3V6Sz704qsfB6NFKlE4swhoG2BHDfEcNjmhKkuGts2S2UZJtKJ3hjdijxEqbkWGK9jIpPNKujcdNlPWy0G6UZz/6IL4M51CBAzQmITgWThayGRZ6xNW5v3VclIteOTeapqRs5Rh9pFkK1e9mfk8ve3YHdyJJLalNKHxq6T3RSkCt//LZAPHBAZf1gSg46kzeOSIurxCJ9Ht1aKg/1RqbQQ9wA0f7l7chDY3I9uyrZrM1jagFJ3aSAIxnE2In8JNC65Q+aSCTeWYyTU6WCFfI91wsBxiCaaup50TNRRvyVSXGf0O6YDTSGp4O9yfExy5qBCSB4JY/hQwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQBKJOduSO0lbHGMtV4ewoWz3khJkTVdSNCEzR8Ci6Gf6FMUffM1YjIqE2R6TtqmtmzjXCvrcfzmlvSb3B3Q2xbztjKpQpBPEMHSifG7lyafG6jt/2knz6WO2jYfWQZDi7pj4Nvz1kUhoeTKT8qS1CM6ddkWrbO5MhMPGPmMoCN5TRQuBZALiVfX0Y4GJwufg5guiPC4Qj8hoYQwccossW93LAF27ZfPZoHeVDX/8fXvZcU6wEXuUlGeXwnKYg/6pP4IUfnbf5TgBH1J25s8+2B296ktDsGsmLLoI+qgkouBH5jC6UXp4FFvdnjaT0gV2oDcaZ43pPVnjjFmj4q1WZvY</X509Certificate>
+						</X509Data>
+					</KeyInfo>
+				</Signature>
+			</ext:ExtensionContent>
+		</ext:UBLExtension>
+	</ext:UBLExtensions>
+	<cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+	<cbc:CustomizationID>1.0</cbc:CustomizationID>
+	<cbc:ID>c6e787a3-da14-42fc-b7ce-e1be9e1a2420</cbc:ID>
+	<cbc:IssueDate>2024-02-05</cbc:IssueDate>
+	<cbc:IssueTime>12:29:32.00240</cbc:IssueTime>
+	<cbc:ResponseDate>2024-02-05</cbc:ResponseDate>
+	<cbc:ResponseTime>12:29:32.00527</cbc:ResponseTime>
+	<cbc:Note>Nubefact DEMO</cbc:Note>
+	<cbc:Note>ESTE DOCUMENTO NO TIENE VALIDEZ LEGAL</cbc:Note>
+	<cac:Signature>
+		<cbc:ID>SignNUBEFACT</cbc:ID>
+		<cbc:Note>WWW.NUBEFACT.COM</cbc:Note>
+		<cac:SignatoryParty>
+			<cac:PartyIdentification>
+				<cbc:ID>20600695771</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyName>
+				<cbc:Name>NUBEFACT</cbc:Name>
+			</cac:PartyName>
+		</cac:SignatoryParty>
+		<cac:DigitalSignatureAttachment>
+			<cac:ExternalReference>
+				<cbc:URI>#SignNUBEFACT</cbc:URI>
+			</cac:ExternalReference>
+		</cac:DigitalSignatureAttachment>
+	</cac:Signature>
+	<cac:SenderParty>
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID schemeAgencyName="PE:SUNAT" schemeID="6" schemeURI="urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo6">20605164588</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+	</cac:SenderParty>
+	<cac:ReceiverParty>
+		<cac:PartyLegalEntity>
+			<cbc:CompanyID schemeAgencyName="PE:SUNAT" schemeID="6" schemeURI="urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo6">20600695771</cbc:CompanyID>
+		</cac:PartyLegalEntity>
+	</cac:ReceiverParty>
+	<cac:DocumentResponse>
+		<cac:Response>
+			<cbc:ReferenceID>B005-00000030</cbc:ReferenceID>
+			<cbc:ResponseCode listAgencyName="PE:SUNAT">0</cbc:ResponseCode>
+			<cbc:Description>La Boleta de Venta Electrónica B005-00000030 ha sido ACEPTADA</cbc:Description>
+			<cac:Status>
+				<cbc:StatusReasonCode listURI="urn:pe:gob:sunat:cpe:see:gem:codigos:codigoretorno">0000</cbc:StatusReasonCode>
+				<cbc:StatusReason>Nubefact DEMO</cbc:StatusReason>
+			</cac:Status>
+			<cac:Status>
+				<cbc:StatusReasonCode listURI="urn:pe:gob:sunat:cpe:see:gem:codigos:codigoretorno">0001</cbc:StatusReasonCode>
+				<cbc:StatusReason>ESTE DOCUMENTO NO TIENE VALIDEZ LEGAL</cbc:StatusReason>
+			</cac:Status>
+		</cac:Response>
+		<cac:DocumentReference>
+			<cbc:ID>B005-00000030</cbc:ID>
+			<cbc:IssueDate>2024-02-05</cbc:IssueDate>
+			<cbc:DocumentTypeCode>03</cbc:DocumentTypeCode>
+			<cac:Attachment>
+				<cac:ExternalReference>
+					<cbc:DocumentHash>1mSPtt/yzeMra+ElIRfdkGRot78=</cbc:DocumentHash>
+				</cac:ExternalReference>
+			</cac:Attachment>
+		</cac:DocumentReference>
+		<cac:IssuerParty>
+			<cac:PartyLegalEntity>
+				<cbc:CompanyID schemeID="6">20605164588</cbc:CompanyID>
+			</cac:PartyLegalEntity>
+		</cac:IssuerParty>
+		<cac:RecipientParty>
+			<cac:PartyLegalEntity>
+				<cbc:CompanyID schemeID="6">20335020872</cbc:CompanyID>
+			</cac:PartyLegalEntity>
+		</cac:RecipientParty>
+	</cac:DocumentResponse>
+</ar:ApplicationResponse>

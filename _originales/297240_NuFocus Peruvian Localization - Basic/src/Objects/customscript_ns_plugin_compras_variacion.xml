@@ -1,0 +1,13 @@
+<customglplugin scriptid="customscript_ns_plugin_compras_variacion">
+  <description></description>
+  <isinactive>F</isinactive>
+  <loglevel>DEBUG</loglevel>
+  <name>NS Plug-in Compras - Variacion PE</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <runasrole></runasrole>
+  <scriptfile>[/SuiteScripts/NS_Plugin_Compras_Variacion.js]</scriptfile>
+  <status>RELEASED</status>
+</customglplugin>

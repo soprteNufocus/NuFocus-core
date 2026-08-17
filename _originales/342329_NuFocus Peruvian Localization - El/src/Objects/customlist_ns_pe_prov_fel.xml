@@ -1,0 +1,24 @@
+<customlist scriptid="customlist_ns_pe_prov_fel">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS Proveedor FEL</name>
+  <customvalues>
+    <customvalue scriptid="val_791140_5091977_957">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>01 - Efact</value>
+    </customvalue>
+    <customvalue scriptid="val_791141_5091977_572">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>02 - Bizlink</value>
+    </customvalue>
+    <customvalue scriptid="val_791142_5091977_685">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>03 - COMFIAR</value>
+    </customvalue>
+  </customvalues>
+</customlist>

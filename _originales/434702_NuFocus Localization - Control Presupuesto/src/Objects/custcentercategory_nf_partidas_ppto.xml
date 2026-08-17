@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_nf_partidas_ppto">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab17]</centertab>
+  <label>Partidas Presupuestales</label>
+  <links>
+    <link>
+      <linklabel>Partidas Presupuestales</linklabel>
+      <linkobject>[scriptid=customrecord_nf_ppto]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

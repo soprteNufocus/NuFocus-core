@@ -1,0 +1,34 @@
+<translationcollection scriptid="custcollection_raet_strings">
+  <defaultlanguage>es-ES</defaultlanguage>
+  <name>RAET Strings</name>
+  <strings>
+    <string scriptid="raet_integration_error_tenanterror">
+      <defaulttranslation>Identificador de tenant parametrizado no coincide con los obtenidos del servicio de RAET.</defaulttranslation>
+      <description></description>
+    </string>
+    <string scriptid="raet_integration_error_tenantraet">
+      <defaulttranslation>Existe un error al acceder al servicio identificador de tenant RAET.</defaulttranslation>
+      <description></description>
+    </string>
+    <string scriptid="raet_integration_error_journal">
+      <defaulttranslation>Existe un error al acceder al servicio Journal de RAET. Error {1}.</defaulttranslation>
+      <description></description>
+    </string>
+    <string scriptid="raet_integration_error_journalline">
+      <defaulttranslation>Existe un error al acceder al servicio Journal_line de RAET. Error {1}.</defaulttranslation>
+      <description></description>
+    </string>
+    <string scriptid="raet_integration_error_subsidiaryconfig">
+      <defaulttranslation>No existe configuración de Raet para la subsidiaria.</defaulttranslation>
+      <description></description>
+    </string>
+    <string scriptid="raet_integration_error_loginraet">
+      <defaulttranslation>Existe un error al acceder al servicio de logueo de RAET. Error {1}.</defaulttranslation>
+      <description></description>
+    </string>
+    <string scriptid="raet_integration_error_errorconfig">
+      <defaulttranslation>Existe un error o no están completas las parametrizaciones de la subsidiaria para la integración con Raet.</defaulttranslation>
+      <description></description>
+    </string>
+  </strings>
+</translationcollection>

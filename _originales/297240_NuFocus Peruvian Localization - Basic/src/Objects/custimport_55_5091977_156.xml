@@ -1,0 +1,450 @@
+<savedcsvimport scriptid="custimport_55_5091977_156">
+  <charencoding>MacRoman</charencoding>
+  <columndelimiter>SEMICOLON</columndelimiter>
+  <customrecord>[scriptid=customrecord_ns_drawback]</customrecord>
+  <datahandling>ADD</datahandling>
+  <decimaldelimiter>PERIOD</decimaldelimiter>
+  <ignorereadonly>T</ignorereadonly>
+  <importname>DrawBack Mensual</importname>
+  <logsystemnotescustfields>T</logsystemnotescustfields>
+  <multiselectdelimiter>|</multiselectdelimiter>
+  <overwritemissingfields>F</overwritemissingfields>
+  <overwritesublists>F</overwritesublists>
+  <queuenumber>1</queuenumber>
+  <recordtype>CUSTOMRECORD</recordtype>
+  <runserversuitescript>T</runserversuitescript>
+  <usemultithread>F</usemultithread>
+  <validatemandatorycustfields>T</validatemandatorycustfields>
+  <audience>
+    <allemployees>F</allemployees>
+    <allpartners>F</allpartners>
+    <allroles>F</allroles>
+    <globaledit>F</globaledit>
+    <ispublic>F</ispublic>
+    <roles></roles>
+  </audience>
+  <filemappings>
+    <filemapping>
+      <file>CUSTOMRECORD</file>
+    </filemapping>
+  </filemappings>
+  <recordmappings>
+    <recordmapping>
+      <record>CUSTOMRECORD</record>
+      <fieldmappings>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_adua_dam]</field>
+          <columnreference>
+            <column>Aduana DAM</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ano_dam]</field>
+          <columnreference>
+            <column>Año DAM</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_corr_dam]</field>
+          <columnreference>
+            <column>Correlativo DAM</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_dw__period]</field>
+          <value>167</value>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_dw_sub]</field>
+          <value>2</value>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_encar_prod]</field>
+          <value>T</value>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_fob_x_res]</field>
+          <columnreference>
+            <column>Fob x restituir</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_gr_fech]</field>
+          <columnreference>
+            <column>Fecha Doc. Guía</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_gr_num]</field>
+          <columnreference>
+            <column>Número Factura</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_gr_num_gr]</field>
+          <columnreference>
+            <column>Número Guía</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_gr_ruc]</field>
+          <columnreference>
+            <column>RUC Factura</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_gr_serie]</field>
+          <columnreference>
+            <column>Serie Factura</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_gr_serie_gr]</field>
+          <columnreference>
+            <column>Serie Guía</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_aduana]</field>
+          <columnreference>
+            <column>Aduana Ins Deduc</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_ano]</field>
+          <columnreference>
+            <column>Año Ins Deduc</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_cant_total]</field>
+          <columnreference>
+            <column>Cant. Total Ins Deduccion</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_cat_net_ex]</field>
+          <columnreference>
+            <column>Cant. Neta Expor</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_desc_mer]</field>
+          <columnreference>
+            <column>Descripcion Mercaderia Ins Deduccion</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_exc_com]</field>
+          <columnreference>
+            <column>Excedente Comer.</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_exc_sin_valor]</field>
+          <columnreference>
+            <column>Excedente Sin Valor</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_fecha]</field>
+          <columnreference>
+            <column>Fecha Doc Ins Deduccion</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_imp_deduc]</field>
+          <columnreference>
+            <column>Imp de Insumo a deducir</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_item]</field>
+          <columnreference>
+            <column>Item Ins Deduccion</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_mod]</field>
+          <columnreference>
+            <column>Modalidad</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_num]</field>
+          <columnreference>
+            <column>Número Ins Deduccion</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_num_adu]</field>
+          <columnreference>
+            <column>Número Ins Deduc</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_reg]</field>
+          <columnreference>
+            <column>Régimen Ins Deduc</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_ruc]</field>
+          <columnreference>
+            <column>RUC Ins Deduc</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_serie]</field>
+          <columnreference>
+            <column>Serie Ins Deducciones</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_serie_adu]</field>
+          <columnreference>
+            <column>Serie Ins Deduc</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_ins_ded_um]</field>
+          <columnreference>
+            <column>Und. Medida</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_lc_adu]</field>
+          <columnreference>
+            <column>Aduana de la LC</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_lc_adu_dam]</field>
+          <columnreference>
+            <column>Aduana DAM importación</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_lc_ano_adu]</field>
+          <columnreference>
+            <column>Año de la LC</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_lc_ano_dam]</field>
+          <columnreference>
+            <column>Año DAM importación</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_lc_fech]</field>
+          <columnreference>
+            <column>Fecha Cancelación LC</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_lc_num]</field>
+          <columnreference>
+            <column>Número de la LC</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_lc_num_dam]</field>
+          <columnreference>
+            <column>Número DAM Importación</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_lc_reg_dam]</field>
+          <columnreference>
+            <column>Régimen DAM importación</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_lc_seri_dam]</field>
+          <columnreference>
+            <column>Serie DAM importación</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_cant_serie]</field>
+          <columnreference>
+            <column>Cant. Serie</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_cant_total]</field>
+          <columnreference>
+            <column>Cant. Total</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_desc_mer]</field>
+          <columnreference>
+            <column>Descripcion Mercaderia</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_fech_doc]</field>
+          <columnreference>
+            <column>Fech Doc</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_item]</field>
+          <columnreference>
+            <column>Item</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_numero]</field>
+          <columnreference>
+            <column>Numero Prod</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_ruc]</field>
+          <columnreference>
+            <column>RUC</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_serie]</field>
+          <columnreference>
+            <column>Serie Prod</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_tip_doc]</field>
+          <columnreference>
+            <column>Tipo Docum</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_prod_um]</field>
+          <columnreference>
+            <column>Unidad Medida</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_reg]</field>
+          <columnreference>
+            <column>Régimen</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>[scriptid=customrecord_ns_drawback.custrecord_ns_serie]</field>
+          <columnreference>
+            <column>Serie</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+        <fieldmapping>
+          <field>EXTERNALID</field>
+          <columnreference>
+            <column>ExternalID</column>
+            <file>CUSTOMRECORD</file>
+            <type>NAME</type>
+          </columnreference>
+        </fieldmapping>
+      </fieldmappings>
+    </recordmapping>
+  </recordmappings>
+</savedcsvimport>

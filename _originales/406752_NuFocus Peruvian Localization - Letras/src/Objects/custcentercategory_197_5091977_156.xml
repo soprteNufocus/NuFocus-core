@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_197_5091977_156">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_factura_negociable_ventas]</centertab>
+  <label>Canje de Factura Devuelta</label>
+  <links>
+    <link>
+      <linklabel>Canje Factura Devuelta</linklabel>
+      <linkobject>[scriptid=customrecord_ns_fact_neg_devuelta]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

@@ -1,0 +1,25 @@
+<suitelet scriptid="customscript_nf_suitelet_mid_entity_op">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NF Suitelet Middleware Entities Op</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/NS.Automatizacion.Entidades/middle/NS_Suitelet_ClientOperations.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_nf_suitelet_mid_entity_op">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole>CUSTOMER_CENTER|EMPLOYEE_CENTER|NETSUITE_SUPPORT_CENTER|NETSUITE_SUPPORT_CENTER__BASIC|[scriptid=customrole1018]|ONLINE_FORM_USER|PARTNER_CENTER|[scriptid=customrole1013]|SHOPPER|VENDOR_CENTER</audslctrole>
+      <eventtype></eventtype>
+      <isdeployed>T</isdeployed>
+      <isonline>F</isonline>
+      <loglevel>ERROR</loglevel>
+      <runasrole>ADMINISTRATOR</runasrole>
+      <status>RELEASED</status>
+      <title>NF Suitelet Middleware Entities Op</title>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>

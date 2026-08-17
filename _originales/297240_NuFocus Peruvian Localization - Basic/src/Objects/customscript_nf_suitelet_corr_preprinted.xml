@@ -1,0 +1,25 @@
+<suitelet scriptid="customscript_nf_suitelet_corr_preprinted">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NF Suitelet Correct Preprinted Number</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/NF - Update PrePrinted/NF_Suitelet_preprintedCorrect.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_nf_suitelet_corr_preprinted">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole>CUSTOMER_CENTER|EMPLOYEE_CENTER|NETSUITE_SUPPORT_CENTER|NETSUITE_SUPPORT_CENTER__BASIC|[scriptid=customrole1018]|ONLINE_FORM_USER|PARTNER_CENTER|[scriptid=customrole1013]|SHOPPER|VENDOR_CENTER</audslctrole>
+      <eventtype></eventtype>
+      <isdeployed>T</isdeployed>
+      <isonline>F</isonline>
+      <loglevel>ERROR</loglevel>
+      <runasrole>ADMINISTRATOR</runasrole>
+      <status>RELEASED</status>
+      <title>NF Suitelet Correct Preprinted Number</title>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>

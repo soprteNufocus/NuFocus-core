@@ -1,0 +1,19 @@
+<centercategory scriptid="custcentercategory_54_5091977_676">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Configuración inicial</label>
+  <links>
+    <link>
+      <linklabel>Habilitar Funciones</linklabel>
+      <linkobject>[scriptid=customrecordnufocus_letras_hab]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Estados Transacción</linklabel>
+      <linkobject>[scriptid=customrecord_ptly_letra_est_trans]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

@@ -1,0 +1,27 @@
+<customtransactiontype scriptid="customsale_ns_canje_letras">
+  <aidescription></aidescription>
+  <cancloseorder>F</cancloseorder>
+  <iscredit>T</iscredit>
+  <isposting>T</isposting>
+  <isvoidable>T</isvoidable>
+  <name>Canje de Letras por Cobrar</name>
+  <showstatus>T</showstatus>
+  <transactionstyle>SALES</transactionstyle>
+  <accounting>
+    <filterbyaccounttypeall>T</filterbyaccounttypeall>
+    <specifyaccountontransaction>T</specifyaccountontransaction>
+  </accounting>
+  <statuses>
+    <status scriptid="status_10047_5091977_379">
+      <description>canjeado</description>
+      <id>A</id>
+      <isposting>T</isposting>
+    </status>
+  </statuses>
+  <permissions>
+    <permission>
+      <permittedlevel>FULL</permittedlevel>
+      <permittedrole>ADMINISTRATOR</permittedrole>
+    </permission>
+  </permissions>
+</customtransactiontype>

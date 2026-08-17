@@ -1,0 +1,42 @@
+<customtransactiontype scriptid="customtransaction_ns_letraxp">
+  <aidescription></aidescription>
+  <cancloseorder>F</cancloseorder>
+  <isposting>T</isposting>
+  <isvoidable>T</isvoidable>
+  <name>Letras por Pagar</name>
+  <showstatus>T</showstatus>
+  <transactionstyle>JOURNAL</transactionstyle>
+  <segments>
+    <classposition>NONE</classposition>
+    <departmentposition>NONE</departmentposition>
+    <locationposition>NONE</locationposition>
+  </segments>
+  <statuses>
+    <status scriptid="status_10090_5091977_691">
+      <description>Canjeada</description>
+      <id>A</id>
+      <isposting>T</isposting>
+    </status>
+    <status scriptid="status_10091_5091977_558">
+      <description>Refinanciada</description>
+      <id>B</id>
+      <isposting>T</isposting>
+    </status>
+    <status scriptid="status_10092_5091977_143">
+      <description>Protestada</description>
+      <id>C</id>
+      <isposting>T</isposting>
+    </status>
+    <status scriptid="status_10099_5091977_411">
+      <description>Pagada</description>
+      <id>D</id>
+      <isposting>T</isposting>
+    </status>
+  </statuses>
+  <permissions>
+    <permission>
+      <permittedlevel>FULL</permittedlevel>
+      <permittedrole>ADMINISTRATOR</permittedrole>
+    </permission>
+  </permissions>
+</customtransactiontype>

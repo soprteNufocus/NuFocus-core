@@ -1,0 +1,24 @@
+/**
+ * @NApiVersion 2.x
+ * @NScriptType ClientScript
+ */
+
+define([], function() {
+  function pageInit(context) {
+    // Obtener el Custom Action "Procesar" por su id
+    var procesarAction = context.form.getButton({
+      id: 'custformbutton0'
+    });
+    console.log('script ejecutado');
+log.debug('script ejecutado');
+    // Agregar un evento de clic al Custom Action "Procesar"
+    procesarAction.onClick = function() {
+      // Mostrar un alert al hacer clic en el Custom Action
+      alert('Custom Action Procesar clickeado');
+    };
+  }
+
+  return {
+    pageInit: pageInit
+  };
+});

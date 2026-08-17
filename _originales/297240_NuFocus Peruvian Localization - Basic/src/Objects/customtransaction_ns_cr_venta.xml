@@ -1,0 +1,27 @@
+<customtransactiontype scriptid="customtransaction_ns_cr_venta">
+  <aidescription></aidescription>
+  <cancloseorder>F</cancloseorder>
+  <isposting>T</isposting>
+  <isvoidable>T</isvoidable>
+  <name>Comprobante Retención Venta</name>
+  <showstatus>F</showstatus>
+  <transactionstyle>JOURNAL</transactionstyle>
+  <segments>
+    <classposition>NONE</classposition>
+    <departmentposition>NONE</departmentposition>
+    <locationposition>NONE</locationposition>
+  </segments>
+  <permissions>
+    <permission>
+      <permittedlevel>FULL</permittedlevel>
+      <permittedrole>ADMINISTRATOR</permittedrole>
+    </permission>
+  </permissions>
+  <links>
+    <link>
+      <linkcategory>BASICTRANSACTIONSCUSTOMERS</linkcategory>
+      <linklabel>List Comprobante Retención Ventas</linklabel>
+      <linktasktype>LIST</linktasktype>
+    </link>
+  </links>
+</customtransactiontype>

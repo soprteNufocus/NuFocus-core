@@ -1,0 +1,57 @@
+<#setting locale = "en_US">
+<#assign cont = 1>
+<#assign recep_name = "">
+<XML>-FECHA_EMIS-,-NUMERO_DOC-,-TIPO_DOC-,-CANT_LINEAS_DOC-,,,1,1,,
+,,,,,,,,,,,,,,
+,,,
+${transaction.custbody_ns_driv_docnumber},${transaction.custbody_ns_driv_doctype},${transaction.custbody_ns_pe_driv_name},${transaction.custbody_ns_drivers_lastname},ATTACH_DOC,
+${transaction.custbody_ns_pe_car_plate},ATTACH_DOC,
+,,,,
+<#if customer.isperson == 'T' || customer.isperson == 'true' >
+<#assign recep_name = customer.firstname + ' ' + customer.lastname>
+<#elseif customer.isperson == 'F' ||customer.isperson == 'false' >
+<#assign recep_name = customer.companyname>
+</#if>
+-EMIS_NAME-,6,-EMIS_RUC-,-EMIS_CODIGO_UBIGEO-,-EMIS_DIRECCION-,,-EMIS_DEPARTAMENTO-,-EMIS_PROVINCIA-,-EMIS_DISTRITO-,-EMIS_CODIGO_PAIS-,
+${recep_name},${customer.custentity_ns_doc_type_iden.custrecord_ns__type_doc_id},${customer.vatregnumber},-REC_CODIGO_UBIGEO-,-REC_DIRECCION-,,-REC_DEPARTAMENTO-,-REC_PROVINCIA-,-REC_DISTRITO-,-REC_CODIGO_PAIS-,${customer.email}
+,,,,,,,,,,,,,,,,,,,,
+${transaction.custbody_ns_pe_oper_type.custrecord_ns_cod_operation_type},${transaction.custbody_ns_pe_oper_type},true,0.00,KGM,02,-FECHA_EMIS-,${transaction.custbody_ns_pe_company_name},6,${transaction.custbody_ns_pe_ruc_vendor},-SOURCE_CODIGO_UBIGEO-,-SOURCE_DIRECCION-,,-SOURCE_DEPARTAMENTO-,-SOURCE_PROVINCIA-,-SOURCE_DISTRITO-,-REC_CODIGO_UBIGEO-,-REC_DIRECCION-,,-REC_DEPARTAMENTO-,-REC_PROVINCIA-,-REC_DISTRITO-,,,
+${transaction.memo},
+<#list transaction.item as item>
+${cont},${item.custcol_ns_pe_um},${item.custcol_ns_json_um},${item.quantity},${replaceString(item.description)},${replaceString(subString(item.item, 30))},
+<#assign cont = cont + 1>
+</#list>
+FF00FF</XML>
+
+<#function unitMeasure unit type>
+    <#assign unitInfo = '' >
+    <#list unit as obj>
+      <#if type == 'Name'>
+          <#assign unitInfo = obj.Name >
+      <#elseif type == 'Code'>
+          <#assign unitInfo = obj.Code >
+      </#if>
+      </#list>
+    <#return unitInfo>
+</#function>
+
+<#function subString cad max>
+    <#assign  newcad = '' >
+    ${cad?length}
+    <#if max \gt cad?length>
+        <#assign newcad = cad >
+    <#else>
+        <#assign newcad = cad?substring(0, max) >
+    </#if>
+    <#return newcad>
+</#function>
+
+<#function replaceString cad>
+  <#assign  newcad = '' >
+  <#assign  newcad = newcad + cad >
+  <#assign  newcad = newcad?replace(',', '') >
+  <#assign  newcad = newcad?replace('"', '') >
+  <#assign  newcad = newcad?replace('&amp;', 'Y')?replace('&', 'Y') >
+
+  <#return newcad>
+</#function>

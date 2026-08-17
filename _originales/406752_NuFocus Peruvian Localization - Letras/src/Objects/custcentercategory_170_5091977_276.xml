@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_170_5091977_276">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Impresión de Letras</label>
+  <links>
+    <link>
+      <linklabel>Imprimir Letras</linklabel>
+      <linkobject>[scriptid=customscript_ptly_impresion_letra_sl.customdeploy1]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

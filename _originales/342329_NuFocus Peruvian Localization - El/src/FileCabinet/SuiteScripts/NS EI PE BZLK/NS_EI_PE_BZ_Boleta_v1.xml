@@ -1,0 +1,146 @@
+<#setting locale = "en_US">
+<#assign cont = 1>
+<#assign recep_name = "">
+<#if customer.isperson == 'T' || customer.isperson == 'true' >
+<#assign recep_name = customer.firstname + ' ' + customer.lastname>
+<#elseif customer.isperson == 'F' ||customer.isperson == 'false' >
+<#assign recep_name = customer.companyname>
+</#if>
+<#assign recep_email = "-">
+<#if customer.custentity_ns_ei_email != "">
+<#assign recep_email = customer.custentity_ns_ei_email >
+<#elseif customer.email != "">
+<#assign recep_email = customer.email>
+</#if>
+<#assign expo_txn = 'false'>
+<#if transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0200' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0201' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0202' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0203' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0204' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0205' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0206' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0207' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0208' >
+<#assign expo_txn = 'true'>
+</#if>
+<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+   <documento>
+    <correoEmisor><#if transaction.subsidiary.email != "">${transaction.subsidiary.email}<#else>-</#if></correoEmisor>
+    <correoAdquiriente>${recep_email}</correoAdquiriente>
+    <numeroDocumentoEmisor>${transaction.subsidiary.taxidnum}</numeroDocumentoEmisor>
+    <tipoDocumentoEmisor>6</tipoDocumentoEmisor>
+    <tipoDocumento>-TIPO_DOC-</tipoDocumento>
+    <razonSocialEmisor>${transaction.subsidiary.legalname}</razonSocialEmisor>
+    <serieNumero>-NUMERO_DOC-</serieNumero>
+    <fechaEmision>-FECHA_EMIS-</fechaEmision>
+    <ubigeoEmisor>-EMIS_CODIGO_UBIGEO-</ubigeoEmisor>
+    <direccionEmisor>-EMIS_DIRECCION-</direccionEmisor>
+    <!--<urbanizacion>AURORA</urbanizacion>-->
+    <provinciaEmisor>-EMIS_PROVINCIA-</provinciaEmisor>
+    <departamentoEmisor>-EMIS_DEPARTAMENTO-</departamentoEmisor>
+    <distritoEmisor>-EMIS_DISTRITO-</distritoEmisor>
+    <paisEmisor>PE</paisEmisor>
+    <numeroDocumentoAdquiriente><#if customer.vatregnumber != "">${customer.vatregnumber}<#else>-</#if></numeroDocumentoAdquiriente>
+    <tipoDocumentoAdquiriente>${customer.custentity_ns_doc_type_iden.custrecord_ns__type_doc_id}</tipoDocumentoAdquiriente>
+    <razonSocialAdquiriente>${recep_name}</razonSocialAdquiriente>
+    <tipoMoneda>${transaction.currency.symbol}</tipoMoneda>
+    <#if expo_txn == 'false'>
+    <totalValorVentaNetoOpGravadas>-OPER_GRAVADAS-</totalValorVentaNetoOpGravadas>
+    <totalValorVentaNetoOpNoGravada>-OPER_INAFECTAS-</totalValorVentaNetoOpNoGravada>
+    <totalValorVentaNetoOpExoneradas>-OPER_EXONERADAS-</totalValorVentaNetoOpExoneradas>
+    <totalValorVentaNetoOpGratuitas>-OPER_GRATUITAS-</totalValorVentaNetoOpGratuitas>
+    <#else>
+    <totalValorVentaNetoOpExportacion>-OPER_EXPOR-</totalValorVentaNetoOpExportacion>
+    </#if>
+    <totalImpuestos>-TOTAL_GRAVADAS-</totalImpuestos>
+    <totalIgv>-TOTAL_GRAVADAS-</totalIgv>
+    <montoBaseDescuentoGlobal>-BASE_DSCT_GLOBAL-</montoBaseDescuentoGlobal>
+    <porcentajeDsctoGlobal>-PRCT_DSCT_GLOBAL-</porcentajeDsctoGlobal>
+    <descuentosGlobales>-GLOBAL_AB_DSCT-</descuentosGlobales>
+    <montoBaseDsctoGlobalAnticipo>-BASE_DSCT_ANTICIPO-</montoBaseDsctoGlobalAnticipo>
+    <porcentajeDsctoGlobalAnticipo>-PRCT_ANTICIPO-</porcentajeDsctoGlobalAnticipo>
+    <totalDsctoGlobalesAnticipo>-BASE_ANTICIPO-</totalDsctoGlobalesAnticipo>
+    <montoBaseDsctoGlobalNoAfecto>-BASE_DSCT_GLOBAL_NOTAB-</montoBaseDsctoGlobalNoAfecto>
+    <porcentajeDsctoGlobalNoAfecto>-PRCT_DSCT_GLOBAL_NOTAB-</porcentajeDsctoGlobalNoAfecto>
+    <totalDsctoGlobalesNoAfecto>-GLOBAL_NOTAB_DSCT-</totalDsctoGlobalesNoAfecto>
+    <totalDescuentos>-TOTAL_NOTAB_DSCT-</totalDescuentos>
+    <totalVenta>-TOTAL_COMPROBANTE-</totalVenta>
+    <#if transaction.custbody_ns_concept_detracc != '' && transaction.custbody_ns_concept_detracc != '000 Sin Detraccion'>
+   <codigoDetraccion>${transaction.custbody_ns_concept_detracc.custrecord_ns_code_detra}</codigoDetraccion>
+    <#assign porcentajeDetraccion = transaction.custbody_ns_perce_detrac?remove_ending("%")?number*0.01>
+    <porcentajeDetraccion>${porcentajeDetraccion}</porcentajeDetraccion>
+    <#assign Tipocambio = transaction.exchangerate>
+    <#assign totalDetraccion = porcentajeDetraccion * transaction.total * Tipocambio>
+    <totalDetraccion>${totalDetraccion?string["0"]}.00</totalDetraccion>
+    <formaPago>${transaction.custbody_ns_med_pag_det.custrecord_ns_payment_method_cod}</formaPago>
+    <numeroCtaBancoNacion>${transaction.subsidiary.custrecord_ns_pe_cuenta_det}</numeroCtaBancoNacion>
+    </#if>
+    <codigoLeyenda_1>1000</codigoLeyenda_1>
+    <textoLeyenda_1>${transaction.custbody_ns_amount_words}</textoLeyenda_1>
+    <#if transaction.custbody_ns_pe_free_operation == true || transaction.custbody_ns_pe_free_operation == 'T'>
+    <codigoLeyenda_2>1002</codigoLeyenda_2>
+    <textoLeyenda_2>TRANSFERENCIA GRATUITA DE UN BIEN Y/O SERVICIO PRESTADO GRATUITAMENTE</textoLeyenda_2>
+    </#if>
+    <#if transaction.custbody_ns_concept_detracc != '' && transaction.custbody_ns_concept_detracc != '000 Sin Detraccion'>
+    <codigoLeyenda_2>2006</codigoLeyenda_2>
+    <textoLeyenda_2>Operacion sujeta a detraccion</textoLeyenda_2>
+    </#if>
+    <tipoOperacion>${transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact}</tipoOperacion>
+    <horaEmision>18:00:00</horaEmision>  
+    <codigoLocalAnexoEmisor><#if transaction.location.custrecord_ns_pe_cod_establ_annex != ''>${transaction.location.custrecord_ns_pe_cod_establ_annex}<#else>0000</#if></codigoLocalAnexoEmisor>
+    <direccionAdquiriente>-REC_DIRECCION-</direccionAdquiriente>
+    <ubigeoAdquiriente>-REC_CODIGO_UBIGEO-</ubigeoAdquiriente>
+    <!--<urbanizacionAdquiriente>SAN ANTONIO</urbanizacionAdquiriente>-->
+    <provinciaAdquiriente>-REC_PROVINCIA-</provinciaAdquiriente>
+    <departamentoAdquiriente>-REC_DEPARTAMENTO-</departamentoAdquiriente>
+    <distritoAdquiriente>-REC_DISTRITO-</distritoAdquiriente>
+    <paisAdquiriente><#if customer.custentity_ns_ei_cod_country != "">${customer.custentity_ns_ei_cod_country}<#else>PE</#if></paisAdquiriente>
+    <#if transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0201' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0202' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0203' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0204' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0205' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0206' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0207' || transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact == '0208' >
+    <paisPrestacionServicio><#if transaction.custbody_ns_ei_export_coun != "">${transaction.custbody_ns_ei_export_coun.custrecord_ns_cod_iso3166}<#else>${customer.custentity_ns_ei_cod_country}</#if></paisPrestacionServicio>
+    </#if>
+    <totalTributosOpeGratuitas>-SUMTAX_OPGRAT-</totalTributosOpeGratuitas>
+    <totalValorVenta>-TOTAL_VVENTA-</totalValorVenta>
+    <totalPrecioVenta>-TOTAL_PVENTA-</totalPrecioVenta>
+    <totalDocumentoAnticipo>-TOTAL_ANTICIPO-</totalDocumentoAnticipo>
+    <!--<inHabilitado>1</inHabilitado>-->
+    <#list transaction.item as item>
+    <#if item.itemtype != 'Discount' && item.itemtype != 'OthCharge' && item.itemtype != 'Subtotal' && item.itemtype != 'Payment'>
+    <item>
+        <!--<indicador>D</indicador>-->
+        <numeroOrdenItem>${cont}</numeroOrdenItem>
+        <codigoProducto>${subString(item.item, 30)}</codigoProducto>
+        <codigoProductoSUNAT>${item.custcol_ns_pe_cod_prod_sunat}</codigoProductoSUNAT>
+        <descripcion>${subString(item.description, 1700)}</descripcion>     
+        <cantidad>${item.quantity?c}</cantidad>  
+        <unidadMedida>${item.custcol_ns_pe_um}</unidadMedida>
+        <importeTotalSinImpuesto>-VVENTA_ITEM-</importeTotalSinImpuesto>      
+        <importeUnitarioSinImpuesto>-ITEM_RATE-</importeUnitarioSinImpuesto>
+        <importeUnitarioConImpuesto>-PVENTA_ITEM-</importeUnitarioConImpuesto>
+        <codigoImporteUnitarioConImpuesto>01</codigoImporteUnitarioConImpuesto>
+        <#if item.custcol_ns_pe_bonus_item || transaction.custbody_ns_pe_free_operation == true || transaction.custbody_ns_pe_free_operation == 'T'>
+        <importeReferencial>-VREF_UNIT-</importeReferencial>
+        <codigoImporteReferencial>-COD_VREF_UNIT-</codigoImporteReferencial>
+        </#if> 
+        <montoBaseIgv>-VVENTA_ITEM-</montoBaseIgv>
+        <tasaIgv>-ITEM_TAXRATE-</tasaIgv>
+        <importeIgv>-TTAX_ITEM-</importeIgv>
+        <importeTotalImpuestos>-TTAX_ITEM-</importeTotalImpuestos>
+        <codigoRazonExoneracion>-CODIGO_AFEC-</codigoRazonExoneracion>
+        <importeDescuento>-ITEM_AB_DSCT-</importeDescuento>
+        <importeDescuentoNoAfecto>-ITEM_NOTAB_DSCT-</importeDescuentoNoAfecto>
+        <importeBaseDescuento>-ITEM_BASE_AB_DSCT-</importeBaseDescuento>
+        <importeBaseDescuentoNoAfecto>-ITEM_BASE_NOTAB_DSCT-</importeBaseDescuentoNoAfecto>
+        <factorDescuento>-ITEM_FACT_AB_DSCT-</factorDescuento>
+        <factorDescuentoNoAfecto>-ITEM_FACT_NOTAB_DSCT-</factorDescuentoNoAfecto>
+    </item>
+    <#assign cont = cont + 1>
+    </#if>
+    </#list>
+<anticipoTag/>
+   </documento>
+</XML>
+
+<#function subString cad max>
+    <#assign  newcad = '' >
+    ${cad?length}
+    <#if max \gt cad?length>
+        <#assign newcad = cad >
+    <#else>
+        <#assign newcad = cad?substring(0, max) >
+    </#if>
+    <#return newcad>
+</#function>

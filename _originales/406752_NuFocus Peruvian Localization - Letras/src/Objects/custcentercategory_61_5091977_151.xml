@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_61_5091977_151">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Protesto Letras</label>
+  <links>
+    <link>
+      <linklabel>Protesto de Letras</linklabel>
+      <linkobject>[scriptid=customscript_ptly_letra_protesto_sl.customdeploy1]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_tip_fam_pe">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS Tipo FAM</name>
+  <customvalues>
+    <customvalue scriptid="val_183729_5091977_381">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>1 - No revaluado o revaluado sin efecto tributario</value>
+    </customvalue>
+    <customvalue scriptid="val_183730_5091977_705">
+      <abbreviation>2</abbreviation>
+      <isinactive>F</isinactive>
+      <value>2 - Revaluado con efecto tributario</value>
+    </customvalue>
+  </customvalues>
+</customlist>

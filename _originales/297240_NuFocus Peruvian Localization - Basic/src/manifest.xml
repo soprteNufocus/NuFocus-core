@@ -1,0 +1,11 @@
+<manifest projecttype="ACCOUNTCUSTOMIZATION">
+  <projectname>NuFocus Peruvian Localization - Basic</projectname>
+  <frameworkversion>1.0</frameworkversion>
+  <dependencies>
+        <objects>
+            <object>customlist_fam_list_usedaccounts</object>
+            <object>custrecord_fam_account_showinfixedasset</object>
+            <object>custrecord_ns_pe_cuenta_detracc</object>
+            </objects>
+    </dependencies>
+</manifest>

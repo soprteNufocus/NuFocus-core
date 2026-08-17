@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Assembly Build",
+    "search": "Build",
+    "id": 34,
+    "type": "assemblybuild"
+  },
+  {
+    "name": "Assembly Unbuild",
+    "search": "Unbuild",
+    "id": 35,
+    "type": "assemblyunbuild"
+  },
+  {
+    "name": "Bill",
+    "search": "VendBill",
+    "id": 17,
+    "type": "vendorbill"
+  },
+  {
+    "name": "Bill Credit",
+    "search": "VendCred",
+    "id": 20,
+    "type": "vendorcredit"
+  },
+  {
+    "name": "Bill Payment",
+    "search": "VendPymt",
+    "id": 18,
+    "type": "vendorpayment"
+  },
+  {
+    "name": "Cash Refund",
+    "search": "CashRfnd",
+    "id": 29,
+    "type": "cashrefund"
+  },
+  {
+    "name": "Cash Sale",
+    "search": "CashSale",
+    "id": 5,
+    "type": "cashsale"
+  },
+  {
+    "name": "Check",
+    "search": "Check",
+    "id": 3,
+    "type": "check"
+  },
+  {
+    "name": "Credit Memo",
+    "search": "CustCred",
+    "id": 10,
+    "type": "creditmemo"
+  },
+  {
+    "name": "Customer Deposit",
+    "search": "CustDep",
+    "id": 40,
+    "type": "customerdeposit"
+  },
+  {
+    "name": "Customer Refund",
+    "search": "CustRfnd",
+    "id": 30,
+    "type": "customerrefund"
+  },
+  {
+    "name": "Deposit",
+    "search": "Deposit",
+    "id": 4,
+    "type": "deposit"
+  },
+  {
+    "name": "Deposit Application",
+    "search": "DepAppl",
+    "id": 41,
+    "type": "depositapplication"
+  },
+  {
+    "name": "Expense Report",
+    "search": "ExpRept",
+    "id": 28,
+    "type": "expensereport"
+  },
+  {
+    "name": "Inventory Adjustment",
+    "search": "InvAdjst",
+    "id": 11,
+    "type": "inventoryadjustment"
+  },
+  {
+    "name": "Inventory Count",
+    "search": "InvCount",
+    "id": 57,
+    "type": "inventorycount"
+  },
+  {
+    "name": "Inventory Transfer",
+    "search": "InvTrnfr",
+    "id": 12,
+    "type": "inventorytransfer"
+  },
+  {
+    "name": "Invoice",
+    "search": "CustInvc",
+    "id": 7,
+    "type": "invoice"
+  },
+  {
+    "name": "Item Fulfillment",
+    "search": "ItemShip",
+    "id": 32,
+    "type": "itemfulfillment"
+  },
+  {
+    "name": "Item Receipt",
+    "search": "ItemRcpt",
+    "id": 16,
+    "type": "itemreceipt"
+  },
+  {
+    "name": "Journal",
+    "search": "Journal",
+    "id": 1,
+    "type": "journal"
+  },
+  {
+    "name": "Opportunity",
+    "search": "Opprtnty",
+    "id": 37,
+    "type": "opportunity"
+  },
+  {
+    "name": "Payment",
+    "search": "CustPymt",
+    "id": 9,
+    "type": "customerpayment"
+  },
+  {
+    "name": "Purchase Order",
+    "search": "PurchOrd",
+    "id": 15,
+    "type": "purchaseorder"
+  },
+  {
+    "name": "Estimate",
+    "search": "Estimate",
+    "id": 6,
+    "type": "estimate"
+  },
+  {
+    "name": "Return Authorization",
+    "search": "RtnAuth",
+    "id": 33,
+    "type": "returnauthorization"
+  },
+  {
+    "name": "Sales Order",
+    "search": "SalesOrd",
+    "id": 31,
+    "type": "salesorder"
+  },
+  {
+    "name": "Transfer Order",
+    "search": "TrnfrOrd",
+    "id": 48,
+    "type": "transferorder"
+  },
+  {
+    "name": "Vendor Return Authorization",
+    "search": "VendAuth",
+    "id": 43,
+    "type": "vendorreturnauthorization"
+  },
+  {
+    "name": "Work Order",
+    "search": "WorkOrd",
+    "id": 44,
+    "type": "workorder"
+  }
+]

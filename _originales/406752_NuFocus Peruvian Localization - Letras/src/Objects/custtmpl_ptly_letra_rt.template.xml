@@ -1,0 +1,190 @@
+<?xml version="1.0"?><!DOCTYPE pdf PUBLIC "-//big.faceless.org//report" "report-1.1.dtd">
+<pdf>
+<head>
+	<link name="NotoSans" type="font" subtype="truetype" src="${nsfont.NotoSans_Regular}" src-bold="${nsfont.NotoSans_Bold}" src-italic="${nsfont.NotoSans_Italic}" src-bolditalic="${nsfont.NotoSans_BoldItalic}" bytes="2" />
+	<#if .locale == "zh_CN">
+		<link name="NotoSansCJKsc" type="font" subtype="opentype" src="${nsfont.NotoSansCJKsc_Regular}" src-bold="${nsfont.NotoSansCJKsc_Bold}" bytes="2" />
+	<#elseif .locale == "zh_TW">
+		<link name="NotoSansCJKtc" type="font" subtype="opentype" src="${nsfont.NotoSansCJKtc_Regular}" src-bold="${nsfont.NotoSansCJKtc_Bold}" bytes="2" />
+	<#elseif .locale == "ja_JP">
+		<link name="NotoSansCJKjp" type="font" subtype="opentype" src="${nsfont.NotoSansCJKjp_Regular}" src-bold="${nsfont.NotoSansCJKjp_Bold}" bytes="2" />
+	<#elseif .locale == "ko_KR">
+		<link name="NotoSansCJKkr" type="font" subtype="opentype" src="${nsfont.NotoSansCJKkr_Regular}" src-bold="${nsfont.NotoSansCJKkr_Bold}" bytes="2" />
+	<#elseif .locale == "th_TH">
+		<link name="NotoSansThai" type="font" subtype="opentype" src="${nsfont.NotoSansThai_Regular}" src-bold="${nsfont.NotoSansThai_Bold}" bytes="2" />
+	</#if>
+    <macrolist>
+        <macro id="nlheader">
+            <#assign sub_legalname = "">
+            <#assign sub_shipstate = "">
+            <#assign sub_addr1 = "">
+            <#assign sub_addr2 = "">
+            <#assign sub_addr3 = "">
+            <#assign total = 0>
+            <#assign total2 = 0>
+        </macro>
+    </macrolist>
+    <style type="text/css">table { font-size: 9pt; table-layout: fixed; width: 100%;}
+th { font-weight: bold; font-size: 8pt; vertical-align: middle; padding: 5px 6px 3px; padding-top: 10px; padding-bottom: 10px; }
+td { padding: 4px 6px;}
+b { font-weight: bold; color: #333333; }
+
+	.texto-justificado{
+		text-align: justify;
+	}
+      .td-table-cliente{
+       padding: 0.5px;
+      }
+</style>
+</head>
+<body padding="0.5in 0.5in 0.5in 0.5in" size="Letter">
+  	<#if record.custpage_company_sub_info?has_content>
+		<#assign subsidiaria = record.custpage_company_sub_info?eval />
+        <#list subsidiaria as subsidiaria_info>
+            <#assign sub_legalname = subsidiaria_info.legalname >
+            <#assign sub_shipstate = subsidiaria_info.shipstate >
+            <#assign sub_addr1 = subsidiaria_info.addr1 >
+            <#assign sub_addr2 = subsidiaria_info.addr2 >
+            <#assign sub_addr3 = subsidiaria_info.addr3 >
+        </#list>
+    </#if>
+    <table style="width: 100%; font-size: 10pt;">
+    <tr>
+	<td colspan="2" padding-bottom="0px" padding-top="0px">
+		<img src="http://5091977.shop.netsuite.com/core/media/media.nl?id=114205&amp;c=5091977&amp;h=IiSyN2eDhNXG8x3ocnrm6rBlnEP7k0lWm-eMjUpNeuMsYQeC" style="height:50%; width:50%; align:center" />
+    </td>
+    <td>&nbsp;</td>
+		<td align="center" colspan="2" padding="15px" padding-top="35px"><span style="font-size: 20pt; align: center"> CANJE DE LETRAS</span></td>
+	</tr>
+	<tr>
+		<td align="center" colspan="2" padding-left="35px" padding-bottom="30px" padding-top="0px">${sub_legalname}<br />${sub_addr1}<br />${sub_shipstate}<br />${sub_addr3}</td>
+    	<td>&nbsp;</td>
+    	<td align="center" colspan="2" padding-top="0px" ><span style="font-size: 16pt; align: center">ID: N° ${record.id}</span></td>
+	</tr>
+   	<tr>
+    </tr>
+  	</table>
+  	<table style="width: 100%; font-size: 10pt;">
+    <tr>
+		<td colspan="1" class="td-table-cliente"><b>CLIENTE:</b></td>
+      	<td colspan="2" class="td-table-cliente">${record.custpage_customer_name}</td>
+    	<td colspan="1">&nbsp;</td>
+      	<td colspan="1"><b>RUC:</b></td>
+      	<td colspan="2">${record.custrecord_ptly_letra_nro_dcto}</td>
+    </tr>
+    <tr>
+		<td colspan="1"  class="td-table-cliente"><b>DIRECCION:</b></td>
+      	<td colspan="2"  class="td-table-cliente">${record.custpage_direccion}</td>
+    	<td colspan="1"></td>
+      	<td colspan="1">&nbsp;</td>
+      	<td colspan="2"></td>
+    </tr>
+    <tr>
+		<td colspan="1" class="td-table-cliente"><b>MONEDA:</b></td>
+      	<td colspan="2" class="td-table-cliente">${record.custrecord_ptly_letra_moneda}</td>
+    	<td colspan="1"></td>
+      	<td colspan="1"><b>TC:</b></td>
+      	<td colspan="2">${record.custpage_tipo_cambio}</td>
+    </tr>
+    <tr>
+		<td colspan="1" class="td-table-cliente"><b>FECHA:</b></td>
+      	<td colspan="2" class="td-table-cliente">${record.custrecord_ptly_letra_fecha?string["dd/MM/yyyy"]}</td>
+    	<td colspan="1"></td>
+      	<td colspan="1">&nbsp;</td>
+      	<td colspan="2"></td>
+    </tr>
+    <tr>
+		<td colspan="1" class="td-table-cliente"><b>CREADO POR:</b></td>
+      	<td colspan="2" class="td-table-cliente">${record.lastmodifiedby}</td>
+    	<td colspan="1"></td>
+      	<td colspan="1">&nbsp;</td>
+      	<td colspan="2"></td>
+    </tr>
+    <tr>
+		<td colspan="1" class="td-table-cliente" font-size="12px"><b>MONTO TOTAL:</b></td>
+      	<td colspan="2" class="td-table-cliente">${record.custpage_monto_total}</td>
+    	<td colspan="1"></td>
+      	<td colspan="1">&nbsp;</td>
+      	<td colspan="2"></td>
+    </tr>
+    <tr>
+      <td colspan="3" style="font-size:11pt;padding-left:0px; padding-top:30px; padding-bottom:15px"><b>DOCUMENTOS CANJEADOS:</b></td>
+      <td colspan="1"></td>
+      <td colspan="1">&nbsp;</td>
+      <td colspan="2"></td>
+    </tr>
+    </table>
+
+
+<#if record.custpage_doccanjeados?has_content>
+<#assign customrecord = record.custpage_doccanjeados?eval />
+<table style="page-break-inside: avoid; width: 100%; margin-top: 10px;">
+	<thead>
+		<tr>
+		<th align="center" colspan="3" border-top="0.5px" border-left="0.5px" style="padding: 10px 6px;">DOCUMENTO</th>
+		<th align="justify" colspan="2" border-top="0.5px" border-left="0.5px" style="padding: 8px 6px; font-size: 8pt;"><p style="text-align: center;">FECHA EMISION</p> </th>
+          <th align="center" colspan="2" border-top="0.5px" border-left="0.5px" style="padding: 8px 6px; font-size: 8pt;"><p style="text-align: center;">FECHA VENCIMIENTO</p></th>
+        <th align="center" colspan="4" border-top="0.5px" border-left="0.5px" style="padding: 10px 6px;">MONTO TOTAL</th>
+        <th align="center" colspan="4" border-top="0.5px" border-left="0.5px" border-right="0.5px" style="padding: 10px 6px;">MONTO PENDIENTE</th>
+		</tr>
+	</thead>
+	<#list customrecord as customrecord_line>
+	<tr>
+		<td align="left"  colspan="3" border-top="0.5px" border-left="0.5px">${customrecord_line.nroFactura}</td>
+		<td align="right" colspan="2" border-top="0.5px" border-left="0.5px">${customrecord_line.fechaEmision}</td>
+		<td align="right" colspan="2" border-top="0.5px" border-left="0.5px">${customrecord_line.fechaVencimiento}</td>
+        <td align="right" colspan="4" border-top="0.5px" border-left="0.5px">${customrecord_line.montoTotal2}</td>
+        <td align="right" colspan="4" border-top="0.5px" border-left="0.5px" border-right="0.5px">${customrecord_line.montoPendiente2}</td>
+      	<#assign total= total+customrecord_line.montoPendiente?number>
+	</tr>
+	</#list>
+  	<tr>
+        <td align="left"  colspan="3" border-top="0.5px"></td>
+        <td align="left"  colspan="2" border-top="0.5px"></td>
+      	<td align="left"  colspan="2" border-top="0.5px"></td>
+    	<td align="right" colspan="4" border="0.5px" border-right="0px"><b>TOTAL</b></td>
+        <td align="right" colspan="4" border="0.5px" ><b>${total?string("#,##0.00")}</b></td>
+    </tr>
+</table>
+</#if>
+
+<table>
+	<tr>
+		<td colspan="3" style="font-size:11pt; padding:12px; padding-left:0px; padding-bottom:30px;"><b>LETRAS GENERADAS:</b></td>
+	</tr>
+</table>
+
+<#if record.custpage_letrasgeneradas?has_content>
+<#assign customrecord = record.custpage_letrasgeneradas?eval />
+<table style="page-break-inside: avoid; width: 100%;">
+	<thead>
+		<tr>
+		<th align="center" colspan="3" border-top="0.5px" border-left="0.5px" style="padding: 10px 6px;">N°</th>
+		<th align="center" colspan="2" border-top="0.5px" border-left="0.5px" style="padding: 10px 6px;">LETRA</th>
+		<th align="center" colspan="2" border-top="0.5px" border-left="0.5px" style="padding: 10px 6px;">DIAS</th>
+        <th align="center" colspan="4" border-top="0.5px" border-left="0.5px" style="padding: 10px 6px;">FECHA VENCIMIENTO</th>
+        <th align="center" colspan="4" border-top="0.5px" border-left="0.5px" border-right="0.5px" style="padding: 10px 6px;">MONTO</th>
+		</tr>
+	</thead>
+	<#list customrecord as customrecord_line>
+	<tr>
+		<td align="center" colspan="3" border-top="0.5px" border-left="0.5px">${customrecord_line.nroLetra}</td>
+		<td align="left"  colspan="2" border-top="0.5px" border-left="0.5px">${customrecord_line.nroDocumento}</td>
+		<td align="right" colspan="2" border-top="0.5px" border-left="0.5px">${customrecord_line.Dias}</td>
+        <td align="right" colspan="4" border-top="0.5px" border-left="0.5px">${customrecord_line.fechaVencimiento}</td>
+        <td align="right" colspan="4" border-top="0.5px" border-left="0.5px" border-right="0.5px">${customrecord_line.montoTotal2}</td>
+      	<#assign total2= total2+customrecord_line.montoTotal?number>
+	</tr>
+	</#list>
+      <tr>
+        <td align="left"  colspan="3" border-top="0.5px"></td>
+        <td align="left"  colspan="2" border-top="0.5px"></td>
+        <td align="left"  colspan="2" border-top="0.5px"></td>
+    	<td align="right" colspan="4" border="0.5px" border-right="0px"><b>TOTAL</b></td>
+        <td align="right" colspan="4" border="0.5px"><b>${total2?string("#,##0.00")}</b></td>
+    </tr>
+ 
+</table>
+</#if>
+</body>
+</pdf>

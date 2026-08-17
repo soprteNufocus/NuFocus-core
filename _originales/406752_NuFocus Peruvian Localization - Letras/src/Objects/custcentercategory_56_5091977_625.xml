@@ -1,0 +1,25 @@
+<centercategory scriptid="custcentercategory_56_5091977_625">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Canje de letras</label>
+  <links>
+    <link>
+      <linklabel>Letras Canjeadas / Descuento</linklabel>
+      <linkobject>[scriptid=customsearchtransactiondefaultview_3_2]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Letras En Canje</linklabel>
+      <linkobject>[scriptid=customscript_ptly_letra_canje_desc_sl.customdeploy1]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Letras En Descuento</linklabel>
+      <linkobject>[scriptid=customscript_ptly_letra_desc_sl.customdeploy1]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

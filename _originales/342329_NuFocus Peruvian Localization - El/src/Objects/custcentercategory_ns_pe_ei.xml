@@ -1,0 +1,67 @@
+<centercategory scriptid="custcentercategory_ns_pe_ei">
+  <center>BASIC</center>
+  <centertab>BASICCENTERSETUP</centertab>
+  <label>NuFocus - PE EI</label>
+  <links>
+    <link>
+      <linklabel>NS EI PE Enable Features</linklabel>
+      <linkobject>[scriptid=customrecord_ns_ei_pe_enab_feat]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>NS EI PE Operation Type</linklabel>
+      <linkobject>[scriptid=customrecord_ns_pe_tipo_fact]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>NS EI PE Type IGV</linklabel>
+      <linkobject>[scriptid=customrecord_ns_afec_igv]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>NS EI PE Template/Document Type</linklabel>
+      <linkobject>[scriptid=customrecord_ns_ei_template_dt]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>NS EI PE Punto de Venta</linklabel>
+      <linkobject>[scriptid=customrecord_ns_ei_pe_point_of_sale]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>NS Programar Tarea Estado Bizlink</linklabel>
+      <linkobject>[scriptid=customscript_ns_schedule_status_bz]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>NS Programar Tarea VOID Tx AN/RC</linklabel>
+      <linkobject>[scriptid=customscript_ns_schdl_fel_void]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Busqueda FT/ND y NC Estado BZ Pendiente</linklabel>
+      <linkobject>[scriptid=customsearch_ns_doc_pendientes]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Busqueda BV Estado BZ Pendiente</linklabel>
+      <linkobject>[scriptid=customsearch_ns_doc_pendientes_2]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Busqueda RC/AN Pendiente VOID</linklabel>
+      <linkobject>[scriptid=customsearch_ns_fel_void_recha_anulado]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

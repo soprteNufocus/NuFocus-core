@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_pe_payment_type_ibk">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS IBK Payment Type</name>
+  <customvalues>
+    <customvalue scriptid="val_807281_5091977_706">
+      <abbreviation>0</abbreviation>
+      <isinactive>F</isinactive>
+      <value>09 - Abono en Cuenta</value>
+    </customvalue>
+    <customvalue scriptid="val_807282_5091977_875">
+      <abbreviation>9</abbreviation>
+      <isinactive>F</isinactive>
+      <value>99 - Interbancario</value>
+    </customvalue>
+  </customvalues>
+</customlist>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><SalidaTransaccionResponse xmlns="http://comfiar.com.ar/webservice/"><SalidaTransaccionResult><?xml version="1.0" encoding="iso-8859-1"?>
+<TransaccionError>
+	<TransaccionId>664</TransaccionId>
+	<Error>Error al validar campos claves del comprobante - There is an error in XML document (64, 63).</Error>
+</TransaccionError></SalidaTransaccionResult></SalidaTransaccionResponse></soap:Body></soap:Envelope>

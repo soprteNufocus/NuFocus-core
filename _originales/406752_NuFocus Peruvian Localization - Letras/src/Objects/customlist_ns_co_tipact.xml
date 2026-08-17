@@ -1,0 +1,29 @@
+<customlist scriptid="customlist_ns_co_tipact">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>F</isordered>
+  <name>NSCO- Tipo de actividad ICA</name>
+  <customvalues>
+    <customvalue scriptid="val_34318_5091977_556">
+      <abbreviation>C</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Comercial</value>
+    </customvalue>
+    <customvalue scriptid="val_34319_5091977_471">
+      <abbreviation>F</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Financiera</value>
+    </customvalue>
+    <customvalue scriptid="val_34317_5091977_862">
+      <abbreviation>I</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Industrial </value>
+    </customvalue>
+    <customvalue scriptid="val_34316_5091977_852">
+      <abbreviation>S</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Servicios </value>
+    </customvalue>
+  </customvalues>
+</customlist>

@@ -1,0 +1,24 @@
+<customlist scriptid="customlist_raet_states">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>Raet States</name>
+  <customvalues>
+    <customvalue scriptid="val_48180_6079150_sb1_623">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Registrado</value>
+    </customvalue>
+    <customvalue scriptid="val_48181_6079150_sb1_395">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Generado</value>
+    </customvalue>
+    <customvalue scriptid="val_148406_5091977_655">
+      <abbreviation>G</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Inactivo</value>
+    </customvalue>
+  </customvalues>
+</customlist>

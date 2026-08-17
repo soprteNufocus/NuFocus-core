@@ -1,0 +1,19 @@
+<centercategory scriptid="custcentercategory_189_5091977_317">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_audit_pe]</centertab>
+  <label>Diferencia en Cambio</label>
+  <links>
+    <link>
+      <linklabel>Diferencia en cambio Mensual</linklabel>
+      <linkobject>[scriptid=customreport_422_5091977_425]</linkobject>
+      <linktasktype>[NOT_YET_SUPPORTED]</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Diferencia en cambio Transacción</linklabel>
+      <linkobject>[scriptid=customreport_423_5091977_433]</linkobject>
+      <linktasktype>[NOT_YET_SUPPORTED]</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

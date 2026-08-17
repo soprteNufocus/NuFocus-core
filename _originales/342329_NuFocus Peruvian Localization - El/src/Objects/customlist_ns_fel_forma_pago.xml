@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_fel_forma_pago">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS FEL Forma de Pago</name>
+  <customvalues>
+    <customvalue scriptid="val_182325_5091977_775">
+      <abbreviation>C</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Contado</value>
+    </customvalue>
+    <customvalue scriptid="val_182326_5091977_233">
+      <abbreviation>C</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Credito</value>
+    </customvalue>
+  </customvalues>
+</customlist>

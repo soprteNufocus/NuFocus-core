@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ApplicationResponse xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2">
+	<cbc:UBLVersionID>2.0</cbc:UBLVersionID>
+	<cbc:ID>638448936982285</cbc:ID>
+	<cbc:IssueDate>2024-03-01</cbc:IssueDate>
+	<cbc:IssueTime>12:41:38.2285652-05:00</cbc:IssueTime>
+	<cbc:ResponseDate>2024-03-01</cbc:ResponseDate>
+	<cbc:ResponseTime>12:41:38.2285652-05:00</cbc:ResponseTime>
+	<cac:DocumentResponse>
+		<cac:Response>
+			<cbc:ReferenceID>F004-00000103</cbc:ReferenceID>
+			<cbc:ResponseCode>3292</cbc:ResponseCode>
+			<cbc:Description>El importe total de impuestos por l�nea no coincide con la sumatoria de los impuestos por l�nea.</cbc:Description>
+		</cac:Response>
+		<cac:DocumentReference>
+			<cbc:ID>F004-00000103</cbc:ID>
+		</cac:DocumentReference>
+	</cac:DocumentResponse>
+</ApplicationResponse>

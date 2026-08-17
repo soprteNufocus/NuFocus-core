@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_186_5091977_sb1_798">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_pe_cierre_anual]</centertab>
+  <label>Asientos de Cancelacion</label>
+  <links>
+    <link>
+      <linklabel>Ejecutar Asientos Cancelacion</linklabel>
+      <linkobject>[scriptid=customrecord_ns_pe_asi_cancel]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

@@ -1,0 +1,19 @@
+<centercategory scriptid="custcentercategory_ns_maestros">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_audit_pe]</centertab>
+  <label>Maestros</label>
+  <links>
+    <link>
+      <linklabel>Auditoria Plan de Cuentas</linklabel>
+      <linkobject>[scriptid=customsearch_ns_coa_pe_audit]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>EEFF Rubros vs Cuentas</linklabel>
+      <linkobject>[scriptid=customrecord_ns_ple_est_finan_rubro_cuen]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

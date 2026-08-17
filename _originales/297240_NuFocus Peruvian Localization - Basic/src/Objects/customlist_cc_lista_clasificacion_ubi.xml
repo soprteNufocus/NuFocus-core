@@ -1,0 +1,69 @@
+<customlist scriptid="customlist_cc_lista_clasificacion_ubi">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>Lista Clasificación Ubicación</name>
+  <customvalues>
+    <customvalue scriptid="val_21117637_8019768_916">
+      <abbreviation>T</abbreviation>
+      <isinactive>F</isinactive>
+      <value>TIENDAS PROPIAS</value>
+    </customvalue>
+    <customvalue scriptid="val_21117638_8019768_160">
+      <abbreviation>O</abbreviation>
+      <isinactive>F</isinactive>
+      <value>OUTLETS</value>
+    </customvalue>
+    <customvalue scriptid="val_21117639_8019768_163">
+      <abbreviation>R</abbreviation>
+      <isinactive>F</isinactive>
+      <value>RIPLEY</value>
+    </customvalue>
+    <customvalue scriptid="val_21117640_8019768_490">
+      <abbreviation>S</abbreviation>
+      <isinactive>F</isinactive>
+      <value>SAGA</value>
+    </customvalue>
+    <customvalue scriptid="val_21117641_8019768_123">
+      <abbreviation>O</abbreviation>
+      <isinactive>F</isinactive>
+      <value>ONLINE</value>
+    </customvalue>
+    <customvalue scriptid="val_21117642_8019768_180">
+      <abbreviation>V</abbreviation>
+      <isinactive>F</isinactive>
+      <value>VES</value>
+    </customvalue>
+    <customvalue scriptid="val_21117643_8019768_181">
+      <abbreviation>R</abbreviation>
+      <isinactive>F</isinactive>
+      <value>REMATE</value>
+    </customvalue>
+    <customvalue scriptid="val_21117644_8019768_821">
+      <abbreviation>R</abbreviation>
+      <isinactive>F</isinactive>
+      <value>REPARACIONES/INSERVIBLES</value>
+    </customvalue>
+    <customvalue scriptid="val_21119993_8019768_985">
+      <abbreviation>V</abbreviation>
+      <isinactive>F</isinactive>
+      <value>VES OUTLET</value>
+    </customvalue>
+    <customvalue scriptid="val_21120727_8019768_598">
+      <abbreviation>O</abbreviation>
+      <isinactive>F</isinactive>
+      <value>OTROS</value>
+    </customvalue>
+    <customvalue scriptid="val_21120732_8019768_802">
+      <abbreviation>O</abbreviation>
+      <isinactive>F</isinactive>
+      <value>OFICINA</value>
+    </customvalue>
+    <customvalue scriptid="val_21120735_8019768_401">
+      <abbreviation>F</abbreviation>
+      <isinactive>F</isinactive>
+      <value>FERIAS</value>
+    </customvalue>
+  </customvalues>
+</customlist>

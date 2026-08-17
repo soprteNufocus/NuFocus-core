@@ -1,0 +1,10 @@
+<advancedpdftemplate scriptid="custtmpl_ptly_letra_rt" standard="STDTMPLCR_PTLY_LETRA">
+  <description></description>
+  <displaysourcecode>T</displaysourcecode>
+  <isinactive>F</isinactive>
+  <preferred>T</preferred>
+  <printtype>CUSTOMRECORD</printtype>
+  <recordtype>[scriptid=customrecord_ptly_letra]</recordtype>
+  <title>PTLY - Letra RT Template</title>
+  <trantype>CUSTOM</trantype>
+</advancedpdftemplate>

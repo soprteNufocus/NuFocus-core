@@ -1,0 +1,77 @@
+<customtransactiontype scriptid="customsale_ns_deudor_letra">
+  <aidescription></aidescription>
+  <cancloseorder>F</cancloseorder>
+  <iscredit>F</iscredit>
+  <isposting>T</isposting>
+  <isvoidable>T</isvoidable>
+  <name>Letra Deudores</name>
+  <showstatus>T</showstatus>
+  <transactionstyle>SALES</transactionstyle>
+  <accounting>
+    <filterbyaccounttypeall>T</filterbyaccounttypeall>
+    <specifyaccountontransaction>T</specifyaccountontransaction>
+  </accounting>
+  <statuses>
+    <status scriptid="status_10040_5091977_639">
+      <description>Emitida en Cartera</description>
+      <id>A</id>
+      <isposting>F</isposting>
+    </status>
+    <status scriptid="status_10041_5091977_295">
+      <description>Enviada a cliente</description>
+      <id>B</id>
+      <isposting>F</isposting>
+    </status>
+    <status scriptid="status_10042_5091977_828">
+      <description>Aceptada por el cliente</description>
+      <id>C</id>
+      <isposting>F</isposting>
+    </status>
+    <status scriptid="status_10043_5091977_944">
+      <description>Canjeada /Cartera</description>
+      <id>D</id>
+      <isposting>T</isposting>
+    </status>
+    <status scriptid="status_10044_5091977_673">
+      <description>Enviada al banco </description>
+      <id>E</id>
+      <isposting>T</isposting>
+    </status>
+    <status scriptid="status_10048_5091977_817">
+      <description>En cobranza</description>
+      <id>F</id>
+      <isposting>T</isposting>
+    </status>
+    <status scriptid="status_10049_5091977_626">
+      <description>Protestada</description>
+      <id>G</id>
+      <isposting>T</isposting>
+    </status>
+    <status scriptid="status_10050_5091977_509">
+      <description>En descuento</description>
+      <id>H</id>
+      <isposting>T</isposting>
+    </status>
+    <status scriptid="status_10053_5091977_485">
+      <description>Anulada</description>
+      <id>I</id>
+      <isposting>F</isposting>
+    </status>
+    <status scriptid="status_10069_5091977_884">
+      <description>Rechazada</description>
+      <id>J</id>
+      <isposting>F</isposting>
+    </status>
+    <status scriptid="status_10085_5091977_138">
+      <description>Validacion Banco</description>
+      <id>K</id>
+      <isposting>T</isposting>
+    </status>
+  </statuses>
+  <permissions>
+    <permission>
+      <permittedlevel>FULL</permittedlevel>
+      <permittedrole>ADMINISTRATOR</permittedrole>
+    </permission>
+  </permissions>
+</customtransactiontype>

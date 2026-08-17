@@ -1,0 +1,24 @@
+<customlist scriptid="customlist_ns_type_balance">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>Tipo de Saldo</name>
+  <customvalues>
+    <customvalue scriptid="val_6436550_6462530_sb1_949">
+      <abbreviation>I</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Ingreso</value>
+    </customvalue>
+    <customvalue scriptid="val_6436551_6462530_sb1_884">
+      <abbreviation>E</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Egreso</value>
+    </customvalue>
+    <customvalue scriptid="val_6436552_6462530_sb1_894">
+      <abbreviation>A</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Ajuste</value>
+    </customvalue>
+  </customvalues>
+</customlist>

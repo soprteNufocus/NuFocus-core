@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_wtax_available_on">
+  <description></description>
+  <isinactive>T</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>F</isordered>
+  <name>WTax: disponible en</name>
+  <customvalues>
+    <customvalue scriptid="val_51111_3776699_373">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Transacciones de compra</value>
+    </customvalue>
+    <customvalue scriptid="val_51110_3776699_121">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Transacciones de venta</value>
+    </customvalue>
+  </customvalues>
+</customlist>

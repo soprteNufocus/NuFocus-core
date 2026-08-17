@@ -1,0 +1,44 @@
+<customlist scriptid="customlist_ns_feature_groups">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS Feature Groups</name>
+  <customvalues>
+    <customvalue scriptid="val_25854_5091977_504">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Entity&apos;s</value>
+    </customvalue>
+    <customvalue scriptid="val_25855_5091977_759">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Transactions</value>
+    </customvalue>
+    <customvalue scriptid="val_25856_5091977_664">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Items</value>
+    </customvalue>
+    <customvalue scriptid="val_36400_5091977_109">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Report</value>
+    </customvalue>
+    <customvalue scriptid="val_202747_5091977_365">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>Otros</value>
+    </customvalue>
+    <customvalue scriptid="val_292977_5091977_430">
+      <abbreviation>M</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Modulo</value>
+    </customvalue>
+    <customvalue scriptid="val_391421_5091977_906">
+      <abbreviation></abbreviation>
+      <isinactive>F</isinactive>
+      <value>SuiteTax</value>
+    </customvalue>
+  </customvalues>
+</customlist>

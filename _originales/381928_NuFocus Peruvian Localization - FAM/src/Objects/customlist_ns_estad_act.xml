@@ -1,0 +1,24 @@
+<customlist scriptid="customlist_ns_estad_act">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS Estado Activo</name>
+  <customvalues>
+    <customvalue scriptid="val_183734_5091977_217">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>1 - Activos en Desuso</value>
+    </customvalue>
+    <customvalue scriptid="val_183735_5091977_797">
+      <abbreviation>2</abbreviation>
+      <isinactive>F</isinactive>
+      <value>2 - Activos Obsoletos</value>
+    </customvalue>
+    <customvalue scriptid="val_183736_5091977_849">
+      <abbreviation>3</abbreviation>
+      <isinactive>F</isinactive>
+      <value>9 - Resto de Activos</value>
+    </customvalue>
+  </customvalues>
+</customlist>

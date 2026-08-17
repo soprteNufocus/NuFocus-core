@@ -1,0 +1,19 @@
+<centercategory scriptid="custcentercategory_60_5091977_132">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Renovación Letras</label>
+  <links>
+    <link>
+      <linklabel>Renovación de letras</linklabel>
+      <linkobject>[scriptid=customrecord_ptly_letra_ren_ref]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Letras en Descuento</linklabel>
+      <linkobject>[scriptid=customsale_ns_desc_letras]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

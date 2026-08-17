@@ -1,0 +1,99 @@
+<customlist scriptid="customlist_ns_pe_tipo_afec_igv">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS PE Tipo Afectacion IGV</name>
+  <customvalues>
+    <customvalue scriptid="val_131856_5091977_978">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>10 Gravado - Operación Onerosa</value>
+    </customvalue>
+    <customvalue scriptid="val_131857_5091977_354">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>11 Gravado – Retiro por premio</value>
+    </customvalue>
+    <customvalue scriptid="val_131858_5091977_830">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>12 Gravado – Retiro por donación</value>
+    </customvalue>
+    <customvalue scriptid="val_131859_5091977_430">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>13 Gravado – Retiro </value>
+    </customvalue>
+    <customvalue scriptid="val_131860_5091977_910">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>14 Gravado – Retiro por publicidad</value>
+    </customvalue>
+    <customvalue scriptid="val_131861_5091977_176">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>15 Gravado – Bonificaciones</value>
+    </customvalue>
+    <customvalue scriptid="val_131862_5091977_834">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>16 Gravado – Retiro por entrega a trabajadores</value>
+    </customvalue>
+    <customvalue scriptid="val_131863_5091977_878">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>17 Gravado – IVAP</value>
+    </customvalue>
+    <customvalue scriptid="val_131864_5091977_464">
+      <abbreviation>2</abbreviation>
+      <isinactive>F</isinactive>
+      <value>20 Exonerado - Operación Onerosa</value>
+    </customvalue>
+    <customvalue scriptid="val_131865_5091977_306">
+      <abbreviation>2</abbreviation>
+      <isinactive>F</isinactive>
+      <value>21 Exonerado – Transferencia Gratuita</value>
+    </customvalue>
+    <customvalue scriptid="val_131866_5091977_216">
+      <abbreviation>3</abbreviation>
+      <isinactive>F</isinactive>
+      <value>30 Inafecto - Operación Onerosa </value>
+    </customvalue>
+    <customvalue scriptid="val_131867_5091977_666">
+      <abbreviation>3</abbreviation>
+      <isinactive>F</isinactive>
+      <value>31 Inafecto – Retiro por Bonificación</value>
+    </customvalue>
+    <customvalue scriptid="val_131868_5091977_552">
+      <abbreviation>3</abbreviation>
+      <isinactive>F</isinactive>
+      <value>32 Inafecto – Retiro</value>
+    </customvalue>
+    <customvalue scriptid="val_131869_5091977_184">
+      <abbreviation>3</abbreviation>
+      <isinactive>F</isinactive>
+      <value>33 Inafecto – Retiro por Muestras Médicas</value>
+    </customvalue>
+    <customvalue scriptid="val_131870_5091977_877">
+      <abbreviation>3</abbreviation>
+      <isinactive>F</isinactive>
+      <value>34 Inafecto - Retiro por Convenio Colectivo</value>
+    </customvalue>
+    <customvalue scriptid="val_131871_5091977_643">
+      <abbreviation>3</abbreviation>
+      <isinactive>F</isinactive>
+      <value>35 Inafecto – Retiro por premio</value>
+    </customvalue>
+    <customvalue scriptid="val_131872_5091977_896">
+      <abbreviation>3</abbreviation>
+      <isinactive>F</isinactive>
+      <value>36 Inafecto - Retiro por publicidad</value>
+    </customvalue>
+    <customvalue scriptid="val_131873_5091977_534">
+      <abbreviation>4</abbreviation>
+      <isinactive>F</isinactive>
+      <value>40 Exportacion</value>
+    </customvalue>
+  </customvalues>
+</customlist>

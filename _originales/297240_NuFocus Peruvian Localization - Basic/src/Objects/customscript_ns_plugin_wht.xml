@@ -1,0 +1,13 @@
+<customglplugin scriptid="customscript_ns_plugin_wht">
+  <description></description>
+  <isinactive>F</isinactive>
+  <loglevel>DEBUG</loglevel>
+  <name>NS Plug-in Wht</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <runasrole></runasrole>
+  <scriptfile>[/SuiteScripts/NF Wht/NS_GlPlugin_WHT_Round.js]</scriptfile>
+  <status>RELEASED</status>
+</customglplugin>

@@ -1,0 +1,44 @@
+<customlist scriptid="customlist_ns_pe_tipo_tributo">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS PE Tipo Tributo</name>
+  <customvalues>
+    <customvalue scriptid="val_131876_5091977_166">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>1000 - IGV</value>
+    </customvalue>
+    <customvalue scriptid="val_131877_5091977_100">
+      <abbreviation>2</abbreviation>
+      <isinactive>F</isinactive>
+      <value>2000 - ISC</value>
+    </customvalue>
+    <customvalue scriptid="val_131878_5091977_884">
+      <abbreviation>9</abbreviation>
+      <isinactive>F</isinactive>
+      <value>9995 - EXPORTACION </value>
+    </customvalue>
+    <customvalue scriptid="val_131879_5091977_571">
+      <abbreviation>9</abbreviation>
+      <isinactive>F</isinactive>
+      <value>9996 - GRATUITO </value>
+    </customvalue>
+    <customvalue scriptid="val_131880_5091977_468">
+      <abbreviation>9</abbreviation>
+      <isinactive>F</isinactive>
+      <value>9997 - EXONERADO </value>
+    </customvalue>
+    <customvalue scriptid="val_131881_5091977_968">
+      <abbreviation>9</abbreviation>
+      <isinactive>F</isinactive>
+      <value>9998 - INAFECTO</value>
+    </customvalue>
+    <customvalue scriptid="val_131882_5091977_874">
+      <abbreviation>9</abbreviation>
+      <isinactive>F</isinactive>
+      <value>9999 - OTROS CONCEPTOS DE PAGO</value>
+    </customvalue>
+  </customvalues>
+</customlist>

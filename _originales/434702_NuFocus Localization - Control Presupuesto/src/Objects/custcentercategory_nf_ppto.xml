@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_nf_ppto">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab17]</centertab>
+  <label>Categoria de Presupuesto</label>
+  <links>
+    <link>
+      <linklabel>Categorias de Presupuesto</linklabel>
+      <linkobject>[scriptid=customrecord_nf_control_ppto]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

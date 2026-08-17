@@ -1,0 +1,13 @@
+<sublist scriptid="custsublist_26_5091977_394">
+  <contact>F</contact>
+  <customer>F</customer>
+  <employee>F</employee>
+  <field></field>
+  <job>F</job>
+  <label>Informe de Gastos</label>
+  <partner>F</partner>
+  <savedsearch>[scriptid=customsearch_ns_er_vendor]</savedsearch>
+  <sublisttype>ENTITY</sublisttype>
+  <tab>ENTITYFINANCIAL</tab>
+  <vendor>T</vendor>
+</sublist>

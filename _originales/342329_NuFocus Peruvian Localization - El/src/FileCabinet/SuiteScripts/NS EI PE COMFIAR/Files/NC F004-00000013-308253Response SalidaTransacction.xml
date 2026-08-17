@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><SalidaTransaccionResponse xmlns="http://comfiar.com.ar/webservice/"><SalidaTransaccionResult><?xml version="1.0" encoding="iso-8859-1"?>
+<TransaccionSinTerminar>
+	<TransaccionId>295</TransaccionId>
+	<Estado>CargandoComprobantes</Estado>
+</TransaccionSinTerminar></SalidaTransaccionResult></SalidaTransaccionResponse></soap:Body></soap:Envelope>

@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_ple_eeff_operacion">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS PLE EEFF Operacion</name>
+  <customvalues>
+    <customvalue scriptid="val_799741_5091977_764">
+      <abbreviation>S</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Suma</value>
+    </customvalue>
+    <customvalue scriptid="val_799742_5091977_790">
+      <abbreviation>R</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Resta</value>
+    </customvalue>
+  </customvalues>
+</customlist>

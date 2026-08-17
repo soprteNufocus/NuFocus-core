@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_exchange_type">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS Tipo de Cambio (Portal)</name>
+  <customvalues>
+    <customvalue scriptid="val_855327_5091977_410">
+      <abbreviation>S</abbreviation>
+      <isinactive>F</isinactive>
+      <value>SUNAT</value>
+    </customvalue>
+    <customvalue scriptid="val_855328_5091977_849">
+      <abbreviation>S</abbreviation>
+      <isinactive>F</isinactive>
+      <value>SBS</value>
+    </customvalue>
+  </customvalues>
+</customlist>

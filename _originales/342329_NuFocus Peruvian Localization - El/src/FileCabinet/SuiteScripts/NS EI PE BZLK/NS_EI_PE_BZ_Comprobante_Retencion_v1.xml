@@ -1,0 +1,60 @@
+<#setting locale = "en_US">
+<#assign prov_name = "">
+<#assign prov_email = "-">
+<#if vendor.firstname != "">
+<#assign prov_name = vendor.firstname + ' ' + vendor.lastname>
+<#else>
+<#assign prov_name = vendor.companyname>
+</#if>
+<#if vendor.custentity_ns_ei_ml_email != ''>
+<#assign prov_email = vendor.custentity_ns_ei_ml_email >
+<#elseif vendor.email != ''>
+<#assign prov_email = vendor.email>
+</#if>
+<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+<documento>
+<correoEmisor><#if transaction.subsidiary.email != "">${transaction.subsidiary.email}<#else>-</#if></correoEmisor>
+<correoAdquiriente>${prov_email}</correoAdquiriente>
+<tipoDocumento>${transaction.custbody_ns_lt_tip_doc.custrecord_ns_cod_tipo_documento}</tipoDocumento>
+<serieNumeroRetencion>${transaction.custbody_ns_lt_serie_doc}-${transaction.custbody_ns_lt_num_doc}</serieNumeroRetencion>
+<fechaEmision>-FECHA_EMIS-</fechaEmision>
+<numeroDocumentoEmisor><#if transaction.subsidiary.taxidnum != "">${transaction.subsidiary.taxidnum}<#else>${transaction.subsidiary.taxregistrationnumber}</#if></numeroDocumentoEmisor>
+<tipoDocumentoEmisor>6</tipoDocumentoEmisor>
+<ubigeoEmisor>-EMIS_CODIGO_UBIGEO-</ubigeoEmisor>
+<direccionEmisor>-EMIS_DIRECCION-</direccionEmisor>
+<provinciaEmisor>-EMIS_PROVINCIA-</provinciaEmisor>
+<departamentoEmisor>-EMIS_DEPARTAMENTO-</departamentoEmisor>
+<distritoEmisor>-EMIS_DISTRITO-</distritoEmisor>
+<codigoPaisEmisor>PE</codigoPaisEmisor>
+<razonSocialEmisor>-EMIS_NAME-</razonSocialEmisor>
+<numeroDocumentoProveedor>${vendor.vatregnumber}</numeroDocumentoProveedor>
+<tipoDocumentoProveedor>${vendor.custentity_ns_cod_doc_type_iden}</tipoDocumentoProveedor>
+<ubigeoProveedor>-PROV_CODIGO_UBIGEO-</ubigeoProveedor>
+<direccionProveedor>-PROV_DIRECCION-</direccionProveedor>
+<provinciaProveedor>-PROV_PROVINCIA-</provinciaProveedor>
+<departamentoProveedor>-PROV_DEPARTAMENTO-</departamentoProveedor>
+<distritoProveedor>-PROV_DISTRITO-</distritoProveedor>
+<codigoPaisProveedor>PE</codigoPaisProveedor>
+<razonSocialProveedor>${prov_name}</razonSocialProveedor>
+<regimenRetencion>-REGIMEN_RETENCION-</regimenRetencion>
+<tasaRetencion>-REGIMEN_TASA-</tasaRetencion>
+<obervaciones>${transaction.memo}</obervaciones>
+<importeTotalRetenido>-TOTAL_RETENIDO-</importeTotalRetenido>
+<tipoMonedaTotalRetenido>PEN</tipoMonedaTotalRetenido>
+<importeTotalPagado>-TOTAL_A_PAGAR-</importeTotalPagado>
+<tipoMonedaTotalPagado>PEN</tipoMonedaTotalPagado>
+<facturasRelacionadas/>
+</documento>
+</XML>
+
+<#function subString cad max>
+<#assign newcad = '' >
+${cad?length}
+<#if max \gt cad?length>
+<#assign newcad = cad >
+<#else>
+<#assign newcad = cad?substring(0, max) >
+</#if>
+<#return newcad>
+</#function>

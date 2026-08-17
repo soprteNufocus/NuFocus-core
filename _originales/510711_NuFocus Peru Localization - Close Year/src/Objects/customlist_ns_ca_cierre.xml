@@ -1,0 +1,29 @@
+<customlist scriptid="customlist_ns_ca_cierre">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS Estado CC</name>
+  <customvalues>
+    <customvalue scriptid="val_309720_5091977_sb1_522">
+      <abbreviation>P</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Pendiente</value>
+    </customvalue>
+    <customvalue scriptid="val_309721_5091977_sb1_529">
+      <abbreviation>P</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Procesando</value>
+    </customvalue>
+    <customvalue scriptid="val_309722_5091977_sb1_496">
+      <abbreviation>F</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Finalizado</value>
+    </customvalue>
+    <customvalue scriptid="val_309723_5091977_sb1_685">
+      <abbreviation>E</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Error</value>
+    </customvalue>
+  </customvalues>
+</customlist>

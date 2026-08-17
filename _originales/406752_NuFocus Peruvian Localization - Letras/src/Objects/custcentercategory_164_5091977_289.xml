@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_164_5091977_289">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Refinanciacion Letras</label>
+  <links>
+    <link>
+      <linklabel>Refinanciacion de Letras</linklabel>
+      <linkobject>[scriptid=customrecord_ptly_letra_ren_ref]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

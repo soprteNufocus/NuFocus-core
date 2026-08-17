@@ -1,0 +1,88 @@
+<#setting locale = "en_US">
+<#assign cont = 1>
+<#assign recep_name = "">
+<#assign recep_tax_identification_type = "">
+<#assign recep_tax_identification_number = "">
+<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+   <documento>
+    <versionUBL>2.1</versionUBL>
+    <contingency>false</contingency>
+    <version>1.0</version>
+    <tipoDocumentoRemitente>6</tipoDocumentoRemitente>
+    <numeroDocumentoRemitente>${transaction.subsidiary.taxidnum}</numeroDocumentoRemitente>
+    <serieNumeroGuia>-NUMERO_DOC-</serieNumeroGuia>
+    <tipoDocumentoGuia>-TIPO_DOC-</tipoDocumentoGuia>
+    <fechaEmisionGuia>-FECHA_EMIS-</fechaEmisionGuia>
+    <observaciones>${subString(transaction.memo, 250)} Peso Total: ${transaction.custbody_ns_peso_total} KGM Total Bultos: ${transaction.custbody_ns_total_paq}</observaciones>
+    <#if transaction.custbody_ns_pe_gr_numero_bj != ''>
+    <serieGuiaBaja>-SERIENUMBEROBAJA-</serieGuiaBaja>
+    <codigoGuiaBaja>09</codigoGuiaBaja>
+    </#if>
+    <razonSocialRemitente>${transaction.subsidiary.legalname}</razonSocialRemitente>
+    <#if transaction.custbody_ns_record_ref != ''>
+<numeroDocumentoRelacionado>${transaction.custbody_ns_doc_serie_ref}-${transaction.custbody_ns_num_doc_ref}</numeroDocumentoRelacionado>
+<codigoDocumentoRelacionado>${transaction.custbody_ns_doc_ref_type.custrecord_ns_cod_tipo_documento}</codigoDocumentoRelacionado>
+</#if>
+    <codigoDocumentoRelacionado>06</codigoDocumentoRelacionado>-->
+    <#if transaction.ordertype == 'TrnfrOrd' >
+        <#assign recep_name = transaction.subsidiary.legalname>
+        <#assign recep_tax_identification_type = 6>
+        <#assign recep_tax_identification_number = transaction.subsidiary.taxidnum>
+    <#else>
+            <#if customer.isperson == 'T' || customer.isperson == 'true' >
+                <#assign recep_name = customer.firstname + ' ' + customer.lastname>
+            <#elseif customer.isperson == 'F' ||customer.isperson == 'false' >
+                <#assign recep_name = customer.companyname>
+            </#if>
+            <#assign recep_tax_identification_type = customer.custentity_ns_doc_type_iden.custrecord_ns__type_doc_id>
+            <#assign recep_tax_identification_number = customer.vatregnumber>
+    </#if>
+    <numeroDocumentoDestinatario>${recep_tax_identification_number}</numeroDocumentoDestinatario>
+    <tipoDocumentoDestinatario>${recep_tax_identification_type}</tipoDocumentoDestinatario>
+    <razonSocialDestinatario>${recep_name}</razonSocialDestinatario>
+    <motivoTraslado>${transaction.custbody_ns_reason_for_transfer.custrecord_ns_transfer_code}</motivoTraslado>
+    <descripcionMotivoTraslado>${transaction.custbody_ns_reason_for_transfer}</descripcionMotivoTraslado>
+    <indTransbordoProgramado>true</indTransbordoProgramado>
+    <pesoBrutoTotalBienes>${transaction.custbody_ns_peso_total}</pesoBrutoTotalBienes>
+    <unidadMedidaPesoBruto>KGM</unidadMedidaPesoBruto>
+    <modalidadTraslado>02</modalidadTraslado>
+    <fechaInicioTraslado>-FECHA_TRAS-</fechaInicioTraslado>
+    <numeroRucTransportista>${transaction.custbody_ns_pe_ruc_vendor}</numeroRucTransportista>
+    <tipoDocumentoTransportista>06</tipoDocumentoTransportista>
+    <razonSocialTransportista>${transaction.custbody_ns_pe_company_name}</razonSocialTransportista>
+    <numeroDocumentoConductor>${transaction.custbody_ns_driv_docnumber}</numeroDocumentoConductor>
+    <tipoDocumentoConductor>${transaction.custbody_ns_driv_doctype}</tipoDocumentoConductor>
+    <numeroPlacaVehiculo>${transaction.custbody_ns_pe_car_plate}</numeroPlacaVehiculo>
+    <numeroBultos>${transaction.custbody_ns_total_paq}</numeroBultos>
+    <ubigeoPtoLLegada>-REC_CODIGO_UBIGEO-</ubigeoPtoLLegada>
+    <direccionPtoLLegada>-REC_DIRECCION-</direccionPtoLLegada>
+    <ubigeoPtoPartida>-SOURCE_CODIGO_UBIGEO-</ubigeoPtoPartida>
+    <direccionPtoPartida>-SOURCE_DIRECCION-</direccionPtoPartida>
+    <#list transaction.item as item>
+    <GuiaItem>
+        <numeroOrdenItem>${cont}</numeroOrdenItem>
+        <cantidad>${item.quantity?c}</cantidad>
+        <unidadMedida>${item.custcol_ns_pe_um}</unidadMedida>
+        <descripcion>${subString(item.description, 250)}</descripcion> 
+        <codigo>${subString(item.item, 16)}</codigo>  
+    </GuiaItem>
+    <#assign cont = cont + 1>
+    </#list>
+    <correoEmisor>-</correoEmisor>
+    <correoAdquiriente>-</correoAdquiriente>
+    <inHabilitado>1</inHabilitado>
+    <coTipoEmision>RE</coTipoEmision>
+   </documento>
+</XML>
+
+<#function subString cad max>
+    <#assign  newcad = '' >
+    ${cad?length}
+    <#if max \gt cad?length>
+        <#assign newcad = cad >
+    <#else>
+        <#assign newcad = cad?substring(0, max) >
+    </#if>
+    <#return newcad>
+</#function>

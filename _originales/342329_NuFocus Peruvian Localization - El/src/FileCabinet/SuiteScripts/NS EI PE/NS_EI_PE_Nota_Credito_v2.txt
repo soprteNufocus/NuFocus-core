@@ -1,0 +1,20 @@
+<#setting locale = "en_US">
+<#assign cont = 1>
+<#assign recep_name = "">
+<XML>-FECHA_EMIS-,-NUMERO_DOC-,${transaction.currency.symbol},-SUM_BASE_GRAV-,-TOTAL_GRAVADAS-,${transaction.currency.symbol},,,,,,,-TOTAL_COMPROBANTE-,,,-OPER_GRAVADAS-,-OPER_INAFECTAS-,-OPER_EXONERADAS-,,,,,,,,,,,,,-CANT_LINEAS_DOC-,1,,,-TOTAL_GRAVADAS-,-TOTAL_VVENTA-,
+,,,,,
+<#if customer.isperson == 'T' || customer.isperson == 'true' >
+<#assign recep_name = customer.firstname>
+<#elseif customer.isperson == 'F' ||customer.isperson == 'false' >
+<#assign recep_name = customer.companyname>
+</#if>
+${transaction.subsidiary.legalname},${transaction.subsidiary.legalname},${transaction.subsidiary.taxidnum},-EMIS_CODIGO_UBIGEO-,-EMIS_DIRECCION-,,-EMIS_DEPARTAMENTO-,-EMIS_PROVINCIA-,-EMIS_DISTRITO-,-EMIS_CODIGO_PAIS-,0000,
+${customer.vatregnumber},${customer.custentity_ns_doc_type_iden.custrecord_ns__type_doc_id},${recep_name},${recep_name},-REC_CODIGO_UBIGEO-,-REC_DIRECCION-,,-REC_DEPARTAMENTO-,-REC_PROVINCIA-,-REC_DISTRITO-,-REC_CODIGO_PAIS-,${customer.email},
+${transaction.custbody_ns_amount_words},,,,,,,,,,,,,
+${transaction.memo},${transaction.otherrefnum},-FECHA_VENC-,,,,,,,,,${transaction.terms},,,,,,,
+-NUMERO_DOC_REF-,-TIPO_DOC_REF-,${transaction.custbody_ns_pe_motivo.custrecord_ns_pe_cod_motivo},${transaction.custbody_ns_pe_motivo_det},-FECHA_EMIS_REF-,RELATED_DOC,
+<#list transaction.item as item>
+${cont},${item.custcol_ns_pe_um},${item.quantity?c},${item.description},-PVENTA_ITEM-,01,,,-VVENTA_ITEM-,-TOTAL_ITEM-,-CODIGO_AFEC-,-CODIGO_TRIBUTO-,-ITEM_TAXRATE-,,,,,,${item.item},-ITEM_RATE-,-VVENTA_ITEM-,,,,,,,,,,,,-TTAX_ITEM-,-TOTAL_LINE-,,,,,,,,,,,,,,,
+<#assign cont = cont + 1>
+</#list>
+FF00FF</XML>

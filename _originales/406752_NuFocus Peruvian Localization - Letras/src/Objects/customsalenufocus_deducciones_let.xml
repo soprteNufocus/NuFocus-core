@@ -1,0 +1,20 @@
+<customtransactiontype scriptid="customsalenufocus_deducciones_let">
+  <aidescription></aidescription>
+  <cancloseorder>F</cancloseorder>
+  <iscredit>T</iscredit>
+  <isposting>T</isposting>
+  <isvoidable>F</isvoidable>
+  <name>Deducciones Letras</name>
+  <showstatus>F</showstatus>
+  <transactionstyle>SALES</transactionstyle>
+  <accounting>
+    <filterbyaccounttypeall>T</filterbyaccounttypeall>
+    <specifyaccountontransaction>T</specifyaccountontransaction>
+  </accounting>
+  <permissions>
+    <permission>
+      <permittedlevel>FULL</permittedlevel>
+      <permittedrole>ADMINISTRATOR</permittedrole>
+    </permission>
+  </permissions>
+</customtransactiontype>

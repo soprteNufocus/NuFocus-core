@@ -1,0 +1,24 @@
+<customlist scriptid="customlist_ns_pe_sct_forma_pago">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS SCT Forma de Pago</name>
+  <customvalues>
+    <customvalue scriptid="val_149277_5091977_521">
+      <abbreviation>1</abbreviation>
+      <isinactive>F</isinactive>
+      <value>2 Cuenta Corriente</value>
+    </customvalue>
+    <customvalue scriptid="val_149278_5091977_545">
+      <abbreviation>3</abbreviation>
+      <isinactive>F</isinactive>
+      <value>3 Cuenta Ahorros</value>
+    </customvalue>
+    <customvalue scriptid="val_234561_5091977_485">
+      <abbreviation>4</abbreviation>
+      <isinactive>F</isinactive>
+      <value>4 Cuenta Interbancaria</value>
+    </customvalue>
+  </customvalues>
+</customlist>

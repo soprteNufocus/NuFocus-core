@@ -1,0 +1,10 @@
+<clientscript scriptid="customscript_ns_ei_pending_status_clnt">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NS EI Pending Status CLNT</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/NS EI PE/NS_EI_Pending_Status_CLNT.js]</scriptfile>
+</clientscript>

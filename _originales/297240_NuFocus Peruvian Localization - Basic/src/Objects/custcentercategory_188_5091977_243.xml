@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_188_5091977_243">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_audit_pe]</centertab>
+  <label>Ventas</label>
+  <links>
+    <link>
+      <linklabel>Auditoría - Transferencia Gratuita</linklabel>
+      <linkobject>[scriptid=customsearch_ns_pe_registro_ventas_ttg_2]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

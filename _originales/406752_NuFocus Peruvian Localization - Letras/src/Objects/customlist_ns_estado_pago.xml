@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_estado_pago">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS Estado Pago</name>
+  <customvalues>
+    <customvalue scriptid="val_803073_5091977_596">
+      <abbreviation>P</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Pendiente</value>
+    </customvalue>
+    <customvalue scriptid="val_803074_5091977_232">
+      <abbreviation>P</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Pagado</value>
+    </customvalue>
+  </customvalues>
+</customlist>

@@ -1,0 +1,19 @@
+<centercategory scriptid="custcentercategory_171_5091977_863">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_letras_x_pagar]</centertab>
+  <label>Configuración inicial</label>
+  <links>
+    <link>
+      <linklabel></linklabel>
+      <linkobject>[scriptid=customrecordnufocus_letras_hab]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Estados Transacción</linklabel>
+      <linkobject>[scriptid=customrecord_ptly_letra_pp_est_trans]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

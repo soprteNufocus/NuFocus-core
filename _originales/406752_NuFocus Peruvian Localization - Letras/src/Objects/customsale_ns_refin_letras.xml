@@ -1,0 +1,27 @@
+<customtransactiontype scriptid="customsale_ns_refin_letras">
+  <aidescription></aidescription>
+  <cancloseorder>F</cancloseorder>
+  <iscredit>T</iscredit>
+  <isposting>T</isposting>
+  <isvoidable>T</isvoidable>
+  <name>Refinanciacion de Letras</name>
+  <showstatus>T</showstatus>
+  <transactionstyle>SALES</transactionstyle>
+  <accounting>
+    <filterbyaccounttypeall>T</filterbyaccounttypeall>
+    <specifyaccountontransaction>T</specifyaccountontransaction>
+  </accounting>
+  <statuses>
+    <status scriptid="status_10078_5091977_793">
+      <description>Refinanciada</description>
+      <id>A</id>
+      <isposting>T</isposting>
+    </status>
+  </statuses>
+  <permissions>
+    <permission>
+      <permittedlevel>FULL</permittedlevel>
+      <permittedrole>ADMINISTRATOR</permittedrole>
+    </permission>
+  </permissions>
+</customtransactiontype>

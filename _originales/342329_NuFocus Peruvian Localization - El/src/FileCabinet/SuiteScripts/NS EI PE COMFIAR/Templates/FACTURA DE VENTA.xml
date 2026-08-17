@@ -1,0 +1,137 @@
+<#setting locale = "en_US">
+<#assign lineId = 1>
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Comprobantes>
+<Comprobante>
+<informacionOrganismo>
+<Invoice xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2">
+	<cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+	<cbc:CustomizationID>2.0</cbc:CustomizationID>
+	<cbc:ID>-documentId-</cbc:ID>
+	<cbc:IssueDate>-documentIssueDate-</cbc:IssueDate>
+	<cbc:DueDate>-documentDueDate-</cbc:DueDate>
+	<cbc:InvoiceTypeCode listID="${transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact}">-documentTypeCode-</cbc:InvoiceTypeCode>
+	<cbc:Note languageLocaleID="1000">${transaction.custbody_ns_amount_words}</cbc:Note>
+	<#if transaction.custbody_ns_pe_free_operation == true || transaction.custbody_ns_pe_free_operation == 'T'>
+	<cbc:Note languageLocaleID="1002">TRANSFERENCIA GRATUITA DE UN BIEN Y/O SERVICIO PRESTADO GRATUITAMENTE</cbc:Note>
+    </#if>
+	<#if transaction.custbody_ns_concept_detracc != '' && transaction.custbody_ns_concept_detracc != '000 Sin Detraccion' && transaction.custbody_ns_concept_detracc != '000 No retiene'>
+	<cbc:Note languageLocaleID="2006">Operacion sujeta a detraccion</cbc:Note>
+    </#if>
+	<cbc:DocumentCurrencyCode>-currencySymbol-</cbc:DocumentCurrencyCode>
+	<cac:AccountingSupplierParty>
+		<cac:Party>
+		<cac:PartyIdentification>
+			<cbc:ID schemeID="6">-subsidiaryVAT-</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<cbc:Name>-subsidiaryLegalName-</cbc:Name>
+		</cac:PartyName>
+		<cac:PartyLegalEntity>
+			<cbc:RegistrationName>-subsidiaryLegalName-</cbc:RegistrationName>
+			<cac:RegistrationAddress>
+				<cbc:ID>-subsidiaryUbigeo-</cbc:ID>
+				<cbc:AddressTypeCode>0000</cbc:AddressTypeCode>
+				<cbc:CityName>-subsidiaryCity-</cbc:CityName>
+				<cbc:CountrySubentity>-subsidiaryState-</cbc:CountrySubentity>
+				<cbc:District>-subsidiaryAddress3-</cbc:District>
+				<cac:AddressLine>
+					<cbc:Line>-subsidiaryAddress1-</cbc:Line>
+				</cac:AddressLine>
+				<cac:Country>
+					<cbc:IdentificationCode>PE</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:RegistrationAddress>
+		</cac:PartyLegalEntity>
+		</cac:Party>
+  	</cac:AccountingSupplierParty>
+	<cac:AccountingCustomerParty>
+    	<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="-entityDocType-">-entityVAT-</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PhysicalLocation>
+				<cbc:Description>-entityAddress1-</cbc:Description>
+			</cac:PhysicalLocation>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>-entityLegalName-</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+  	</cac:AccountingCustomerParty>
+	<#if transaction.custbody_ns_concept_detracc != '' && transaction.custbody_ns_concept_detracc != '000 Sin Detraccion' && transaction.custbody_ns_concept_detracc != '000 No retiene'>
+	<cbc:Note languageLocaleID="2006">Operación sujeta a detracción</cbc:Note>
+	<cac:PaymentMeans>
+		<cbc:ID>Detraccion</cbc:ID>
+		<cbc:PaymentMeansCode>${transaction.custbody_ns_med_pag_det.custrecord_ns_payment_method_cod}</cbc:PaymentMeansCode>
+		<cac:PayeeFinancialAccount>
+			<cbc:ID>${transaction.subsidiary.custrecord_ns_pe_cuenta_det}</cbc:ID>
+		</cac:PayeeFinancialAccount>
+	</cac:PaymentMeans>
+	<cac:PaymentTerms>
+		<cbc:ID>Detraccion</cbc:ID>
+		<cbc:PaymentMeansID>${transaction.custbody_ns_concept_detracc.custrecord_ns_code_detra}</cbc:PaymentMeansID>
+		<#assign porcentajeDetraccion = transaction.custbody_ns_perce_detrac?remove_ending("%")>
+		<cbc:PaymentPercent>${porcentajeDetraccion}</cbc:PaymentPercent>
+		<cbc:Amount currencyID="-currencySymbol-">-montoDetraccion-</cbc:Amount>
+	</cac:PaymentTerms>
+	</#if>
+	<cac:PaymentTerms>
+		<cbc:ID>FormaPago</cbc:ID>
+		<cbc:PaymentMeansID>-paymentTerm-</cbc:PaymentMeansID></cac:PaymentTerms>
+	<cac:TaxTotal>
+		<cbc:TaxAmount currencyID="-currencySymbol-">-totalTaxAmount-</cbc:TaxAmount><taxSubtotal/>
+	</cac:TaxTotal>
+	<cac:LegalMonetaryTotal>
+		<cbc:LineExtensionAmount currencyID="-currencySymbol-">-totalValorVenta-</cbc:LineExtensionAmount>
+		<cbc:TaxInclusiveAmount currencyID="-currencySymbol-">-totalVenta-</cbc:TaxInclusiveAmount>
+		<cbc:PayableAmount currencyID="-currencySymbol-">-payableAmount-</cbc:PayableAmount>
+	</cac:LegalMonetaryTotal>
+	<#list transaction.item as item>
+	<#if item.itemtype != 'Discount' && item.itemtype != 'OthCharge' && item.itemtype != 'Subtotal' && item.itemtype != 'Payment'>
+	<cac:InvoiceLine>
+		<cbc:ID>${lineId}</cbc:ID>
+		<cbc:InvoicedQuantity unitCode="${item.custcol_ns_pe_um}">-itemQuantity-</cbc:InvoicedQuantity>
+		<cbc:LineExtensionAmount currencyID="-currencySymbol-">-itemValorVenta-</cbc:LineExtensionAmount><PricingReference/>
+		<cac:TaxTotal>
+			<cbc:TaxAmount currencyID="-currencySymbol-">-itemTaxAmount-</cbc:TaxAmount>
+			<cac:TaxSubtotal>
+				<cbc:TaxableAmount currencyID="-currencySymbol-">-itemValorVenta-</cbc:TaxableAmount>
+				<cbc:TaxAmount currencyID="-currencySymbol-">-itemTaxAmount-</cbc:TaxAmount>
+				<cac:TaxCategory>
+					<cbc:Percent>-itemTaxRate-</cbc:Percent>
+					<cbc:TaxExemptionReasonCode>-itemAfectCodeIGV-</cbc:TaxExemptionReasonCode>
+					<cac:TaxScheme>
+						<cbc:ID>-itemTaxID-</cbc:ID>
+						<cbc:Name>-itemTaxName-</cbc:Name>
+						<cbc:TaxTypeCode>-itemTaxTypeCode-</cbc:TaxTypeCode>
+					</cac:TaxScheme>
+				</cac:TaxCategory>
+			</cac:TaxSubtotal>
+		</cac:TaxTotal>
+		<cac:Item>
+			<cbc:Description>-itemDescription-</cbc:Description>
+			<cac:SellersItemIdentification>
+				<cbc:ID>-itemName-</cbc:ID>
+			</cac:SellersItemIdentification>
+		</cac:Item>
+		<cac:Price>
+			<cbc:PriceAmount currencyID="-currencySymbol-">-itemPriceAmount-</cbc:PriceAmount>
+		</cac:Price>
+	</cac:InvoiceLine>
+	<#assign lineId = lineId + 1>
+	</#if>
+	</#list>
+</Invoice>
+</informacionOrganismo>
+</Comprobante>
+</Comprobantes>
+
+<#function subString cad max>
+	<#assign newcad = '' >
+	<#if max \gt cad?length>
+		<#assign newcad = cad >
+	<#else>
+		<#assign newcad = cad?substring(0, max) >
+	</#if>
+	<#return newcad>
+</#function>

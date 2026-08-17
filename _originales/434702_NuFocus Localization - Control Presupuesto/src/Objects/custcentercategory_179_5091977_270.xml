@@ -1,0 +1,19 @@
+<centercategory scriptid="custcentercategory_179_5091977_270">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab17]</centertab>
+  <label>Auditorias</label>
+  <links>
+    <link>
+      <linklabel>Análisis PPTO Comprometido</linklabel>
+      <linkobject>[scriptid=customsearch_nf_ppto_comprometido_2]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Análisis PPTO Ejecutado</linklabel>
+      <linkobject>[scriptid=customsearch_nf_ppto_ejecutado_2]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

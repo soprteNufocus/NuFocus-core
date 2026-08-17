@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Comprobantes>
+<Comprobante>
+<informacionOrganismo>
+<CreditNote xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:CreditNote-2">
+	<cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+	<cbc:CustomizationID>2.0</cbc:CustomizationID>
+	<cbc:ID>F001-00000041</cbc:ID>
+	<cbc:IssueDate>2024-07-11</cbc:IssueDate>
+	<cbc:InvoiceTypeCode listID="0101">07</cbc:InvoiceTypeCode>
+	<cbc:Note languageLocaleID="1000">CON 00/100 DÓLARES AMERICANOS</cbc:Note>
+	<cbc:DocumentCurrencyCode>USD</cbc:DocumentCurrencyCode>
+	<cac:DiscrepancyResponse>
+		<cbc:ReferenceID>F001-00003497</cbc:ReferenceID>
+		<cbc:ResponseCode>13</cbc:ResponseCode>
+		<cbc:Description>Ajustes – montos y/o fechas de pago</cbc:Description>
+	</cac:DiscrepancyResponse>
+	<cac:BillingReference>
+		<cac:InvoiceDocumentReference>
+			<cbc:ID>F001-00003497</cbc:ID>
+			<cbc:DocumentTypeCode>01</cbc:DocumentTypeCode>
+		</cac:InvoiceDocumentReference>
+	</cac:BillingReference>
+	<cac:AccountingSupplierParty>
+		<cac:Party>
+		<cac:PartyIdentification>
+			<cbc:ID schemeID="6">20605164588</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<cbc:Name>NuFocus S.A.C.</cbc:Name>
+		</cac:PartyName>
+		<cac:PartyLegalEntity>
+			<cbc:RegistrationName>NuFocus S.A.C.</cbc:RegistrationName>
+			<cac:RegistrationAddress>
+				<cbc:ID>150140</cbc:ID>
+				<cbc:AddressTypeCode>0000</cbc:AddressTypeCode>
+				<cbc:CityName>Lima</cbc:CityName>
+				<cbc:CountrySubentity>Lima</cbc:CountrySubentity>
+				<cbc:District>San Borja</cbc:District>
+				<cac:AddressLine>
+					<cbc:Line>Av. Primavera 517 Oficina 502</cbc:Line>
+				</cac:AddressLine>
+				<cac:Country>
+					<cbc:IdentificationCode>PE</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:RegistrationAddress>
+		</cac:PartyLegalEntity>
+		</cac:Party>
+  	</cac:AccountingSupplierParty>
+	<cac:AccountingCustomerParty>
+    	<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6">20556202967</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PhysicalLocation>
+				<cbc:Description>MZA.F LOTE.2 URB.SEMIRUSTICA LA ENSENADA</cbc:Description>
+			</cac:PhysicalLocation>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>ALTECH PERU S.A.C</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+  	</cac:AccountingCustomerParty>
+	<cac:PaymentTerms>
+		<cbc:ID>FormaPago</cbc:ID>
+		<cbc:PaymentMeansID>Credito</cbc:PaymentMeansID>
+		<cbc:Amount currencyID="USD">1869.06</cbc:Amount>
+	</cac:PaymentTerms>
+	<cac:PaymentTerms>
+		<cbc:ID>FormaPago</cbc:ID>
+		<cbc:PaymentMeansID>Cuota001</cbc:PaymentMeansID>
+		<cbc:Amount currencyID="USD">1000</cbc:Amount>
+		<cbc:PaymentDueDate>2024-07-31</cbc:PaymentDueDate>
+	</cac:PaymentTerms>
+	<cac:PaymentTerms>
+		<cbc:ID>FormaPago</cbc:ID>
+		<cbc:PaymentMeansID>Cuota002</cbc:PaymentMeansID>
+		<cbc:Amount currencyID="USD">869.06</cbc:Amount>
+		<cbc:PaymentDueDate>2024-08-15</cbc:PaymentDueDate>
+	</cac:PaymentTerms>
+	<cac:TaxTotal>
+		<cbc:TaxAmount currencyID="USD">0.00</cbc:TaxAmount>
+		<cac:TaxSubtotal>
+			<cbc:TaxableAmount currencyID="USD">0.00</cbc:TaxableAmount>
+			<cbc:TaxAmount currencyID="USD">0.00</cbc:TaxAmount>
+			<cac:TaxCategory>
+				<cac:TaxScheme>
+					<cbc:ID>1000</cbc:ID>
+					<cbc:Name>IGV</cbc:Name>
+					<cbc:TaxTypeCode>VAT</cbc:TaxTypeCode>
+				</cac:TaxScheme>
+			</cac:TaxCategory>
+		</cac:TaxSubtotal>
+		<cac:TaxSubtotal>
+			<cbc:TaxableAmount currencyID="USD">0.00</cbc:TaxableAmount>
+			<cbc:TaxAmount currencyID="USD">0.00</cbc:TaxAmount>
+			<cac:TaxCategory>
+				<cac:TaxScheme>
+					<cbc:ID>9996</cbc:ID>
+					<cbc:Name>GRA</cbc:Name>
+					<cbc:TaxTypeCode>FRE</cbc:TaxTypeCode>
+				</cac:TaxScheme>
+			</cac:TaxCategory>
+		</cac:TaxSubtotal>
+		<cac:TaxSubtotal>
+			<cbc:TaxableAmount currencyID="USD">0.00</cbc:TaxableAmount>
+			<cbc:TaxAmount currencyID="USD">0.00</cbc:TaxAmount>
+			<cac:TaxCategory>
+				<cac:TaxScheme>
+					<cbc:ID>9997</cbc:ID>
+					<cbc:Name>EXO</cbc:Name>
+					<cbc:TaxTypeCode>VAT</cbc:TaxTypeCode>
+				</cac:TaxScheme>
+			</cac:TaxCategory>
+		</cac:TaxSubtotal>
+		<cac:TaxSubtotal>
+			<cbc:TaxableAmount currencyID="USD">0.00</cbc:TaxableAmount>
+			<cbc:TaxAmount currencyID="USD">0.00</cbc:TaxAmount>
+			<cac:TaxCategory>
+				<cac:TaxScheme>
+					<cbc:ID>9998</cbc:ID>
+					<cbc:Name>INA</cbc:Name>
+					<cbc:TaxTypeCode>FRE</cbc:TaxTypeCode>
+				</cac:TaxScheme>
+			</cac:TaxCategory>
+		</cac:TaxSubtotal>
+		<cac:TaxSubtotal>
+			<cbc:TaxableAmount currencyID="USD">0.00</cbc:TaxableAmount>
+			<cbc:TaxAmount currencyID="USD">0.00</cbc:TaxAmount>
+			<cac:TaxCategory>
+				<cac:TaxScheme>
+					<cbc:ID>9995</cbc:ID>
+					<cbc:Name>EXP</cbc:Name>
+					<cbc:TaxTypeCode>FRE</cbc:TaxTypeCode>
+				</cac:TaxScheme>
+			</cac:TaxCategory>
+		</cac:TaxSubtotal>
+	</cac:TaxTotal>
+	<cac:LegalMonetaryTotal>
+		<cbc:LineExtensionAmount currencyID="USD">0.00</cbc:LineExtensionAmount>
+		<cbc:TaxInclusiveAmount currencyID="USD">0.00</cbc:TaxInclusiveAmount>
+		<cbc:PayableAmount currencyID="USD">0.00</cbc:PayableAmount>
+	</cac:LegalMonetaryTotal>
+	<cac:CreditNoteLine>
+		<cbc:ID>1</cbc:ID>
+		<cbc:CreditedQuantity unitCode="ZZ">1</cbc:CreditedQuantity>
+		<cbc:LineExtensionAmount currencyID="USD">0.00</cbc:LineExtensionAmount>
+<cac:PricingReference>
+	<cac:AlternativeConditionPrice>
+		<cbc:PriceAmount currencyID="USD">0.00</cbc:PriceAmount>
+		<cbc:PriceTypeCode>01</cbc:PriceTypeCode>
+	</cac:AlternativeConditionPrice>
+</cac:PricingReference>
+		<cac:TaxTotal>
+			<cbc:TaxAmount currencyID="USD">0.00</cbc:TaxAmount>
+			<cac:TaxSubtotal>
+				<cbc:TaxableAmount currencyID="USD">0.00</cbc:TaxableAmount>
+				<cbc:TaxAmount currencyID="USD">0.00</cbc:TaxAmount>
+				<cac:TaxCategory>
+					<cbc:Percent>18.00</cbc:Percent>
+					<cbc:TaxExemptionReasonCode>10</cbc:TaxExemptionReasonCode>
+					<cac:TaxScheme>
+						<cbc:ID>1000</cbc:ID>
+						<cbc:Name>IGV</cbc:Name>
+						<cbc:TaxTypeCode>VAT</cbc:TaxTypeCode>
+					</cac:TaxScheme>
+				</cac:TaxCategory>
+			</cac:TaxSubtotal>
+		</cac:TaxTotal>
+		<cac:Item>
+			<cbc:Description>Servicio de implementación de proyecto minero</cbc:Description>
+			<cac:SellersItemIdentification>
+				<cbc:ID>Servicio de venta</cbc:ID>
+			</cac:SellersItemIdentification>
+		</cac:Item>
+		<cac:Price>
+			<cbc:PriceAmount currencyID="USD">0.00</cbc:PriceAmount>
+		</cac:Price>
+	</cac:CreditNoteLine>
+</CreditNote>
+</informacionOrganismo>
+<informacionComfiar>
+	<ruc>20605164588</ruc>
+	<codDoc>07</codDoc>
+	<prefixPtoVenta>001</prefixPtoVenta>
+	<nroCbte>00000041</nroCbte>
+	<Receptores>
+	    <Receptor>
+		<Login>correo</Login>
+		<TipoUsuario>2</TipoUsuario>
+		<Nombre>-entityLegalName-</Nombre>
+		<Mail>correo@ejemplo.com</Mail>
+		<Contacto></Contacto>
+		<Idioma>4</Idioma> 
+		<Adjunto>ADJUNTO</Adjunto>
+	    </Receptor>
+	</Receptores>
+</informacionComfiar>
+</Comprobante>
+</Comprobantes>

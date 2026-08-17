@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_166_5091977_627">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Enviar Letras al Cliente</label>
+  <links>
+    <link>
+      <linklabel>Enviar Letras al Cliente</linklabel>
+      <linkobject>[scriptid=customscript_ptly_enviar_letra_cli_sl.customdeploy1]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

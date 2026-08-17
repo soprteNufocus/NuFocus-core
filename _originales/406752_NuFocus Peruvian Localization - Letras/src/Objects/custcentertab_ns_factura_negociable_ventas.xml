@@ -1,0 +1,10 @@
+<centertab scriptid="custcentertab_ns_factura_negociable_ventas">
+  <allcustomers>F</allcustomers>
+  <allemployees>F</allemployees>
+  <allpartners>F</allpartners>
+  <allroles>T</allroles>
+  <allvendors>F</allvendors>
+  <audslctrole></audslctrole>
+  <center>ALL</center>
+  <label>Factura Negociable</label>
+</centertab>

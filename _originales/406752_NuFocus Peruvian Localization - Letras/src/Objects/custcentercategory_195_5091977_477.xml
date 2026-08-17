@@ -1,0 +1,19 @@
+<centercategory scriptid="custcentercategory_195_5091977_477">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_factura_negociable_ventas]</centertab>
+  <label>Configuración inicial</label>
+  <links>
+    <link>
+      <linklabel></linklabel>
+      <linkobject>[scriptid=customrecordnufocus_letras_hab]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Estados Transacción</linklabel>
+      <linkobject>[scriptid=customrecord_ns_fc_neg_est_trans]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

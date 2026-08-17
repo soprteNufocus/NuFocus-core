@@ -1,0 +1,37 @@
+<centercategory scriptid="custcentercategorycustcentercategory_ns_libros_legales_elec">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_audit_pe]</centertab>
+  <label>Libros Electronicos</label>
+  <links>
+    <link>
+      <linklabel>Auditoria Libro Diario/Mayor</linklabel>
+      <linkobject>[scriptid=customsearch_ns_pe_libro_diario_mayor_2]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Auditoria Registro de Ventas V1</linklabel>
+      <linkobject>[scriptid=customsearch_ns_pe_aud_registro_ventas]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Auditoria Registro de Ventas V2</linklabel>
+      <linkobject>[scriptid=customsearch_ns_pe_aud_registro_ventas_2]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Auditoria de Registro de Compras Nacionales</linklabel>
+      <linkobject>[scriptid=customsearch_ns_pe_aud_reg_compra_nacion]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Auditoria de Registro de Compras No domiciliados</linklabel>
+      <linkobject>[scriptid=customsearch_ns_pe_aud_reg_compra_nodom]</linkobject>
+      <linktasktype>SRCH_RSLT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

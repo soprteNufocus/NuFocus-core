@@ -1,0 +1,85 @@
+<scheduledscript scriptid="customscript_ns_schedule_status_bz">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NS Schedule Status Bizlink</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <scriptfile>[/SuiteScripts/NS_Schedule_RespFiles_BZ.js]</scriptfile>
+  <scriptcustomfields>
+    <scriptcustomfield scriptid="custscript_id_busqueda">
+      <accesslevel>2</accesslevel>
+      <aidescription></aidescription>
+      <applyformatting>F</applyformatting>
+      <checkspelling>F</checkspelling>
+      <defaultchecked>F</defaultchecked>
+      <defaultselection></defaultselection>
+      <defaultvalue></defaultvalue>
+      <description></description>
+      <displayheight></displayheight>
+      <displaytype>NORMAL</displaytype>
+      <displaywidth>40</displaywidth>
+      <dynamicdefault></dynamicdefault>
+      <fieldtype>TEXT</fieldtype>
+      <help></help>
+      <isformula>F</isformula>
+      <ismandatory>F</ismandatory>
+      <label>ID Busqueda</label>
+      <linktext></linktext>
+      <maxlength></maxlength>
+      <maxvalue></maxvalue>
+      <minvalue></minvalue>
+      <onparentdelete></onparentdelete>
+      <searchlevel>2</searchlevel>
+      <selectrecordtype></selectrecordtype>
+      <setting></setting>
+      <storevalue>T</storevalue>
+    </scriptcustomfield>
+  </scriptcustomfields>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_ns_schedule_status_ft_manua">
+      <custscript_id_busqueda>customsearch_ns_doc_pendientes</custscript_id_busqueda>
+      <isdeployed>T</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <status>NOTSCHEDULED</status>
+      <title>NS Schedule Status Bizlink Manual FT/GR/NC/ND</title>
+      <recurrence>
+        <single>
+          <repeat></repeat>
+          <startdate>2023-03-24</startdate>
+          <starttime>23:00:00Z</starttime>
+        </single>
+      </recurrence>
+    </scriptdeployment>
+    <scriptdeployment scriptid="customdeploy_ns_schedule_status_bv">
+      <custscript_id_busqueda>customsearch_ns_doc_pendientes_2</custscript_id_busqueda>
+      <isdeployed>T</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <status>SCHEDULED</status>
+      <title>NS Schedule Status Bizlink BV</title>
+      <recurrence>
+        <daily>
+          <everyxdays>1</everyxdays>
+          <repeat>PT12H</repeat>
+          <startdate>2023-03-24</startdate>
+          <starttime>05:30:00Z</starttime>
+        </daily>
+      </recurrence>
+    </scriptdeployment>
+    <scriptdeployment scriptid="customdeployt_ns_schedule_status_ft">
+      <custscript_id_busqueda>customsearch_ns_doc_pendientes</custscript_id_busqueda>
+      <isdeployed>F</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <status>SCHEDULED</status>
+      <title>NS Schedule Status Bizlink FT/GR/NC/ND</title>
+      <recurrence>
+        <daily>
+          <everyxdays>1</everyxdays>
+          <repeat>PT15M</repeat>
+          <startdate>2023-03-20</startdate>
+          <starttime>16:30:00Z</starttime>
+        </daily>
+      </recurrence>
+    </scriptdeployment>
+  </scriptdeployments>
+</scheduledscript>

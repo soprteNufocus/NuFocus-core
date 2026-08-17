@@ -1,0 +1,10 @@
+<advancedpdftemplate scriptid="custtmpl_101_5091977_780" standard="STDTMPLSALE_NS_DEUDOR_LETRA">
+  <description></description>
+  <displaysourcecode>T</displaysourcecode>
+  <isinactive>F</isinactive>
+  <preferred>T</preferred>
+  <printtype>TRANSACTION</printtype>
+  <recordtype>[scriptid=customsale_ns_deudor_letra]</recordtype>
+  <title>PTLY - Letras Deudores PDF/HTML Template</title>
+  <trantype>CUTRSALE</trantype>
+</advancedpdftemplate>

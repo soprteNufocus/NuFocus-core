@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_167_5091977_475">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Aceptar / Rechazar Letras al Cliente</label>
+  <links>
+    <link>
+      <linklabel>Aceptar / Rechazar Letras al Cliente</linklabel>
+      <linkobject>[scriptid=customscript_ptly_acep_rech_letra_cli_sl.customdeploy1]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

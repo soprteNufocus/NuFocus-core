@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_198_5091977_678">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_factura_negociable_ventas]</centertab>
+  <label>Lista</label>
+  <links>
+    <link>
+      <linklabel>Factura Negociable/Devuelta</linklabel>
+      <linkobject>[scriptid=customtransaction_ns_factura_negociable]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

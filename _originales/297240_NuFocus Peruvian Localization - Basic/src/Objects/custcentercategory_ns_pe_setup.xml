@@ -1,0 +1,67 @@
+<centercategory scriptid="custcentercategory_ns_pe_setup">
+  <center>BASIC</center>
+  <centertab>BASICCENTERSETUP</centertab>
+  <label>NuFocus - PE Setup</label>
+  <links>
+    <link>
+      <linklabel>Activar Funcionalidades</linklabel>
+      <linkobject>[scriptid=customscript_ns_suitelet_enable_feature.customdeploy_ns_suitelet_enable_feature]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Series de Impresion</linklabel>
+      <linkobject>[scriptid=customrecord_ns_serie_cxc]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Configuracion Migo</linklabel>
+      <linkobject>[scriptid=customrecord_nf_migo_token_inf]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Update TC Estandar</linklabel>
+      <linkobject>[scriptid=customscript_ns_sched_import_ex_rate]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Update TC Localizacion</linklabel>
+      <linkobject>[scriptid=customscript_ns_schedule_tipo_cambio]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Tipo Cambio x Transacción</linklabel>
+      <linkobject>[scriptid=customrecord_ns_config_tc]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Tipo de Cambio - Linea</linklabel>
+      <linkobject>[scriptid=customrecord_ns_config_tc_sub]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Config Modulo DET/RET</linklabel>
+      <linkobject>[scriptid=customrecord_ns_config_wht]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Config Campos Localizacion Masiva</linklabel>
+      <linkobject>[scriptid=customrecord_nf_auto_set_setup]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Config EFE x Transaccion</linklabel>
+      <linkobject>[scriptid=customrecord_ns_config_transacc]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

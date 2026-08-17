@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<DespatchAdvice xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:DespatchAdvice-2">
+	<cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+	<cbc:CustomizationID>2.0</cbc:CustomizationID>
+	<cbc:ID>T009-00000002</cbc:ID>
+	<cbc:IssueDate>2024-02-01</cbc:IssueDate>
+	<cbc:IssueTime>20:49:23</cbc:IssueTime>
+	<cbc:DespatchAdviceTypeCode>09</cbc:DespatchAdviceTypeCode>
+	<cac:DespatchSupplierParty>
+		<cbc:CustomerAssignedAccountID schemeID="6">20605164588</cbc:CustomerAssignedAccountID>
+		<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6" schemeName="Documento de Identidad">20605164588</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>NuFocus S.A.C.</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+	</cac:DespatchSupplierParty>
+	<cac:DeliveryCustomerParty>
+		<cbc:CustomerAssignedAccountID schemeID="6">20556202967</cbc:CustomerAssignedAccountID>
+		<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6" schemeName="Documento de Identidad">20556202967</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>ALTECH PERU S.A.C</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+	</cac:DeliveryCustomerParty>
+	<cac:Shipment>
+		<cbc:ID>1</cbc:ID>
+		<cbc:HandlingCode>01</cbc:HandlingCode>
+		<cbc:HandlingInstructions>GUIA VENTA</cbc:HandlingInstructions>
+		<cbc:GrossWeightMeasure unitCode="NIU">1</cbc:GrossWeightMeasure>
+		<cac:ShipmentStage>
+			<cbc:TransportModeCode>02</cbc:TransportModeCode>
+			<cac:TransitPeriod>
+				<cbc:StartDate>2024-01-24</cbc:StartDate>
+			</cac:TransitPeriod>
+			<cac:CarrierParty>
+				<cac:PartyIdentification>
+					<cbc:ID schemeID="6">20555893052</cbc:ID>
+				</cac:PartyIdentification>
+				<cac:PartyName>
+					<cbc:Name>MOVIL GROUP S.A.C.</cbc:Name>
+				</cac:PartyName>
+				<cac:PartyLegalEntity>
+					<cbc:RegistrationName>MOVIL GROUP S.A.C.</cbc:RegistrationName>
+					<!--<cbc:CompanyID>1566505CNG</cbc:CompanyID>-->
+				</cac:PartyLegalEntity>
+			</cac:CarrierParty>
+		</cac:ShipmentStage>
+		<cac:Delivery>
+			<cac:DeliveryAddress>
+				<cbc:ID schemeName="Ubigeos" schemeAgencyName="PE:INEI">200701</cbc:ID>
+				<cbc:StreetName>MZA.F LOTE.2 URB.SEMIRUSTICA LA ENSENADA</cbc:StreetName>
+				<cac:AddressLine>
+					<cbc:Line>MZA.F LOTE.2 URB.SEMIRUSTICA LA ENSENADA</cbc:Line>
+				</cac:AddressLine>
+			</cac:DeliveryAddress>
+			<cac:Despatch>
+				<cac:DespatchAddress>
+					<cbc:ID schemeName="Ubigeos" schemeAgencyName="PE:INEI">150115</cbc:ID>
+					<cbc:AddressTypeCode listAgencyName="PE:SUNAT"/>
+					<cac:AddressLine>
+						<cbc:Line>Lima DIRECCION PUNTO PARTIDA ATE VITARTE Lima Lima  Peru</cbc:Line>
+					</cac:AddressLine>
+				</cac:DespatchAddress>
+			</cac:Despatch>
+		</cac:Delivery>
+		<cac:OriginAddress>
+			<cbc:ID>150115</cbc:ID>
+			<cbc:StreetName>Lima DIRECCION PUNTO PARTIDA ATE VITARTE Lima Lima  Peru</cbc:StreetName>
+		</cac:OriginAddress>
+		<cac:FirstArrivalPortLocation/>
+	</cac:Shipment>
+	<cac:DespatchLine>
+		<cbc:ID>1</cbc:ID>
+		<cbc:DeliveredQuantity unitCode="NIU">18</cbc:DeliveredQuantity>
+		<cac:OrderLineReference>
+			<cbc:LineID>1</cbc:LineID>
+		</cac:OrderLineReference>
+		<cac:Item>
+			<cbc:Description>Prueba desc</cbc:Description>
+			<cbc:Name>FILTAIR01</cbc:Name>
+		</cac:Item>
+	</cac:DespatchLine>
+</DespatchAdvice>

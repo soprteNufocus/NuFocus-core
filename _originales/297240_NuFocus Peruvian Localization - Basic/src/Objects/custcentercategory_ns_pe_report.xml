@@ -1,0 +1,37 @@
+<centercategory scriptid="custcentercategory_ns_pe_report">
+  <center>BASIC</center>
+  <centertab>BASICCENTERREPORTS</centertab>
+  <label>NuFocus - PE Report</label>
+  <links>
+    <link>
+      <linklabel>Libros Legales PE</linklabel>
+      <linkobject>[scriptid=customscript_ns_suitelet_ple_sunat.customdeploy_ns_suitelet_ple_sunat]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Detracciones x Pagar Masivo</linklabel>
+      <linkobject>[scriptid=customscript_ns_suitelet_detracciones_ge.customdeploy_ns_suitelet_detracciones_ge]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Detracciones x Pagar Individual</linklabel>
+      <linkobject>[scriptid=customscript_ns_suit_detracciones_ge_v2.customdeploy_ns_suit_detracciones_ge_v2]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>AutoDetraccion en Ventas</linklabel>
+      <linkobject>[scriptid=customscript_ns_suit_auto_detracciones.customdeploy_ns_suit_auto_detracciones]</linkobject>
+      <linktasktype>SCRIPT</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Detalle Drawback</linklabel>
+      <linkobject>[scriptid=customrecord_ns_drawback]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

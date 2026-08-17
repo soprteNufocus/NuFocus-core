@@ -1,0 +1,24 @@
+<scheduledscript scriptid="customscript_ns_schedule_status_cf">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NS Schedule Status COMFIAR</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <scriptfile>[/SuiteScripts/COMFIAR/NS_Schedule_RespFiles_CF.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_ns_schedule_status_cf_manua">
+      <isdeployed>T</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <status>NOTSCHEDULED</status>
+      <title>NS Schedule Status COMFIAR</title>
+      <recurrence>
+        <single>
+          <repeat></repeat>
+          <startdate>2024-02-08</startdate>
+          <starttime>23:00:00Z</starttime>
+        </single>
+      </recurrence>
+    </scriptdeployment>
+  </scriptdeployments>
+</scheduledscript>

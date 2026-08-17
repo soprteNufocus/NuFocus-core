@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_172_5091977_780">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_letras_x_pagar]</centertab>
+  <label>Canje de letra</label>
+  <links>
+    <link>
+      <linklabel>Canje de Letra</linklabel>
+      <linkobject>[scriptid=customrecord_ptly_letra_pp_canje]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

@@ -1,0 +1,10 @@
+<centertab scriptid="custcentertab_ns_pe_cierre_anual">
+  <allcustomers>F</allcustomers>
+  <allemployees>F</allemployees>
+  <allpartners>F</allpartners>
+  <allroles>T</allroles>
+  <allvendors>F</allvendors>
+  <audslctrole></audslctrole>
+  <center>BASIC</center>
+  <label>PE Cierre Anual</label>
+</centertab>

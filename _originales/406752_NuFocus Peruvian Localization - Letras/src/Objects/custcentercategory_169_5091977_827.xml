@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_169_5091977_827">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Log Proceso</label>
+  <links>
+    <link>
+      <linklabel>Letra - Proceso Log</linklabel>
+      <linkobject>[scriptid=customrecord_ptly_letra_proc_log]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

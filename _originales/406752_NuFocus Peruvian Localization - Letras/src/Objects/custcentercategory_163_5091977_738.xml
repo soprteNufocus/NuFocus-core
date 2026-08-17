@@ -1,0 +1,25 @@
+<centercategory scriptid="custcentercategory_163_5091977_738">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertabnufocus_ficha_letras]</centertab>
+  <label>Reportes</label>
+  <links>
+    <link>
+      <linklabel>Letras por cobrar</linklabel>
+      <linkobject>[scriptid=customreport_396_5091977_428]</linkobject>
+      <linktasktype>[NOT_YET_SUPPORTED]</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Resumen de vencimiento letras por cobrar</linklabel>
+      <linkobject>[scriptid=customreport_397_5091977_428]</linkobject>
+      <linktasktype>[NOT_YET_SUPPORTED]</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Historial de Canje de letras por Factura </linklabel>
+      <linkobject>[scriptid=customreport_403_5091977_177]</linkobject>
+      <linktasktype>[NOT_YET_SUPPORTED]</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

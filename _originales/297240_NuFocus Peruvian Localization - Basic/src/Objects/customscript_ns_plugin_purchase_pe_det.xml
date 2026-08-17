@@ -1,0 +1,13 @@
+<customglplugin scriptid="customscript_ns_plugin_purchase_pe_det">
+  <description></description>
+  <isinactive>F</isinactive>
+  <loglevel>DEBUG</loglevel>
+  <name>NS Plug-in Purchase Peru Detraction</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <runasrole></runasrole>
+  <scriptfile>[/SuiteScripts/NS_GlPlugin_PE_WHT_Detractions.js]</scriptfile>
+  <status>RELEASED</status>
+</customglplugin>

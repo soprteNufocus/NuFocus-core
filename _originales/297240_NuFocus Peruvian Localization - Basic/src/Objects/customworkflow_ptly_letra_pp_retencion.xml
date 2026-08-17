@@ -1,0 +1,54 @@
+<workflow scriptid="customworkflow_ptly_letra_pp_retencion">
+  <description></description>
+  <initcontexts></initcontexts>
+  <initeventtypes></initeventtypes>
+  <initlocalizationcontext></initlocalizationcontext>
+  <initoncreate>T</initoncreate>
+  <initonvieworupdate>T</initonvieworupdate>
+  <initsavedsearchcondition></initsavedsearchcondition>
+  <inittriggertype></inittriggertype>
+  <isinactive>F</isinactive>
+  <islogenabled>T</islogenabled>
+  <keephistory>ALWAYS</keephistory>
+  <name>PTLY - Letra PP Retencion</name>
+  <recordtypes>[scriptid=customrecord_ptly_letra_pp_ret]</recordtypes>
+  <releasestatus>RELEASED</releasestatus>
+  <runasadmin>T</runasadmin>
+  <initcondition>
+    <formula></formula>
+    <type>VISUAL_BUILDER</type>
+  </initcondition>
+  <workflowstates>
+    <workflowstate scriptid="workflowstate50">
+      <description></description>
+      <donotexitworkflow>F</donotexitworkflow>
+      <name>Init State</name>
+      <positionx>243</positionx>
+      <positiony>133</positiony>
+      <workflowactions triggertype="BEFORESUBMIT">
+        <returnusererroraction scriptid="workflowaction159">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes>USEREVENT|USERINTERFACE</contexttypes>
+          <errortext>No se puede editar/eliminar registro</errortext>
+          <eventtypes>EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <initcondition>
+            <formula><![CDATA[isEmpty("ID Transaccion") = 'F' OR isEmpty("Transaccion Origen") = 'F']]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>ID Transaccion</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_ret.custrecord_ptly_letra_pp_ret_id_trans]</value>
+              </parameter>
+              <parameter>
+                <name>Transaccion Origen</name>
+                <value>[scriptid=customrecord_ptly_letra_pp_ret.custrecord_ptly_letra_pp_ret_id_trans_or]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </returnusererroraction>
+      </workflowactions>
+    </workflowstate>
+  </workflowstates>
+</workflow>

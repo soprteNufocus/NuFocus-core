@@ -1,0 +1,94 @@
+<#setting locale = "en_US">
+<#assign lineId = 1>
+<?xml version="1.0" encoding="iso-8859-1"?>
+<DespatchAdvice xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:DespatchAdvice-2">
+	<cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+	<cbc:CustomizationID>2.0</cbc:CustomizationID>
+	<cbc:ID>-documentId-</cbc:ID>
+	<cbc:IssueDate>-documentIssueDate-</cbc:IssueDate>
+	<cbc:IssueTime>-documentIssueTime-</cbc:IssueTime>
+	<cbc:DespatchAdviceTypeCode>-documentTypeCode-</cbc:DespatchAdviceTypeCode>
+	<cac:DespatchSupplierParty>
+		<cbc:CustomerAssignedAccountID schemeID="6">-subsidiaryVAT-</cbc:CustomerAssignedAccountID>
+		<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6" schemeName="Documento de Identidad">-subsidiaryVAT-</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>-subsidiaryLegalName-</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+	</cac:DespatchSupplierParty>
+	<cac:DeliveryCustomerParty>
+		<cbc:CustomerAssignedAccountID schemeID="-entityDocType-">-entityVAT-</cbc:CustomerAssignedAccountID>
+		<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="-entityDocType-" schemeName="Documento de Identidad">-entityVAT-</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>-entityLegalName-</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+	</cac:DeliveryCustomerParty>
+	<cac:Shipment>
+		<cbc:ID>1</cbc:ID>
+		<cbc:HandlingCode>${transaction.custbody_ns_reason_for_transfer.custrecord_ns_transfer_code}</cbc:HandlingCode>
+		<cbc:HandlingInstructions>GUIA VENTA</cbc:HandlingInstructions>
+		<cbc:GrossWeightMeasure unitCode="NIU">${transaction.custbody_ns_peso_total}</cbc:GrossWeightMeasure>
+		<cac:ShipmentStage>
+			<cbc:TransportModeCode>${transaction.custbody_ns_pe_del_inf.custrecord_ns_pe_mod_transporte?substring(0, 2)}</cbc:TransportModeCode>
+			<cac:TransitPeriod>
+				<cbc:StartDate>-trasladoDate-</cbc:StartDate>
+			</cac:TransitPeriod>
+			<cac:CarrierParty>
+				<cac:PartyIdentification>
+					<cbc:ID schemeID="6">${transaction.custbody_ns_pe_ruc_vendor}</cbc:ID>
+				</cac:PartyIdentification>
+				<cac:PartyName>
+					<cbc:Name>${transaction.custbody_ns_pe_company_name}</cbc:Name>
+				</cac:PartyName>
+				<cac:PartyLegalEntity>
+					<cbc:RegistrationName>${transaction.custbody_ns_pe_company_name}</cbc:RegistrationName>
+					<!--<cbc:CompanyID>1566505CNG</cbc:CompanyID>-->
+				</cac:PartyLegalEntity>
+			</cac:CarrierParty>
+		</cac:ShipmentStage>
+		<cac:Delivery>
+			<cac:DeliveryAddress>
+				<cbc:ID schemeName="Ubigeos" schemeAgencyName="PE:INEI">-destinationUbigeo-</cbc:ID>
+				<cbc:StreetName>-destinationAddress-</cbc:StreetName>
+				<cac:AddressLine>
+					<cbc:Line>-destinationAddress-</cbc:Line>
+				</cac:AddressLine>
+			</cac:DeliveryAddress>
+			<cac:Despatch>
+				<cac:DespatchAddress>
+					<cbc:ID schemeName="Ubigeos" schemeAgencyName="PE:INEI">-origenUbigeo-</cbc:ID>
+					<cbc:AddressTypeCode listAgencyName="PE:SUNAT"/>
+					<cac:AddressLine>
+						<cbc:Line>${transaction.custbody_ns_pe_dic_origen}</cbc:Line>
+					</cac:AddressLine>
+				</cac:DespatchAddress>
+			</cac:Despatch>
+		</cac:Delivery>
+		<cac:OriginAddress>
+			<cbc:ID>-origenUbigeo-</cbc:ID>
+			<cbc:StreetName>${transaction.custbody_ns_pe_dic_origen}</cbc:StreetName>
+		</cac:OriginAddress>
+		<cac:FirstArrivalPortLocation/>
+	</cac:Shipment>
+	<#list transaction.item as item>
+	<cac:DespatchLine>
+		<cbc:ID>${lineId}</cbc:ID>
+		<cbc:DeliveredQuantity unitCode="${item.custcol_ns_pe_um}">${item.quantity}</cbc:DeliveredQuantity>
+		<cac:OrderLineReference>
+			<cbc:LineID>${item.item}</cbc:LineID>
+		</cac:OrderLineReference>
+		<cac:Item>
+			<cbc:Description>${item.description}</cbc:Description>
+			<cbc:Name>${item.item}</cbc:Name>
+		</cac:Item>
+	</cac:DespatchLine>
+	<#assign lineId = lineId + 1>
+	</#list>
+</DespatchAdvice>

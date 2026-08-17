@@ -1,0 +1,158 @@
+<translationcollection scriptid="custcollectiontranslations_dataset_115_fb69008dbe354dc1b251">
+  <defaultlanguage>es-ES</defaultlanguage>
+  <name translate="T">[scriptid=custcollectiontranslations_dataset_115_fb69008dbe354dc1b251.dataset_name_294_1]</name>
+  <strings>
+    <string scriptid="dataset_name_294_1">
+      <defaulttranslation>BIO PE - Dataset ventas (Comercial)</defaulttranslation>
+      <description>Name in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_5">
+      <defaulttranslation>Tipo de Impuesto</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_4">
+      <defaulttranslation>D2</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_3">
+      <defaulttranslation>Tipo de Cambio</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_2">
+      <defaulttranslation>D1</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_1">
+      <defaulttranslation>Moneda</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_formula_317_3">
+      <defaulttranslation>Volumen Total</defaulttranslation>
+      <description>Formula field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_317_5">
+      <defaulttranslation>vendedor</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_317_4">
+      <defaulttranslation>división</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_317_2">
+      <defaulttranslation>zona rtc</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_377_1">
+      <defaulttranslation>RUC/DNI</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_13">
+      <defaulttranslation>Código</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_14">
+      <defaulttranslation>cliente</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_317_1">
+      <defaulttranslation>region</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_11">
+      <defaulttranslation>Forma de Pago</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_12">
+      <defaulttranslation>Tipo de Operación</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_10">
+      <defaulttranslation>Id Interno</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_309_5">
+      <defaulttranslation>Volumen</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_297_7">
+      <defaulttranslation>Categoria</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_309_6">
+      <defaulttranslation>Descripcion</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_297_8">
+      <defaulttranslation>Cantidad</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_309_3">
+      <defaulttranslation>acción farmacológica</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_297_9">
+      <defaulttranslation>Imorte sin Dscto</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_309_4">
+      <defaulttranslation>Tipo de Producto</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_297_10">
+      <defaulttranslation>importe</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_9">
+      <defaulttranslation>Precio</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_309_1">
+      <defaulttranslation>LINEA</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_297_3">
+      <defaulttranslation>total</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_8">
+      <defaulttranslation>MM</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_309_2">
+      <defaulttranslation>Presentacion</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_7">
+      <defaulttranslation>Date</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_297_5">
+      <defaulttranslation>Correlativo</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_324_6">
+      <defaulttranslation>Nro Doc</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_297_6">
+      <defaulttranslation>Tipo Doc</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_297_1">
+      <defaulttranslation>Serie</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_field_297_2">
+      <defaulttranslation>SubTotal</defaulttranslation>
+      <description>Field in dataset</description>
+    </string>
+    <string scriptid="dataset_formula_391_1">
+      <defaulttranslation>TIPO DE VENTA</defaulttranslation>
+      <description>Formula field in dataset</description>
+    </string>
+    <string scriptid="dataset_formula_297_4">
+      <defaulttranslation>MontoTotal</defaulttranslation>
+      <description>Formula field in dataset</description>
+    </string>
+  </strings>
+</translationcollection>

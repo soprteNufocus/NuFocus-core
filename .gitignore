@@ -1,0 +1,48 @@
+# =====================================================================
+#  nufocus-netsuite — .gitignore (monorepo SDF)
+#  Aplica a la raíz; los patrones sin "/" coinciden a cualquier nivel,
+#  así cubren los 9 sub-proyectos y el suiteapp-core por igual.
+# =====================================================================
+
+# ----- SuiteCloud / SDF: credenciales y entorno (NUNCA subir) -----
+# project.json guarda el defaultAuthId (referencia de cuenta local al dev).
+project.json
+# Material de autenticacion basado en token / certificados.
+*.p12
+*.pem
+*.key
+# Carpeta local del SDK con credenciales (normalmente en HOME, por si acaso).
+.suitecloud-sdk/
+# NOTA: suitecloud.config.js SI se versiona (define la estructura del
+# proyecto, no es secreto). Solo se ignora una variante local opcional:
+suitecloud.config.js.local
+
+# ----- Node / dependencias / testing -----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+.jest-cache/
+
+# ----- Secretos / entornos -----
+.env
+.env.*
+*.local
+
+# ----- Artefactos de validacion y deploy -----
+*.zip
+/dist/
+/build/
+*.log
+*.tmp
+
+# Logs de la conversion bundle->SDF (si los conservas sueltos)
+status.xml
+
+# ----- Editor / Sistema operativo -----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

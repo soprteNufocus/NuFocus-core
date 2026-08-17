@@ -1,0 +1,102 @@
+<#setting locale = "en_US">
+<#assign cont = 1>
+<#assign recep_name = "">
+<#assign recep_tax_identification_type = "">
+<#assign recep_tax_identification_number = "">
+<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+   <documento>
+    
+    <#if transaction.ordertype == 'TrnfrOrd' >
+         <#if transaction.custbody_ns_end_user_1 != ''>
+         	<#assign recep_name = transaction.custbody_ns_end_user_1.companyname>
+        	<#assign recep_tax_identification_type = 6>
+        	<#assign recep_tax_identification_number = transaction.custbody_ns_end_user_1.vatregnumber>
+        <#else>
+         	<#assign recep_name = transaction.subsidiary.legalname>
+        	<#assign recep_tax_identification_type = 6>
+        	<#assign recep_tax_identification_number = transaction.subsidiary.taxidnum>
+        </#if>
+    <#else>
+            <#if customer.isperson == 'T' || customer.isperson == 'true' >
+                <#assign recep_name = customer.firstname + ' ' + customer.lastname>
+            <#elseif customer.isperson == 'F' ||customer.isperson == 'false' >
+                <#assign recep_name = customer.companyname>
+            </#if>
+            <#assign recep_tax_identification_type = customer.custentity_ns_doc_type_iden.custrecord_ns__type_doc_id>
+            <#assign recep_tax_identification_number = customer.vatregnumber>
+    </#if>
+    <tipoDocumentoRemitente>6</tipoDocumentoRemitente>
+    <numeroDocumentoRemitente>${transaction.subsidiary.taxidnum}</numeroDocumentoRemitente>
+    <serieNumeroGuia>-NUMERO_DOC-</serieNumeroGuia>
+    <tipoDocumentoGuia>-TIPO_DOC-</tipoDocumentoGuia>
+    <fechaEmisionGuia>-FECHA_EMIS-</fechaEmisionGuia>
+    <horaEmisionGuia>-HORA-</horaEmisionGuia>
+    <observaciones>${subString(transaction.memo, 250)} Peso Total: ${transaction.custbody_ns_peso_total} KGM Total Bultos: ${transaction.custbody_ns_total_paq}</observaciones>
+    <razonSocialRemitente>${transaction.subsidiary.legalname}</razonSocialRemitente>
+    <#if transaction.custbody_ns_record_ref != ''>
+        <documentoRelacionado>
+            <indicador>R</indicador>
+            <ordenDocRel>1</ordenDocRel>
+            <tipoDocumentoDocRel>${transaction. custbody_ns_doc_ref_type}</tipoDocumentoDocRel>
+            <codigoDocumentoDocRel>${transaction. custbody_ns_doc_ref_type.custrecord_ns_cod_tipo_documento}</codigoDocumentoDocRel>       
+            <numeroDocumentoDocRel>${transaction.custbody_ns_doc_serie_ref}-${transaction.custbody_ns_num_doc_ref}</numeroDocumentoDocRel>
+            <numeroDocumentoEmisorDocRel>${transaction.subsidiary.taxidnum}</numeroDocumentoEmisorDocRel>
+        <tipoDocumentoEmisorDocRel>6</tipoDocumentoEmisorDocRel>
+      </documentoRelacionado>
+    </#if>
+    <numeroDocumentoDestinatario>${recep_tax_identification_number}</numeroDocumentoDestinatario>
+    <tipoDocumentoDestinatario>${recep_tax_identification_type}</tipoDocumentoDestinatario>
+    <razonSocialDestinatario>${recep_name}</razonSocialDestinatario>
+    <motivoTraslado>${transaction.custbody_ns_reason_for_transfer.custrecord_ns_transfer_code}</motivoTraslado>
+    <descripcionMotivoTraslado>${transaction.custbody_ns_reason_for_transfer}</descripcionMotivoTraslado>
+    <indTransbordoProgramado>false</indTransbordoProgramado>
+    <pesoBrutoTotalBienes>${transaction.custbody_ns_peso_total}</pesoBrutoTotalBienes>
+    <unidadMedidaPesoBruto>KGM</unidadMedidaPesoBruto>
+    <modalidadTraslado>02</modalidadTraslado>
+    <fechaInicioTraslado>-FECHA_TRAS-</fechaInicioTraslado>
+    <numeroDocumentoConductor>${transaction.custbody_ns_driv_docnumber}</numeroDocumentoConductor>
+    <tipoDocumentoConductor>${transaction.custbody_ns_driv_doctype}</tipoDocumentoConductor>
+    <nombreConductor>${transaction.custbody_ns_pe_driv_name}</nombreConductor>
+    <apellidoConductor>${transaction.custbody_ns_drivers_lastname}</apellidoConductor>
+    <numeroLicencia>${transaction.custbody_ns_driv_licence}</numeroLicencia>
+    <numeroPlacaVehiculoPrin>${transaction.custbody_ns_pe_car_plate?replace('-', '')}</numeroPlacaVehiculoPrin>
+    <numeroBultos>${transaction.custbody_ns_total_paq}</numeroBultos>
+    <ubigeoPtoLLegada>-REC_CODIGO_UBIGEO-</ubigeoPtoLLegada>
+    <direccionPtoLLegada>-REC_DIRECCION-</direccionPtoLLegada>
+    <ubigeoPtoPartida>-SOURCE_CODIGO_UBIGEO-</ubigeoPtoPartida>
+    <direccionPtoPartida>-SOURCE_DIRECCION-</direccionPtoPartida>
+    <#list transaction.item as item>
+    <GuiaItem>
+        <indicador>D</indicador>
+        <numeroOrdenItem>${cont}</numeroOrdenItem>
+        <cantidad>${item.quantity?c}</cantidad>
+        <unidadMedida>${item.custcol_ns_pe_um}</unidadMedida>
+        <descripcion>${subString(item.description, 250)}</descripcion> 
+        <codigo>${subString(item.item, 16)}</codigo>  
+    </GuiaItem>
+    <#assign cont = cont + 1>
+    </#list>
+    <correoEmisor><#if transaction.subsidiary.email != "">${transaction.subsidiary.email}<#else>-</#if></correoEmisor>
+    <correoAdquiriente><#if transaction.ordertype == 'TrnfrOrd' ><#if transaction.subsidiary.email != "">${transaction.subsidiary.email}<#else>-</#if><#else><#if customer.custentity24 != "">${customer.custentity24}<#else>-</#if></#if></correoAdquiriente>
+    <#if transaction.ordertype == 'TrnfrOrd' >
+   <codigoPtoPartida>${transaction.custbody_ns_pe_ubi_origen.custrecord_ns_pe_cod_establ_annex}</codigoPtoPartida>
+  <numeroDocumentoPtoPartida>${recep_tax_identification_number}</numeroDocumentoPtoPartida>
+ <codigoPtollegada>${transaction.transferlocation.custrecord_ns_pe_cod_establ_annex}</codigoPtollegada>
+  <numeroDocumentoPtoLlegada>${recep_tax_identification_number}</numeroDocumentoPtoLlegada>
+    </#if>
+    <inHabilitado>1</inHabilitado>
+    <coTipoEmision>RE</coTipoEmision>
+   </documento>
+</XML>
+
+<#function subString cad max>
+    <#assign  newcad = '' >
+    ${cad?length}
+    <#if max \gt cad?length>
+        <#assign newcad = cad >
+    <#else>
+        <#assign newcad = cad?substring(0, max) >
+    </#if>
+    <#return newcad>
+</#function>

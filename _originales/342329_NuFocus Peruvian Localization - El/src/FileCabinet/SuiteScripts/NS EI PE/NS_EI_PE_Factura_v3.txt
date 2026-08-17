@@ -1,0 +1,52 @@
+<#setting locale = "en_US">
+<#assign cont = 1>
+<#assign recep_name = "">
+<#assign Tipocambio = transaction.exchangerate>
+<#assign porcentajeDetraccion = "">
+<#assign totalDetraccion = "">
+<#assign ccBanco = "">
+<#if transaction.custbody_ns_concept_detracc != '' && transaction.custbody_ns_concept_detracc != '000 Sin Detraccion'>
+<#assign porcentajeDetraccion = transaction.custbody_ns_perce_detrac?remove_ending("%")?number*0.01>
+<#assign totalDetraccion = porcentajeDetraccion * transaction.total * Tipocambio>
+<#assign ccBanco = transaction.subsidiary.custrecord_ns_pe_cuenta_det>
+</#if>
+<XML>-FECHA_EMIS-,-NUMERO_DOC-,-TIPO_DOC-,${transaction.currency.symbol},-SUM_BASE_GRAV-,-TOTAL_GRAVADAS-,${transaction.currency.symbol},,,,,,,-TOTAL_COMPROBANTE-,-FORMA_PAGO-,-MONTO_PAGO-,${transaction.custbody_ns_ei_op_type.custrecord_ns_cod_fact},,,-SUMTAX_OPGRAT-,,-OPER_GRAVADAS-,-OPER_INAFECTAS-,-OPER_EXONERADAS-,-OPER_GRATUITAS-,,,,,${transaction.custbody_ns_concept_detracc.custrecord_ns_code_detra},<#if totalDetraccion + "" != ''>${totalDetraccion?string["0"]}.00</#if>,-PORCDET-${porcentajeDetraccion}-PORCDET-,${ccBanco},-MONTO_PAGO-,,,,-CANT_LINEAS_DOC-,,-CANT_DOC_ASOC-,-CANT_ANTICIPOS-,-TOTAL_ANTICIPO-,,-GLOBAL_AB_DSCT-,-GLOBAL_NOTAB_DSCT-,,,,,,,,,-TOTAL_GRAVADAS-,-TOTAL_VVENTA-,-TOTAL_PVENTA-,-TOTAL_NOTAB_DSCT-,,,-TOTAL_AB_DSCT-,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+<ANTICIPO_REL/><DOCS_REL/>
+<#if customer.isperson == 'T' || customer.isperson == 'true' >
+<#assign recep_name = customer.firstname + ' ' + customer.lastname>
+<#elseif customer.isperson == 'F' ||customer.isperson == 'false' >
+<#assign recep_name = customer.companyname>
+</#if>
+-EMIS_NAME-,-EMIS_NAME-,-EMIS_RUC-,-EMIS_CODIGO_UBIGEO-,-EMIS_DIRECCION-,,-EMIS_DEPARTAMENTO-,-EMIS_PROVINCIA-,-EMIS_DISTRITO-,-EMIS_CODIGO_PAIS-,<#if transaction.location.custrecord_ns_pe_cod_establ_annex != ''>${transaction.location.custrecord_ns_pe_cod_establ_annex}<#else>0000</#if>,
+${customer.vatregnumber},${customer.custentity_ns_doc_type_iden.custrecord_ns__type_doc_id},${recep_name},${recep_name},-REC_CODIGO_UBIGEO-,-REC_DIRECCION-,,-REC_DEPARTAMENTO-,-REC_PROVINCIA-,-REC_DISTRITO-,-REC_CODIGO_PAIS-,${customer.email},
+${transaction.custbody_ns_amount_words},<#if !transaction.custbody_ns_pe_free_operation><#else>TRANSFERENCIA GRATUITA DE UN BIEN Y/O SERVICIO PRESTADO GRATUITAMENTE</#if>,,,,,,,<#if totalDetraccion + "" != ''>Operación sujeta a detracción</#if>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+${transaction.memo},${transaction.otherrefnum},-FECHA_VENC-,,,,,,,,,${transaction.terms},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,-REC_PUNTO_LLEGADA-,,,,,,,,,,,,,,,,,,,,,${transaction.custbody_ns_med_pag_det.custrecord_ns_payment_method_cod},,,,,,,,,,,,,,,,,,,
+<#list transaction.item as item>
+<#if item.itemtype != 'Discount' && item.itemtype != 'OthCharge' && item.itemtype != 'Subtotal' && item.itemtype != 'Payment'>
+${cont},${item.custcol_ns_pe_um},${item.quantity?c},${replaceString(item.description)},-PVENTA_ITEM-,01,-VREF_UNIT-,-COD_VREF_UNIT-,-VVENTA_ITEM-,-TOTAL_ITEM-,-CODIGO_AFEC-,-CODIGO_TRIBUTO-,-ITEM_TAXRATE-,,,,,,${replaceString(subString(item.item, 30))},-ITEM_RATE-,-VVENTA_ITEM-,,,,-ITEM_BASE_AB_DSCT-,-ITEM_FACT_AB_DSCT-,-ITEM_AB_DSCT-,-ITEM_BASE_NOTAB_DSCT-,-ITEM_FACT_NOTAB_DSCT-,-ITEM_NOTAB_DSCT-,,,,,,,-TTAX_ITEM-,-TOTAL_LINE-,,,,,,,,,,,,,,,
+<#assign cont = cont + 1>
+</#if>
+</#list>
+FF00FF</XML>
+
+<#function subString cad max>
+    <#assign  newcad = '' >
+    ${cad?length}
+    <#if max \gt cad?length>
+        <#assign newcad = cad >
+    <#else>
+        <#assign newcad = cad?substring(0, max) >
+    </#if>
+    <#return newcad>
+</#function>
+
+<#function replaceString cad>
+  <#assign  newcad = '' >
+  <#assign  newcad = newcad + cad >
+  <#assign  newcad = newcad?replace(',', '') >
+  <#assign  newcad = newcad?replace('"', '') >
+  <#assign  newcad = newcad?replace('&amp;', 'Y')?replace('&', 'Y') >
+
+  <#return newcad>
+</#function>

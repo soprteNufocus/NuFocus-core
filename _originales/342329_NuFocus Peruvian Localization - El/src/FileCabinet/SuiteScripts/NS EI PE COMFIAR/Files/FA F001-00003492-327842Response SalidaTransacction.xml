@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><SalidaTransaccionResponse xmlns="http://comfiar.com.ar/webservice/"><SalidaTransaccionResult><?xml version="1.0" encoding="iso-8859-1"?>
+<TransaccionError>
+	<TransaccionId>663</TransaccionId>
+	<Error>Error al intentar leer el XML. DETALLE: The 'Invoice' start tag on line 5 position 2 does not match the end tag of 'cac:PaymentTerms'. Line 63, position 23. Sugerencia: Revisar que los caracteres ingresados sean válidos.</Error>
+</TransaccionError></SalidaTransaccionResult></SalidaTransaccionResponse></soap:Body></soap:Envelope>

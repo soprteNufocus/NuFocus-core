@@ -1,0 +1,22 @@
+<restlet scriptid="customscript_nf_taxdetails_expense_rest">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NF - Tax Details Expense Report REST</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/NF Impuestos SuiteTax/NS_Library_SuiteTax.Expense.Restlet.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_nf_taxdetails_expense_rest">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole>CUSTOMER_CENTER|EMPLOYEE_CENTER|NETSUITE_SUPPORT_CENTER|NETSUITE_SUPPORT_CENTER__BASIC|[scriptid=customrole1018]|ONLINE_FORM_USER|PARTNER_CENTER|[scriptid=customrole1013]|SHOPPER|VENDOR_CENTER</audslctrole>
+      <isdeployed>T</isdeployed>
+      <loglevel>ERROR</loglevel>
+      <status>RELEASED</status>
+      <title>NF - Tax Details Expense Report REST</title>
+    </scriptdeployment>
+  </scriptdeployments>
+</restlet>

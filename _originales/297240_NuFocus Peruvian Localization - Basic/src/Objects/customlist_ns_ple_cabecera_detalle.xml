@@ -1,0 +1,24 @@
+<customlist scriptid="customlist_ns_ple_cabecera_detalle">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>NS PLE EEFF C/D</name>
+  <customvalues>
+    <customvalue scriptid="val_801456_5091977_806">
+      <abbreviation>C</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Cabecera</value>
+    </customvalue>
+    <customvalue scriptid="val_801457_5091977_449">
+      <abbreviation>D</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Detalle</value>
+    </customvalue>
+    <customvalue scriptid="val_801458_5091977_676">
+      <abbreviation>C</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Cabecera y Detalle</value>
+    </customvalue>
+  </customvalues>
+</customlist>

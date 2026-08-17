@@ -1,0 +1,19 @@
+<customlist scriptid="customlist_ns_tip_le_pe">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>Ns Tipo LE PE</name>
+  <customvalues>
+    <customvalue scriptid="val_391658_5091977_739">
+      <abbreviation>M</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Mensual</value>
+    </customvalue>
+    <customvalue scriptid="val_391659_5091977_506">
+      <abbreviation>A</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Anual</value>
+    </customvalue>
+  </customvalues>
+</customlist>

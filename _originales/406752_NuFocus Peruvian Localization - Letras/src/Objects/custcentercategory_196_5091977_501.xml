@@ -1,0 +1,13 @@
+<centercategory scriptid="custcentercategory_196_5091977_501">
+  <center>BASIC</center>
+  <centertab>[scriptid=custcentertab_ns_factura_negociable_ventas]</centertab>
+  <label>Canje de Factura Negociable</label>
+  <links>
+    <link>
+      <linklabel>Canje Factura Negociable</linklabel>
+      <linkobject>[scriptid=customrecord_ns_fact_negociable]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Comprobantes>
+<Comprobante>
+<informacionOrganismo>
+<Invoice xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:sac="urn:sunat:names:specification:ubl:peru:schema:xsd:SunatAggregateComponents-1" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ccts="urn:un:unece:uncefact:documentation:2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2">
+	<cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+	<cbc:CustomizationID>2.0</cbc:CustomizationID>
+	<cbc:ID>F001-00003459</cbc:ID>
+	<cbc:IssueDate>2024-05-07</cbc:IssueDate>
+	<cbc:DueDate>2024-05-07</cbc:DueDate>
+	<cbc:InvoiceTypeCode listID="1001">01</cbc:InvoiceTypeCode>
+	<cbc:Note languageLocaleID="1000">UN MIL NOVECIENTOS CUATRO CON 25/100 DÓLARES AMERICANOS</cbc:Note>
+	<cbc:DocumentCurrencyCode>USD</cbc:DocumentCurrencyCode>
+	<cac:AccountingSupplierParty>
+		<cac:Party>
+		<cac:PartyIdentification>
+			<cbc:ID schemeID="6">20605164588</cbc:ID>
+		</cac:PartyIdentification>
+		<cac:PartyName>
+			<cbc:Name>NuFocus S.A.C.</cbc:Name>
+		</cac:PartyName>
+		<cac:PartyLegalEntity>
+			<cbc:RegistrationName>NuFocus S.A.C.</cbc:RegistrationName>
+			<cac:RegistrationAddress>
+				<cbc:ID>150140</cbc:ID>
+				<cbc:AddressTypeCode>0000</cbc:AddressTypeCode>
+				<cbc:CityName>Lima</cbc:CityName>
+				<cbc:CountrySubentity>Lima</cbc:CountrySubentity>
+				<cbc:District>San Borja</cbc:District>
+				<cac:AddressLine>
+					<cbc:Line>Av. Primavera 517 Oficina 502</cbc:Line>
+				</cac:AddressLine>
+				<cac:Country>
+					<cbc:IdentificationCode>PE</cbc:IdentificationCode>
+				</cac:Country>
+			</cac:RegistrationAddress>
+		</cac:PartyLegalEntity>
+		</cac:Party>
+  	</cac:AccountingSupplierParty>
+	<cac:AccountingCustomerParty>
+    	<cac:Party>
+			<cac:PartyIdentification>
+				<cbc:ID schemeID="6">20251749095</cbc:ID>
+			</cac:PartyIdentification>
+			<cac:PhysicalLocation>
+				<cbc:Description>Calle Aricota 106  of. 501  urb. Tambo de Monterrico</cbc:Description>
+			</cac:PhysicalLocation>
+			<cac:PartyLegalEntity>
+				<cbc:RegistrationName>KNIGHT PIESOLD CONSULTORES</cbc:RegistrationName>
+			</cac:PartyLegalEntity>
+		</cac:Party>
+  	</cac:AccountingCustomerParty>
+	<cbc:Note languageLocaleID="2006">Operación sujeta a detracción</cbc:Note>
+	<cac:PaymentMeans>
+		<cbc:ID>Detraccion</cbc:ID>
+		<cbc:PaymentMeansCode>001</cbc:PaymentMeansCode>
+		<cac:PayeeFinancialAccount>
+			<cbc:ID>00076127093</cbc:ID>
+		</cac:PayeeFinancialAccount>
+	</cac:PaymentMeans>
+	<cac:PaymentTerms>
+		<cbc:ID>Detraccion</cbc:ID>
+		<cbc:PaymentMeansID>022</cbc:PaymentMeansID>
+		<cbc:PaymentPercent>12</cbc:PaymentPercent>
+		<cbc:Amount currencyID="PEN">850.00</cbc:Amount>
+	</cac:PaymentTerms>
+	<cac:PaymentTerms>
+		<cbc:ID>FormaPago</cbc:ID>
+		<cbc:PaymentMeansID>Contado</cbc:PaymentMeansID>
+	</cac:PaymentTerms>
+	<cac:TaxTotal>
+		<cbc:TaxAmount currencyID="USD">290.48</cbc:TaxAmount>
+		<cac:TaxSubtotal>
+			<cbc:TaxableAmount currencyID="USD">1613.77</cbc:TaxableAmount>
+			<cbc:TaxAmount currencyID="USD">290.48</cbc:TaxAmount>
+			<cac:TaxCategory>
+				<cac:TaxScheme>
+					<cbc:ID>1000</cbc:ID>
+					<cbc:Name>IGV</cbc:Name>
+					<cbc:TaxTypeCode>VAT</cbc:TaxTypeCode>
+				</cac:TaxScheme>
+			</cac:TaxCategory>
+		</cac:TaxSubtotal>
+	</cac:TaxTotal>
+	<cac:LegalMonetaryTotal>
+		<cbc:LineExtensionAmount currencyID="USD">1613.77</cbc:LineExtensionAmount>
+		<cbc:TaxInclusiveAmount currencyID="USD">1904.25</cbc:TaxInclusiveAmount>
+		<cbc:PayableAmount currencyID="USD">1904.25</cbc:PayableAmount>
+	</cac:LegalMonetaryTotal>
+	<cac:InvoiceLine>
+		<cbc:ID>1</cbc:ID>
+		<cbc:InvoicedQuantity unitCode="ZZ">1</cbc:InvoicedQuantity>
+		<cbc:LineExtensionAmount currencyID="USD">1613.77</cbc:LineExtensionAmount>
+<cac:PricingReference>
+	<cac:AlternativeConditionPrice>
+		<cbc:PriceAmount currencyID="USD">1904.25</cbc:PriceAmount>
+		<cbc:PriceTypeCode>01</cbc:PriceTypeCode>
+	</cac:AlternativeConditionPrice>
+</cac:PricingReference>
+		<cac:TaxTotal>
+			<cbc:TaxAmount currencyID="USD">290.48</cbc:TaxAmount>
+			<cac:TaxSubtotal>
+				<cbc:TaxableAmount currencyID="USD">1613.77</cbc:TaxableAmount>
+				<cbc:TaxAmount currencyID="USD">290.48</cbc:TaxAmount>
+				<cac:TaxCategory>
+					<cbc:Percent>18.00</cbc:Percent>
+					<cbc:TaxExemptionReasonCode>10</cbc:TaxExemptionReasonCode>
+					<cac:TaxScheme>
+						<cbc:ID>1000</cbc:ID>
+						<cbc:Name>IGV</cbc:Name>
+						<cbc:TaxTypeCode>VAT</cbc:TaxTypeCode>
+					</cac:TaxScheme>
+				</cac:TaxCategory>
+			</cac:TaxSubtotal>
+		</cac:TaxTotal>
+		<cac:Item>
+			<cbc:Description>Servicio de implementación de proyecto minero</cbc:Description>
+			<cac:SellersItemIdentification>
+				<cbc:ID>Servicio de venta</cbc:ID>
+			</cac:SellersItemIdentification>
+		</cac:Item>
+		<cac:Price>
+			<cbc:PriceAmount currencyID="USD">1613.77</cbc:PriceAmount>
+		</cac:Price>
+	</cac:InvoiceLine>
+</Invoice>
+</informacionOrganismo>
+<informacionComfiar>
+	<ruc>20605164588</ruc>
+	<codDoc>01</codDoc>
+	<prefixPtoVenta>001</prefixPtoVenta>
+	<nroCbte>00003459</nroCbte>
+	<Receptores>
+	    <Receptor>
+		<Login>lima</Login>
+		<TipoUsuario>2</TipoUsuario>
+		<Nombre>-entityLegalName-</Nombre>
+		<Mail>lima@knightpiesold.com</Mail>
+		<Contacto></Contacto>
+		<Idioma>4</Idioma> 
+		<Adjunto>ADJUNTO</Adjunto>
+	    </Receptor>
+	</Receptores>
+</informacionComfiar>
+</Comprobante>
+</Comprobantes>

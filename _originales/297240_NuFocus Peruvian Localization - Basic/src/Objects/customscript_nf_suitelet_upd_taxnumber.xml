@@ -1,0 +1,31 @@
+<suitelet scriptid="customscript_nf_suitelet_upd_taxnumber">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NF Suitelet Update Tax Number (Entity)</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/NS.Automatizacion.Entidades/src/NS_Suitelet_UpdateTaxNumber.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploycustomscript_nf_suitelet_upd">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole>CUSTOMER_CENTER|EMPLOYEE_CENTER|NETSUITE_SUPPORT_CENTER|NETSUITE_SUPPORT_CENTER__BASIC|[scriptid=customrole1018]|ONLINE_FORM_USER|PARTNER_CENTER|[scriptid=customrole1013]|SHOPPER|VENDOR_CENTER</audslctrole>
+      <eventtype></eventtype>
+      <isdeployed>T</isdeployed>
+      <isonline>F</isonline>
+      <loglevel>DEBUG</loglevel>
+      <runasrole>ADMINISTRATOR</runasrole>
+      <status>RELEASED</status>
+      <title>NF Suitelet Update Tax Number (Entity)</title>
+      <links>
+        <link>
+          <linkcategory>BASICLISTSRELATIONSHIPS</linkcategory>
+          <linklabel>NF Actualizar Entidades SUNAT</linklabel>
+        </link>
+      </links>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>

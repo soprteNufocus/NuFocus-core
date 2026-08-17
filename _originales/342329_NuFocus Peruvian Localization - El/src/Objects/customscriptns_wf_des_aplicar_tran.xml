@@ -1,0 +1,25 @@
+<workflowactionscript scriptid="customscriptns_wf_des_aplicar_tran">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NS WF DesaplicarTransaccion</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <returnrecordtype></returnrecordtype>
+  <returntype></returntype>
+  <scriptfile>[/SuiteScripts/NS_WF_DesaplicarTransaccion.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeployns_wf_des_aplicar_tran">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>F</allroles>
+      <audslctrole></audslctrole>
+      <isdeployed>T</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <recordtype>CREDITMEMO</recordtype>
+      <runasrole></runasrole>
+      <status>RELEASED</status>
+    </scriptdeployment>
+  </scriptdeployments>
+</workflowactionscript>

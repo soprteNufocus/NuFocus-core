@@ -1,0 +1,114 @@
+<workflow scriptid="customworkflow_ptly_log_det_funcionalida">
+  <description></description>
+  <initcontexts></initcontexts>
+  <initeventtypes></initeventtypes>
+  <initlocalizationcontext></initlocalizationcontext>
+  <initoncreate>T</initoncreate>
+  <initonvieworupdate>T</initonvieworupdate>
+  <initsavedsearchcondition></initsavedsearchcondition>
+  <inittriggertype></inittriggertype>
+  <isinactive>F</isinactive>
+  <islogenabled>T</islogenabled>
+  <keephistory>ALWAYS</keephistory>
+  <name>Letra - Proceso Log Detalle Funcionalida</name>
+  <recordtypes>[scriptid=customrecord_ptly_letra_proc_log_d]</recordtypes>
+  <releasestatus>RELEASED</releasestatus>
+  <runasadmin>T</runasadmin>
+  <initcondition>
+    <formula></formula>
+    <type>VISUAL_BUILDER</type>
+  </initcondition>
+  <workflowstates>
+    <workflowstate scriptid="workflowstate36">
+      <description></description>
+      <donotexitworkflow>T</donotexitworkflow>
+      <name>Init State</name>
+      <positionx>243</positionx>
+      <positiony>133</positiony>
+      <workflowactions triggertype="BEFORELOAD">
+        <returnusererroraction scriptid="workflowaction95">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes>USEREVENT|USERINTERFACE</contexttypes>
+          <errortext>No se puede editar registro de Letra - Proceso Log Detalle porque tiene transacciones relacionadas</errortext>
+          <eventtypes>EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <initcondition>
+            <formula><![CDATA[isEmpty("Letra Generada") = 'F']]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Letra Generada</name>
+                <value>[scriptid=customrecord_ptly_letra_proc_log_d.custrecord_ptly_letra_proc_log_d_letra_g]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </returnusererroraction>
+        <returnusererroraction scriptid="workflowaction118">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes>USEREVENT|USERINTERFACE</contexttypes>
+          <errortext>No se puede editar registro de Letra - Proceso Log Detalle porque tiene transacciones procesadas</errortext>
+          <eventtypes>EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <initcondition>
+            <formula><![CDATA[isChecked("Procesado") = 'T' AND isEmpty("Letra Generada") = 'F']]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Procesado</name>
+                <value>[scriptid=customrecord_ptly_letra_proc_log_d.custrecord_ptly_letra_proc_log_d_ok]</value>
+              </parameter>
+              <parameter>
+                <name>Letra Generada</name>
+                <value>[scriptid=customrecord_ptly_letra_proc_log_d.custrecord_ptly_letra_proc_log_d_letra_g]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </returnusererroraction>
+        <returnusererroraction scriptid="workflowaction119">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes>USEREVENT|USERINTERFACE</contexttypes>
+          <errortext>No se debe editar registro de Letra - Proceso Log Detalle</errortext>
+          <eventtypes>EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <initcondition>
+            <formula><![CDATA["Letra - Proceso Log ID:Estado" IN ("Letra - Estado Proceso1","Letra - Estado Proceso2")]]></formula>
+            <type>VISUAL_BUILDER</type>
+            <parameters>
+              <parameter>
+                <name>Letra - Proceso Log ID:Estado</name>
+                <value>[scriptid=customrecord_ptly_letra_proc_log_d.custrecord_ptly_letra_proc_log_d_id]:[scriptid=customrecord_ptly_letra_proc_log.custrecord_ptly_letra_proc_log_estado]</value>
+              </parameter>
+              <parameter>
+                <name>Letra - Estado Proceso1</name>
+                <selectrecordtype>[scriptid=customrecord_ptly_estado_proc]</selectrecordtype>
+                <value>[scriptid=customrecord_ptly_estado_proc.val_193756_5091977_171]</value>
+              </parameter>
+              <parameter>
+                <name>Letra - Estado Proceso2</name>
+                <selectrecordtype>[scriptid=customrecord_ptly_estado_proc]</selectrecordtype>
+                <value>[scriptid=customrecord_ptly_estado_proc.val_193754_5091977_984]</value>
+              </parameter>
+            </parameters>
+          </initcondition>
+        </returnusererroraction>
+      </workflowactions>
+      <workflowactions triggertype="BEFORESUBMIT">
+        <returnusererroraction scriptid="workflowaction94">
+          <clienttriggerfields></clienttriggerfields>
+          <conditionsavedsearch></conditionsavedsearch>
+          <contexttypes>USEREVENT|USERINTERFACE</contexttypes>
+          <errortext>No se puede eliminar registro de Letra - Proceso Log Detalle</errortext>
+          <eventtypes>EDIT</eventtypes>
+          <isinactive>F</isinactive>
+          <initcondition>
+            <formula></formula>
+            <type>VISUAL_BUILDER</type>
+          </initcondition>
+        </returnusererroraction>
+      </workflowactions>
+    </workflowstate>
+  </workflowstates>
+</workflow>
