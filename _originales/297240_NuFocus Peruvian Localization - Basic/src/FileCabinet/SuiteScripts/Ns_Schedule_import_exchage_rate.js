@@ -20,7 +20,7 @@ define(["N/runtime", "N/task", "N/log", "N/config", "N/search", "./NS.Automatiza
 
             formatDatePref = configPreference.getValue('DATEFORMAT');
 
-            log.debug('Portal selected', tc_portal);
+            log.debug('Portal selected ui', tc_portal);
 
             if (tc_portal) {
 
